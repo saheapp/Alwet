@@ -4968,6 +4968,65 @@ REORD('sten',{bio:[['Instituto Literario Sten','Actividad docente']],rest:[['Pen
  });
 })();
 
+/* ===== Lyve Miyu Kruger y Familia Miyu ===== */
+(()=>{
+Object.assign(PG,{'Lyve Miyu Kruger':'lyve-miyu','Familia Miyu':'familia-miyu'});
+const TW=(h,rows)=>`<div class="tw"><table class="w"><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
+const L=(k,t)=>`<a href="#${k}">${t}</a>`;
+P['lyve-miyu']={t:'Lyve Miyu Kruger',ed:ed(),d:'Diseñadora gráfica autora de los escudos del Estado, de las instituciones y de las escuelas.',html:
+IB2('Lyve Miyu Kruger','Diseñadora gráfica',null,'',[
+ ['Nacimiento','2027<br>Estado de Miyu'],
+ ['Fallecimiento','2102 (75 años)<br>Distrito de Mersal'],
+ ['Causa de muerte','Causas naturales'],
+ ['Padres','Richard Kruger y Rose Miyu'],
+ ['Cónyuge','Appot Malblun'],
+ ['Hijos','Láriso, Rose y Bramm Miblun Miyu'],
+ ['Formación','Diseño gráfico'],
+ ['Ocupación','Diseñadora gráfica'],
+ ['Obra','Escudos del Estado, de las instituciones, de las escuelas y de los Estados (c. 2050–2055)'],
+ ['Distinciones',L('condecoraciones','Mérito de la Nación')+' (Venera)']])
++`<p><b>Lyve Miyu Kruger</b> (2027 – 2102) fue una diseñadora gráfica abarense, autora de los escudos del gobierno, de las instituciones, de las escuelas, de los Estados y de la cultura del país. Recibió la ${L('condecoraciones','Medalla del Mérito de la Nación')} y es la fundadora de la ${L('familia-miyu','familia Miyu')}.</p><div id="toc"></div>
+<h2>Biografía</h2>
+<h3>Origen y familia</h3>
+<p>Nació en 2027 en el Estado de Miyu, uno de los Estados del antiguo ordenamiento territorial, cuyo territorio corresponde hoy al Estado de ${L('est-vorenia','Vorenia')}. Era hija de Richard Kruger y de Rose Miyu, de familia cristiana. Su padre trabajó en una biblioteca de su Distrito y su madre se dedicó al hogar. Durante la guerra la familia no apoyó a ningún bando ni se opuso a Abaria, y se trasladó durante un tiempo a Canadá, cuando Lyve era aún adolescente. Allí se interesó por el arte y el canto.</p>
+<p>A su regreso, la familia fue incluida en los programas de ayuda social con que el Estado impulsó la reconstrucción del país, y vivió desde entonces en una posición de clase media.</p>
+<h3>Formación</h3>
+<p>Interrumpió sus estudios a los 15 años a causa de la guerra y los retomó a los 18, ya bajo la nueva administración. Ingresó en la universidad y cursó Diseño gráfico.</p>
+<h3>Los escudos del país</h3>
+<p>En los primeros años del Estado, Milchaline Lassvis des Meer, entonces secretario de Educación y Cultura (cargo que hoy corresponde al ${L('min-educacion','Ministerio de Educación y Cultura')}), tenía encomendado el diseño de los escudos del gobierno, de las instituciones, de las escuelas, de los Estados y de la cultura. Para ello contrató a Lyve Miyu Kruger, quien en un plazo de cinco años, hacia 2050–2055, realizó la totalidad de los diseños. Todos los escudos del país, incluido el de la selección de fútbol, son obra de una sola autora.</p>
+<p>Las banderas y los escudos de los Estados se concibieron como un conjunto. Los Estados donde se originó el país y el movimiento de independencia, Belovik, Merkat, Tratis y Stalgor, comparten símbolos y colores, el azul y el rojo que representaban al país durante la guerra. Valdovia y Vorenia retoman esos colores y la daga con flechas, uno de los primeros símbolos adoptados en la guerra de independencia. La bandera de Catela incorpora el lema, el año de fundación y el nombre del país por haber sido la primera capital, y Raqqa y Ortak llevan el antiguo escudo del país. Las banderas con arcángel, con o sin dragón, aluden al cristianismo, religión predominante. Se le atribuye públicamente el escudo negro con ángeles y calavera.</p>
+<h3>Vida personal</h3>
+<p>Se casó con Appot Malblun, con quien tuvo tres hijos: Láriso (c. 2058), Rose (c. 2061) y Bramm Miblun Miyu (c. 2064). Falleció en 2102, a los 75 años, por causas naturales, en el Distrito de Mersal.</p>
+<h2>Reconocimientos</h2>
+<p>Fue condecorada con la ${L('condecoraciones','Medalla del Mérito de la Nación')}, en su grado Venera, destinado a la ciudadanía, por su labor como autora de los escudos del país.</p>
+<h2>Legado</h2>
+<p>Sus diseños son la base de la identidad visual del Estado, de sus instituciones y de sus Estados. Su apellido se mantiene en cuatro generaciones de descendientes, reunidos en la ${L('familia-miyu','familia Miyu')}.</p>`
++SEE([['familia-miyu','Familia Miyu'],['simbolos','Símbolos de Abaria'],['condecoraciones','Condecoraciones de Abaria'],['cultura','Cultura de Abaria']],'Personas de Abaria · Cultura de Abaria',NAVI)};
+
+const G2=[['Láriso Miblun Miyu','c. 2058','Kira Sonn','c. 2085'],['Rose Miblun Miyu','c. 2061','Torvan Kelmar','c. 2088'],['Bramm Miblun Miyu','c. 2064','Sabrina Holl','c. 2091']];
+const G3=[['Otto Miyu','2088',72,'Láriso','Nidia Torek','c. 2115'],['Doli Miyu','2091',69,'Láriso','Dirck Vlasak','c. 2118'],['Wernher Miyu','2090',70,'Rose','Bianca Strohv','c. 2117'],['Nita Miyu','2093',67,'Rose','Ronen Overt','c. 2120'],['Elan Miyu','2094',66,'Bramm','Katryn Merkaden','c. 2121']];
+const G4=[['Kaan Miyu','2117',43,'Otto Miyu'],['Aura Miyu','2120',40,'Otto Miyu'],['Ilania Miyu','2121',39,'Doli Miyu'],['Yorn Miyu','2119',41,'Wernher Miyu'],['Idalia Miyu','2122',38,'Wernher Miyu'],['Tott Miyu','2123',37,'Nita Miyu'],['Frydda Miyu','2124',36,'Elan Miyu']];
+P['familia-miyu']={t:'Familia Miyu',ed:ed(),d:'Descendencia de la diseñadora Lyve Miyu Kruger, autora de los escudos del país.',html:
+IB2('Familia Miyu','',null,'',[
+ ['Fundadora',L('lyve-miyu','Lyve Miyu Kruger')+' (2027 – 2102)'],
+ ['Origen','Estado de Miyu (hoy en '+L('est-vorenia','Vorenia')+')'],
+ ['Generaciones','Cuatro'],
+ ['Miembros','16 con el apellido Miyu y 9 por matrimonio']])
++`<p>La <b>familia Miyu</b> es la descendencia de ${L('lyve-miyu','Lyve Miyu Kruger')}, diseñadora de los escudos del Estado, de las instituciones y de las escuelas, y de su esposo Appot Malblun. El apellido Miyu se ha mantenido como apellido familiar en cuatro generaciones.</p><div id="toc"></div>
+<h2>Origen</h2><p>La familia procede del Estado de Miyu, que formaba parte del antiguo ordenamiento territorial y hoy se integra en ${L('est-vorenia','Vorenia')}. Lyve Miyu Kruger, nacida en 2027, estudió Diseño gráfico tras la guerra de independencia y realizó entre 2050 y 2055 los escudos del país. Fue condecorada con la ${L('condecoraciones','Medalla del Mérito de la Nación')}. Falleció en 2102 en el Distrito de Mersal.</p>
+<h2>Segunda generación</h2><p>Lyve y Appot Malblun tuvieron tres hijos:</p>
+${TW(['Nombre','Nacimiento','Cónyuge','Matrimonio'],G2.map(r=>[r[0],r[1],r[2],r[3]]))}
+<h2>Tercera generación</h2><p>Los hijos de Lyve tuvieron cinco hijos en total, que en 2160 tienen entre 66 y 72 años.</p>
+${TW(['Nombre','Nacimiento','Edad (2160)','Hijo/a de','Cónyuge','Matrimonio'],G3.map(r=>[r[0],r[1],r[2],r[3]+' Miblun Miyu',r[4],r[5]]))}
+<h2>Cuarta generación</h2><p>Los nietos de Lyve tuvieron siete hijos, bisnietos de la fundadora, de 36 a 43 años en 2160.</p>
+${TW(['Nombre','Nacimiento','Edad (2160)','Hijo/a de'],G4.map(r=>[r[0],r[1],r[2],r[3]]))}
+<h2>Miembros destacados</h2><p>Lyve Miyu Kruger es el único miembro de la familia con página propia.</p>`
++SEE([['lyve-miyu','Lyve Miyu Kruger'],['simbolos','Símbolos de Abaria'],['familias','Familias de dinero viejo'],['familia','Familia Xopa']],'Personas de Abaria · Cultura de Abaria',NAVI)};
+
+/* autoría de los escudos en Símbolos de Abaria */
+if(P.simbolos)P.simbolos.html=P.simbolos.html.replace('<h2>Lema y saludo</h2>',`<h2>Autoría</h2><p>Los escudos del Estado, de las instituciones, de las escuelas y de los Estados son obra de ${L('lyve-miyu','Lyve Miyu Kruger')}, diseñadora gráfica contratada para ello por el secretario de Educación y Cultura de los primeros años del Estado.</p><h2>Lema y saludo</h2>`);
+})();
+
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
 (()=>{
 const rx=/(<th[^>]*>\s*(?:Nacimiento|Fallecimiento)\s*<\/th>\s*<td[^>]*>)([\s\S]*?)(<\/td>)/g;
@@ -5001,7 +5060,7 @@ const CATS=[
  {id:'servicios',n:'Servicios públicos',d:'Infraestructura, emergencias, policía y salud civil.',g:()=>[['General',['servicios','infraestructura','nucleares','cosima','oii']],['Fuerzas de servicio civil',['ongs','onp','onb','ons']]]},
  {id:'educacion',n:'Educación',d:'Sistema educativo e institutos.',g:()=>[['Artículos',['educacion']]]},
  {id:'sociedad',n:'Sociedad',d:'Etnias y costumbres.',g:()=>[['General',['demografia','censo-2146','religion','simbolos','etnias','saludos']],['Etnias',VA.etnias.map(e=>'etnia-'+e.id)]]},
- {id:'cultura',n:'Cultura',d:'Arte, música, letras, vida nocturna y deporte.',g:()=>[['Artículos',['cultura','klarbau','ilvaren','apolon','arte-purista','werktasp','sten','voss','creadores-lexico','fronkel','gwen-sat','antonella-voon-braan','florencia-rellau','braven','medios','ovlankrit','creencias','festividades','vellonar','musicos','personas-cultura','cendra-bolastel']],['Ligas y federaciones',['ligas-futbol','liga-premier','liga-profesional','liga-nacional','hockey','otros-deportes']],['Deporte',['deporte','mundiales','copas','medallero','spardt']],['Discotecas',['discotecas',...CLUBS.map(c=>c[0]),'fagaranhaint']]]},
+ {id:'cultura',n:'Cultura',d:'Arte, música, letras, vida nocturna y deporte.',g:()=>[['Artículos',['cultura','klarbau','ilvaren','apolon','arte-purista','werktasp','sten','voss','creadores-lexico','fronkel','gwen-sat','antonella-voon-braan','florencia-rellau','braven','medios','ovlankrit','creencias','festividades','vellonar','musicos','personas-cultura','cendra-bolastel','lyve-miyu','familia-miyu']],['Ligas y federaciones',['ligas-futbol','liga-premier','liga-profesional','liga-nacional','hockey','otros-deportes']],['Deporte',['deporte','mundiales','copas','medallero','spardt']],['Discotecas',['discotecas',...CLUBS.map(c=>c[0]),'fagaranhaint']]]},
  {id:'tradiciones',n:'Tradiciones',d:'Fiestas, gastronomía, leyendas e indumentaria.',g:()=>[['Artículos',['fiestas','gastronomia','leyendas','indumentaria','saludos','pueblos-magicos']]]},
 ];
 const CATOF={};CATS.forEach(c=>c.g().forEach(([,ks])=>ks.forEach(k=>{if(!CATOF[k])CATOF[k]=c})));
