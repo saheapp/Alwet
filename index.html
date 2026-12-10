@@ -5433,9 +5433,9 @@ ${TW(['Nombre','Nacimiento','Cargo','Obra destacada'],DIS)}
 
 const FUND=[
 ['lariso-miyu','Láriso Miblun Miyu','12.03.2058','19.05.2150','92 años','Kira Sonn','Otto y Doli','Cofundador de Once Grados y su director creativo hasta 2145.','img/102716.jpg'],
-['rose-miyu','Rose Miblun Miyu','25.09.2061','30.11.2156','95 años','Torvan Kelmar','Wernher y Nita','Cofundadora de Once Grados y responsable de identidad corporativa y tipografía.','img/88508.jpg'],
+['rose-miyu','Rose Miblun Miyu','25.09.2061','30.11.2156','95 años','Torvan Kelmar','Wernher y Nita','Cofundadora de Once Grados y responsable de identidad corporativa y diseño editorial.','img/88508.jpg'],
 ['bramm-miyu','Bramm Miblun Miyu','07.01.2064','','96 años','Sabrina Holl','Elan','Cofundador de Once Grados y responsable de diseño de vestuario deportivo.','img/102724.jpg']];
-FUND.filter(f=>f[0]!=='lariso-miyu').forEach(f=>{const [k,n,b,d,ed_,sp,hij,rol,img]=f;const vivo=!d;
+FUND.filter(f=>f[0]!=='lariso-miyu'&&f[0]!=='rose-miyu').forEach(f=>{const [k,n,b,d,ed_,sp,hij,rol,img]=f;const vivo=!d;
 PG2(k,n,rol.replace('.',''),[['Nombre',n],['Nacimiento',b+(vivo?' ('+ed_+')':'')+'<br>Landmerkan, Distrito de Sormela, Vorenia'],...(vivo?[]:[['Fallecimiento',d+' ('+ed_+')<br>Vardaniel, Distrito de Zolvina, Sensivo']]),['Ocupación','Diseñador'+(k==='rose-miyu'?'a':'')+' gráfic'+(k==='rose-miyu'?'a':'o')],['Estudio','Once Grados'],['Cónyuge',sp],['Hijos',hij],['Familia','Miyu']],
 `<p><b>${n}</b> (${vivo?'n. '+b:b+' – '+d}) ${vivo?'es':'fue'} ${k==='rose-miyu'?'una diseñadora gráfica abarense':'un diseñador gráfico abarense'}, hij${k==='rose-miyu'?'a':'o'} de ${LY}. ${rol} Pertenece a la tercera generación de la ${FAM}.</p>
 <h2>Biografía</h2>
@@ -5451,7 +5451,7 @@ PG2('lariso-miyu','Láriso Miblun Miyu','Diseñador gráfico abarense, cofundado
 <h3>Origen y familia</h3>
 <p>Nació en Landmerkan, en el Distrito de Sormela, Estado de Vorenia, como primero de los tres hijos de ${LY}, de quien recibió la formación y la visión del diseño que mantuvo toda su vida.</p>
 <h3>Formación</h3>
-<p>Estudió diseño gráfico en el Instituto Cultural Universal de Or. En él conoció a dos compañeros, ${A('once-grados','Adelheyd Nalden y Casimir Peldon')}, con quienes comenzó a trabajar de manera poco pública en los diseños del propio instituto. En 2083, un año después de su matrimonio, se trasladó con su esposa a Atenas, donde permaneció cuatro años. Una beca le permitió continuar los estudios de diseño gráfico en la Universidad de Ática.</p>
+<p>Estudió diseño gráfico en el Instituto Cultural Universal de Norva, en Torfeld. En él conoció a dos compañeros, ${A('once-grados','Adelheyd Nalden y Casimir Peldon')}, con quienes comenzó a trabajar de manera poco pública en los diseños del propio instituto. En 2083, un año después de su matrimonio, se trasladó con su esposa a Atenas, donde permaneció cuatro años. Una beca le permitió continuar los estudios de diseño gráfico en la Universidad de Ática.</p>
 <h3>Trayectoria</h3>
 <p>Tras su estancia en Atenas trabajó como maestro de abaren en una escuela de Palermo. En 2098 regresó a Abaria, retomó el contacto con sus antiguos compañeros de trabajo y con sus familiares, y el 11 de julio de 2100 fundó con sus hermanos Rose y Bramm el estudio ${OG} (en abaren, <i>Ababen Trivonkalest</i>) en Vardaniel. Fue socio del estudio hasta su fallecimiento.</p>
 <p>Entre 2125 y 2130 presidió la casa ${A('douttin','Douttin')}, cuya imagen actual se formó con su trabajo. En esos años contribuyó además al diseño de la <i>Corona de espinas</i>, concluida el 12 de octubre de 2131, durante sus primeras etapas.</p>
@@ -5463,6 +5463,22 @@ PG2('lariso-miyu','Láriso Miblun Miyu','Diseñador gráfico abarense, cofundado
 <p>En 2134 recibió el Premio Nacional de Diseño al mejor diseñador del año, otorgado por el ${A('min-educacion','Ministerio de Educación y Cultura')}. En 2140 la casa Douttin le concedió la condecoración Prosmela.</p>`,CAT,[['once-grados','Once Grados'],['familia-miyu','Familia Miyu'],['lyve-miyu','Lyve Miyu Kruger'],['douttin','Douttin']]);
 SETIMG('lariso-miyu','img/102716.jpg','Láriso Miblun Miyu');
 SETIMG('once-grados','img/103420.png','Logo de Once Grados');
+
+PG2('rose-miyu','Rose Miblun Miyu','Diseñadora gráfica y escritora abarense, cofundadora de Once Grados y autora de la novela Bunetoen fon Felie.',
+[['Nombre','Rose Miblun Miyu'],['Nacimiento','25.09.2061<br>Landmerkan, Distrito de Sormela, Vorenia'],['Fallecimiento','30.11.2156 (95 años)<br>Vardaniel, Distrito de Zolvina, Sensivo'],['Ocupación','Diseñadora gráfica y escritora'],['Estudio','Once Grados'],['Cónyuge','Torvan Kelmar (desde c. 2088)'],['Hijos','Wernher y Nita'],['Obra principal','<i>Bunetoen fon Felie</i> (2090)'],['Familia','Miyu']],
+`<p><b>Rose Miblun Miyu</b> (25.09.2061 – 30.11.2156) fue una diseñadora gráfica y escritora abarense, hija de ${LY}. Cofundó en 2100 el estudio ${OG}. Se especializó en logotipos de empresas de noticias y periódicos y en el diseño de revistas, y publicó en 2090 la novela de crimen y suspenso <i>Bunetoen fon Felie</i> («Crímenes de Felie»). Pertenece a la tercera generación de la ${FAM}.</p>
+<h2>Biografía</h2>
+<h3>Origen y familia</h3>
+<p>Nació en Landmerkan, en el Distrito de Sormela, Estado de Vorenia, como segunda de los tres hijos de ${LY}. Desde joven mostró afición por los diseños de edificios y por los personajes de ciencia ficción. Fue además una lectora constante y pasaba horas en las bibliotecas de la ciudad.</p>
+<h3>Formación</h3>
+<p>Sus primeros años de trabajo, anteriores a los estudios, transcurrieron como asistente en una oficina del ${A('min-educacion','Ministerio de Educación y Cultura')}. Después estudió diseño gráfico en el Instituto Cultural Universal de Norva, en Torfeld, como su hermano ${A('lariso-miyu','Láriso')}. A los treinta años inició una segunda carrera, de arte digital orientada a la caricatura.</p>
+<h3>Trayectoria</h3>
+<p>A diferencia de sus hermanos, tras graduarse se dedicó a diseñar logotipos de empresas de noticias y de periódicos. Participó también como asistente en varios proyectos de series animadas y de videojuegos. Durante una estancia de seis meses de vacaciones por el Mediterráneo realizó sus primeros bocetos de logotipos, personajes e historias y comenzó a escribir su novela. En la década de 2090 diseñó para las revistas del país y, el 11 de julio de 2100, fundó con sus hermanos el estudio ${OG} (en abaren, <i>Ababen Trivonkalest</i>) en Vardaniel, donde se ocupó de la identidad corporativa y del diseño editorial.</p>
+<h3>Vida personal</h3>
+<p>Se casó hacia 2088 con Torvan Kelmar, con quien tuvo dos hijos, Wernher y Nita. Falleció en Vardaniel el 30 de noviembre de 2156.</p>
+<h2>Obra</h2>
+<p>Su diseño para revistas se distinguió por el empleo de figuras grandes, orgánicas y geométricas, por el uso de letras ampliadas como elementos gráficos de los modelos visuales, por una organización compleja de la página y por un flujo visual marcado. En la literatura es autora de <i>Bunetoen fon Felie</i>, novela de crimen y suspenso publicada en 2090.</p>`,CAT,[['once-grados','Once Grados'],['familia-miyu','Familia Miyu'],['lyve-miyu','Lyve Miyu Kruger'],['lariso-miyu','Láriso Miblun Miyu']]);
+SETIMG('rose-miyu','img/88508.jpg','Rose Miblun Miyu');
 const dt=P['douttin'];if(dt)dt.html=dt.html.replace('<h2>Museo Douttin</h2>','<h2>Presidencia</h2><p>Láriso Miblun Miyu presidió la casa entre 2125 y 2130.</p><h2>Museo Douttin</h2>');
 const sl=P['lyve-miyu'];
 if(sl)sl.html=sl.html.replace('reunidos en la familia Miyu.','reunidos en la familia Miyu. Sus tres hijos fundaron en 2100 el estudio <a href="#once-grados">Once Grados</a>.');
