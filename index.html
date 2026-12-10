@@ -5405,6 +5405,7 @@ if(P.simbolos)P.simbolos.html=P.simbolos.html.replace('<h2>Lema y saludo</h2>',`
 
 /* Once Grados (Ababen Trivonkalest) y fundadores */
 (function(){
+const UP='<span class="up">▲</span> ';
 const A=(k,t)=>P[k]?`<a href="#${k}">${t}</a>`:t;
 const TW=(h,rows)=>`<div class="tw"><table class="w"><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
 const PG2=(k,t,d,box,html,cat,see)=>{P[k]={t,ed:ed(),d,html:IB2(t,'',null,'',box)+html+SEE(see,cat)}};
@@ -5417,7 +5418,7 @@ const PROY=[['2101','Versión vigente del escudo del país',A('simbolos','Símbo
 
 const DIS=[['Adelheyd Nalden','14.08.2057','Diseñadora de identidad corporativa; socia desde 2100 y directora creativa 2118–2150','Escudo del país (2101), Ilquara'],['Casimir Peldon','03.02.2059','Diseñador tipográfico; socio desde 2100; creó las tipografías institucionales de la firma','Familia tipográfica de los Mundiales'],['Ludara Vandyk','02.05.2063','Diseñadora de señalética y sistemas de orientación; coautora del programa digital del estudio','Señalética de los estadios de los Mundiales'],['Brunelle Tormon','19.06.2090','Diseñadora de vestuario deportivo','Uniformes de las selecciones (2158)'],['Darian Pallmer','17.10.2062','Diseñador de marcas y logotipos; coautor del programa digital del estudio','Identidad de Ilquara y Mostaril'],['Thais Kuffen','22.04.2065','Diseñadora editorial y de empaques; coautora del programa digital del estudio','Revistas del estudio'],['Leonor Strass','15.01.2112','Directora creativa desde 2150','Logos de los Mundiales 2152 y 2153'],['Hakon Bidmen','30.09.2118','Diseñador de identidad visual','Uniformes de las selecciones (2158)']];
 
-P['once-grados']={t:'Once Grados',ed:ed(),d:'Estudio de diseño independiente más grande de Abaria, fundado en 2100 por los hermanos Miyu.',html:IB2('Once Grados','',null,'',[['Nombre','Once Grados'],['En abaren','Ababen Trivonkalest'],['Tipo','Estudio de diseño independiente'],['Fundación','11.07.2100'],['Sede','Vardaniel, Distrito de Zolvina, Sensivo'],['Fundadores','Láriso, Rose y Bramm Miblun Miyu'],['Socios','24 diseñadores'],['Empleados','Aprox. 500'],['Ingresos','Aprox. 640 millones de Markt anuales (2159)']])+
+P['once-grados']={t:'Once Grados',ed:ed(),d:'Estudio de diseño independiente más grande de Abaria, fundado en 2100 por los hermanos Miyu.',html:IB2('Once Grados','',null,'',[['Nombre','Once Grados'],['En abaren','Ababen Trivonkalest'],['Tipo','Estudio de diseño independiente'],['Fundación','11.07.2100'],['Sede','Vardaniel, Distrito de Zolvina, Sensivo'],['Fundadores','Láriso, Rose y Bramm Miblun Miyu'],['Socios','24 diseñadores'],['Empleados','Aprox. 500'],['Ingresos',UP+'Aprox. 640 millones de Markt anuales (2159)']])+
 `<p><b>Once Grados</b> (en abaren, <i>Ababen Trivonkalest</i>) es el estudio de diseño independiente más grande de Abaria. Fue fundado el 11 de julio de 2100 en Vardaniel, en el Distrito de Zolvina, Estado de Sensivo, por los hermanos ${A('lariso-miyu','Láriso')}, ${A('rose-miyu','Rose')} y ${A('bramm-miyu','Bramm')} Miblun Miyu, hijos de ${LY}.</p>
 <h2>Propiedad y dirección</h2>
 <p>El estudio es de propiedad exclusiva de sus diseñadores socios y es dirigido únicamente por ellos. Cuenta con 24 socios, que deciden por mayoría los proyectos, la admisión de nuevos socios y el reparto de utilidades. Ninguna persona ajena al ejercicio del diseño puede ser socia ni integrar la dirección. Los ingresos mensuales de los socios oscilan entre 140.000 y 420.000 Markt.</p>
@@ -5447,7 +5448,7 @@ SETIMG(k,img,n);});
 
 
 PG2('lariso-miyu','Láriso Miblun Miyu','Diseñador gráfico abarense, cofundador de Once Grados y presidente de la casa Douttin entre 2125 y 2130.',
-[['Nombre','Láriso Miblun Miyu'],['Nacimiento','12.03.2058<br>Landmerkan, Distrito de Sormela, Vorenia'],['Fallecimiento','19.05.2150 (92 años)<br>Vardaniel, Distrito de Zolvina, Sensivo'],['Ocupación','Diseñador gráfico'],['Estudio','Once Grados'],['Cargo','Presidente de Douttin (2125–2130)'],['Cónyuge','Kira Sonn (desde 2082)'],['Hijos','Otto y Doli'],['Idiomas','Abaren, griego, italiano, inglés y ruso'],['Patrimonio','1 337 millones de Markt (al fallecer)'],['Familia','Miyu']],
+[['Nombre','Láriso Miblun Miyu'],['Nacimiento','12.03.2058<br>Landmerkan, Distrito de Sormela, Vorenia'],['Fallecimiento','19.05.2150 (92 años)<br>Vardaniel, Distrito de Zolvina, Sensivo'],['Ocupación','Diseñador gráfico'],['Estudio','Once Grados'],['Cargo','Presidente de Douttin (2125–2130)'],['Cónyuge','Kira Sonn (desde 2082)'],['Hijos','Otto y Doli'],['Idiomas','Abaren, griego, italiano, inglés y ruso'],['Patrimonio',UP+'1 337 millones de Markt (al fallecer)'],['Familia','Miyu']],
 `<p><b>Láriso Miblun Miyu</b> (12.03.2058 – 19.05.2150) fue un diseñador gráfico abarense, hijo de ${LY}. Cofundó en 2100 el estudio ${OG}, presidió la casa ${A('douttin','Douttin')} de 2125 a 2130 y participó en el diseño de la <i>Corona de espinas</i>. Su obra, de inspiración heráldica y clásica, se caracteriza por los colores dorados, apagados y elegantes. Pertenece a la tercera generación de la ${FAM}.</p>
 <h2>Biografía</h2>
 <h3>Origen y familia</h3>
@@ -5469,7 +5470,7 @@ SETIMG('lariso-miyu','img/102716.jpg','Láriso Miblun Miyu');
 SETIMG('once-grados','img/103420.png','Logo de Once Grados');
 
 PG2('rose-miyu','Rose Miblun Miyu','Diseñadora gráfica y escritora abarense, cofundadora de Once Grados y autora de la novela Bunetoen fon Felie.',
-[['Nombre','Rose Miblun Miyu'],['Nacimiento','25.09.2061<br>Landmerkan, Distrito de Sormela, Vorenia'],['Fallecimiento','30.11.2156 (95 años)<br>Vardaniel, Distrito de Zolvina, Sensivo'],['Ocupación','Diseñadora gráfica y escritora'],['Estudio','Once Grados'],['Cónyuge','Torvan Kelmar (desde c. 2088)'],['Hijos','Wernher y Nita'],['Idiomas','Abaren, turfæl, italiano y turco'],['Patrimonio','17 500 millones de Markt (al fallecer)'],['Obra principal','<i>Bunetoen fon Felie</i> (2090)'],['Familia','Miyu']],
+[['Nombre','Rose Miblun Miyu'],['Nacimiento','25.09.2061<br>Landmerkan, Distrito de Sormela, Vorenia'],['Fallecimiento','30.11.2156 (95 años)<br>Vardaniel, Distrito de Zolvina, Sensivo'],['Ocupación','Diseñadora gráfica y escritora'],['Estudio','Once Grados'],['Cónyuge','Torvan Kelmar (desde c. 2088)'],['Hijos','Wernher y Nita'],['Idiomas','Abaren, turfæl, italiano y turco'],['Patrimonio',UP+'17 500 millones de Markt (al fallecer)'],['Obra principal','<i>Bunetoen fon Felie</i> (2090)'],['Familia','Miyu']],
 `<p><b>Rose Miblun Miyu</b> (25.09.2061 – 30.11.2156) fue una diseñadora gráfica y escritora abarense, hija de ${LY}. Cofundó en 2100 el estudio ${OG}. Se especializó en logotipos de empresas de noticias y periódicos y en el diseño de revistas, y publicó en 2090 la novela de crimen y suspenso <i>Bunetoen fon Felie</i> («Crímenes de Felie»). Pertenece a la tercera generación de la ${FAM}.</p>
 <h2>Biografía</h2>
 <h3>Origen y familia</h3>
@@ -5487,7 +5488,7 @@ PG2('rose-miyu','Rose Miblun Miyu','Diseñadora gráfica y escritora abarense, c
 SETIMG('rose-miyu','img/88508.jpg','Rose Miblun Miyu');
 
 PG2('bramm-miyu','Bramm Miblun Miyu','Diseñador gráfico y matemático abarense, cofundador de Once Grados y creador de su programa digital.',
-[['Nombre','Bramm Miblun Miyu'],['Nacimiento','07.01.2064 (96 años)<br>Landmerkan, Distrito de Sormela, Vorenia'],['Ocupación','Matemático y diseñador gráfico'],['Estudio','Once Grados'],['Cónyuge','Sabrina Holl (desde 2099)'],['Hijos','Elan'],['Idiomas','Abaren, inglés, alemán y turfæl'],['Patrimonio','8 920 millones de Markt'],['Residencia','Landmerkan'],['Familia','Miyu']],
+[['Nombre','Bramm Miblun Miyu'],['Nacimiento','07.01.2064 (96 años)<br>Landmerkan, Distrito de Sormela, Vorenia'],['Ocupación','Matemático y diseñador gráfico'],['Estudio','Once Grados'],['Cónyuge','Sabrina Holl (desde 2099)'],['Hijos','Elan'],['Idiomas','Abaren, inglés, alemán y turfæl'],['Patrimonio',UP+'8 920 millones de Markt'],['Residencia','Landmerkan'],['Familia','Miyu']],
 `<p><b>Bramm Miblun Miyu</b> (n. 07.01.2064) es un matemático y diseñador gráfico abarense, hijo de ${LY}. Cofundó en 2100 el estudio ${OG} y creó, con tres diseñadores, el programa digital que utiliza. Su obra se caracteriza por el diseño geométrico, simétrico, sobrio y minimalista, sin color. Pertenece a la tercera generación de la ${FAM}.</p>
 <h2>Biografía</h2>
 <h3>Origen y familia</h3>
@@ -5511,6 +5512,13 @@ const sl=P['lyve-miyu'];
 if(sl)sl.html=sl.html.replace('reunidos en la familia Miyu.','reunidos en la familia Miyu. Sus tres hijos fundaron en 2100 el estudio <a href="#once-grados">Once Grados</a>.');
 const fm=P['familia-miyu'];
 if(fm){fm.html=fm.html.replace(/Láriso Miblun Miyu(?!<)/,'<a href="#lariso-miyu">Láriso Miblun Miyu</a>').replace(/Rose Miblun Miyu(?!<)/,'<a href="#rose-miyu">Rose Miblun Miyu</a>').replace(/Bramm Miblun Miyu(?!<)/,'<a href="#bramm-miyu">Bramm Miblun Miyu</a>');}
+
+if(fm){let h=fm.html;
+['Láriso','Rose','Bramm'].forEach(n=>{const full=n+' Miblun Miyu',k=n.toLowerCase().replace('á','a')+'-miyu';
+h=h.replace(new RegExp('<a href="#'+k+'">'+full+'</a>','g'),full);
+h=h.replace(new RegExp('(>|\\s)'+full+'(?=<|\\s|,|\\.)','g'),(m,p)=>p+'<a href="#'+k+'">'+full+'</a>');});
+h=h.replace('<td>c. 2058</td>','<td>12.03.2058</td>').replace('<td>c. 2061</td>','<td>25.09.2061</td>').replace('<td>c. 2064</td>','<td>07.01.2064</td>').replace('<td>2150</td>','<td>19.05.2150</td>').replace('<td>2156</td>','<td>30.11.2156</td>');
+fm.html=h;}
 })();
 
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
