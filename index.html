@@ -4974,7 +4974,7 @@ Object.assign(PG,{'Lyve Miyu Kruger':'lyve-miyu','Familia Miyu':'familia-miyu'})
 const TW=(h,rows)=>`<div class="tw"><table class="w"><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
 const L=(k,t)=>`<a href="#${k}">${t}</a>`;
 P['lyve-miyu']={t:'Lyve Miyu Kruger',ed:ed(),d:'Diseñadora gráfica autora de los escudos del Estado, de las instituciones y de las escuelas.',html:
-IB2('Lyve Miyu Kruger','Diseñadora gráfica',null,'',[
+IB2('Lyve Miyu Kruger','Diseñadora gráfica','img/lyve-miyu.jpg','Lyve Miyu Kruger en la presentación de los escudos del Estado, 2054',[
  ['Nacimiento','2027<br>Estado de Miyu'],
  ['Fallecimiento','2102 (75 años)<br>Distrito de Mersal'],
  ['Causa de muerte','Causas naturales'],
@@ -5003,7 +5003,7 @@ IB2('Lyve Miyu Kruger','Diseñadora gráfica',null,'',[
 <p>Sus diseños son la base de la identidad visual del Estado, de sus instituciones y de sus Estados. Su apellido se mantiene en cuatro generaciones de descendientes, reunidos en la ${L('familia-miyu','familia Miyu')}.</p>`
 +SEE([['familia-miyu','Familia Miyu'],['simbolos','Símbolos de Abaria'],['condecoraciones','Condecoraciones de Abaria'],['cultura','Cultura de Abaria']],'Personas de Abaria · Cultura de Abaria',NAVI)};
 
-const G2=[['Láriso Miblun Miyu','c. 2058','Kira Sonn','c. 2085'],['Rose Miblun Miyu','c. 2061','Torvan Kelmar','c. 2088'],['Bramm Miblun Miyu','c. 2064','Sabrina Holl','c. 2091']];
+const G2=[['Láriso Miblun Miyu','c. 2058','2150','Kira Sonn','c. 2085'],['Rose Miblun Miyu','c. 2061','2156','Torvan Kelmar','c. 2088'],['Bramm Miblun Miyu','c. 2064','—','Sabrina Holl','c. 2091']];
 const G3=[['Otto Miyu','2088',72,'Láriso','Nidia Torek','c. 2115'],['Doli Miyu','2091',69,'Láriso','Dirck Vlasak','c. 2118'],['Wernher Miyu','2090',70,'Rose','Bianca Strohv','c. 2117'],['Nita Miyu','2093',67,'Rose','Ronen Overt','c. 2120'],['Elan Miyu','2094',66,'Bramm','Katryn Merkaden','c. 2121']];
 const G4=[['Kaan Miyu','2117',43,'Otto Miyu'],['Aura Miyu','2120',40,'Otto Miyu'],['Ilania Miyu','2121',39,'Doli Miyu'],['Yorn Miyu','2119',41,'Wernher Miyu'],['Idalia Miyu','2122',38,'Wernher Miyu'],['Tott Miyu','2123',37,'Nita Miyu'],['Frydda Miyu','2124',36,'Elan Miyu']];
 P['familia-miyu']={t:'Familia Miyu',ed:ed(),d:'Descendencia de la diseñadora Lyve Miyu Kruger, autora de los escudos del país.',html:
@@ -5014,8 +5014,8 @@ IB2('Familia Miyu','',null,'',[
  ['Miembros','16 con el apellido Miyu y 9 por matrimonio']])
 +`<p>La <b>familia Miyu</b> es la descendencia de ${L('lyve-miyu','Lyve Miyu Kruger')}, diseñadora de los escudos del Estado, de las instituciones y de las escuelas, y de su esposo Appot Malblun. El apellido Miyu se ha mantenido como apellido familiar en cuatro generaciones.</p><div id="toc"></div>
 <h2>Origen</h2><p>La familia procede del Estado de Miyu, que formaba parte del antiguo ordenamiento territorial y hoy se integra en ${L('est-vorenia','Vorenia')}. Lyve Miyu Kruger, nacida en 2027, estudió Diseño gráfico tras la guerra de independencia y realizó entre 2050 y 2055 los escudos del país. Fue condecorada con la ${L('condecoraciones','Medalla del Mérito de la Nación')}. Falleció en 2102 en el Distrito de Mersal.</p>
-<h2>Segunda generación</h2><p>Lyve y Appot Malblun tuvieron tres hijos:</p>
-${TW(['Nombre','Nacimiento','Cónyuge','Matrimonio'],G2.map(r=>[r[0],r[1],r[2],r[3]]))}
+<h2>Segunda generación</h2><p>Lyve y Appot Malblun tuvieron tres hijos. Láriso y Rose fallecieron por causas naturales, a los 92 y 95 años; Bramm es el único que sigue con vida.</p>
+${TW(['Nombre','Nacimiento','Fallecimiento','Cónyuge','Matrimonio'],G2.map(r=>[r[0],r[1],r[2],r[3],r[4]]))}
 <h2>Tercera generación</h2><p>Los hijos de Lyve tuvieron cinco hijos en total, que en 2160 tienen entre 66 y 72 años.</p>
 ${TW(['Nombre','Nacimiento','Edad (2160)','Hijo/a de','Cónyuge','Matrimonio'],G3.map(r=>[r[0],r[1],r[2],r[3]+' Miblun Miyu',r[4],r[5]]))}
 <h2>Cuarta generación</h2><p>Los nietos de Lyve tuvieron siete hijos, bisnietos de la fundadora, de 36 a 43 años en 2160.</p>
