@@ -5027,6 +5027,127 @@ ${TW(['Nombre','Nacimiento','Edad (2160)','Hijo/a de'],G4.map(r=>[r[0],r[1],r[2]
 if(P.simbolos)P.simbolos.html=P.simbolos.html.replace('<h2>Lema y saludo</h2>',`<h2>Autoría</h2><p>Los escudos del Estado, de las instituciones, de las escuelas y de los Estados son obra de ${L('lyve-miyu','Lyve Miyu Kruger')}, diseñadora gráfica contratada para ello por el secretario de Educación y Cultura de los primeros años del Estado.</p><h2>Lema y saludo</h2>`);
 })();
 
+/* ===== Lenguas de las etnias ===== */
+(()=>{
+const TW=(h,rows)=>`<div class="tw"><table class="w"><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
+const LI=a=>`<ul class="lst">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+const VOC=(a)=>TW(['Palabra','Significado'],a);
+const add=(id,html)=>{const p=P['etnia-'+id];if(!p)return;p.html=p.html.replace(/(<h2>Lengua<\/h2><p>[\s\S]*?<\/p>)/,'$1'+html);};
+
+/* ---------- Olwor ---------- */
+add('olwor',`
+<h3>Escritura</h3>
+<p>El olwor se escribe con el <b>Llethen</b>, un sistema propio de derecha a izquierda, sin distinción de mayúsculas ni cursiva. Cada dígrafo (th, zh, gh, dh, ll, rr, nj, sh) tiene un carácter único, las vocales con signo tienen su propio trazo y existe un marcador de pausa glotal. Sus libros se abren por el lado contrario al de los libros abarenes. El alfabeto latino se emplea para transcribir, en uso digital y con personas ajenas a la etnia.</p>
+<h3>Sonidos</h3>
+<p>Tiene 37 sonidos. La sílaba es (C)(C)V(C), y los grupos consonánticos solo se forman con <i>r</i> o <i>l</i>, o con <i>sh</i> inicial. No hay sílaba tónica y la frase termina de golpe.</p>
+${TW(['Grupo','Letras y valores'],[
+['Vocales normales','a, e, i, o, u'],
+['Vocales dobles (largas)','ä [aː], ë [eː], ö [oː], ü [uː]'],
+['Vocales hundidas','å [ɒ], ė [ə]'],
+['Vocales altas','â [ɛ], ê [ɪ]'],
+['Consonantes simples','p, b, t, d, k, g (uvular [ɢ]), m, n, l, r [ɾ], s, f, v, j [j]'],
+['Consonantes propias','th [tʰ], zh [tsʰ], gh [χ], pausa glotal [ʔ]'],
+['Otras consonantes','dh [ð], ll [ɫ], rr [r], nj [ɲ], sh [ʃ]'],
+['Letras fósiles','w [w] en Olwor; c [k] en Olworcross']])}
+<p>En habla rápida cae la vocal final átona; en nombres y fórmulas rituales se conserva. Ante un sufijo que empieza por vocal, cae la vocal final de la raíz.</p>
+<h3>Gramática</h3>
+<p>El verbo va al final de la oración. Los sufijos fijados son:</p>
+${VOC([['-en','lugar'],['-ar','oriundo de'],['-ina','diminutivo'],['-ath','presencia'],['-ul','celebración']])}
+<h3>Acento de Soko</h3>
+<p>En los ranchos de Soko la primera cláusula se pronuncia con fuerza y se desvanece al final, no se usan las vocales altas y el habla es más rápida y más cortada que en las cumbres de Belovik.</p>`);
+
+/* ---------- Gotales: Bronltä ---------- */
+add('gotales',`
+<h3>Escritura y sonidos</h3>
+<p>El <b>bronltä</b> se escribe con un alfabeto latino ampliado (ç, ń, ä, ë, ö), de izquierda a derecha. Tiene 10 vocales y 16 consonantes. El orden de la oración es verbo, sujeto y objeto, y no distingue caso nominativo de acusativo.</p>
+<h3>Géneros</h3>
+<p>Tiene cinco géneros, que se marcan con partículas: <i>bo</i> (masculino), <i>ma</i> (femenino), <i>nu</i> (neutro), <i>tä</i> (objetivo) y <i>rë</i> (impersonal, que se une a <i>bo</i>, <i>ma</i> o <i>nu</i>).</p>
+<h3>Terminaciones</h3>
+${TW(['Terminación','Función'],[['-oon','verbo'],['-ell','lugar'],['-ir','dativo'],['-ńo / -ńa','hijo / hija'],['-lär','proveniente de'],['-ur','plural'],['-ben','genitivo'],['-mor','agente'],['-ittä','diminutivo'],['-sa','«con»']])}
+<h3>Pronombres y tiempos</h3>
+${TW(['Persona','Singular','Plural'],[['Primera','mi','mir'],['Segunda','tu','tur'],['Tercera masculina','—','bor'],['Tercera femenina','—','mar'],['Tercera neutra','—','nur'],['Tercera objetiva','—','tär']])}
+<p>Los posesivos añaden <i>-ben</i> al pronombre. Los tiempos se marcan con la terminación verbal: presente <i>-oon</i>, pasado <i>-ään</i>, futuro <i>-ollon</i> e imperativo <i>-uur</i>. La negación es <i>nä</i> y la pregunta se abre con <i>ba</i>.</p>
+<h3>Vocabulario</h3>
+${VOC([['märo','sol'],['çarna','luna'],['çälur','luz'],['lëmboor','noche'],['tattoro','viento'],['mooltä','lluvia'],['ballöm','río'],['boomel','agua'],['tuurbe','bosque'],['tëlbor','árbol'],['lörbä','flor'],['bärmo','piedra'],['ellömba','colina'],['bruunä','campo'],['frelli','ave'],['hubrä','fuego'],['borattu','camino'],['ellubä','casa'],['dumelä','mesa'],['mäblu','pan'],['brenuu','canto'],['soorun','voz'],['lëńoru','amigo, amiga'],['tilbë','niño, niña']])}`);
+
+/* ---------- Astrope: Strophe ---------- */
+add('astrope',`
+<h3>Escritura y sonidos</h3>
+<p>El <b>strophe</b> se escribe con un alfabeto cursivo propio que no tiene las letras a, k, v, x, j, z ni y. La <i>o</i> se lee [a], la <i>r</i> es uvular, <i>ph</i> vale [f] y se pierde la última letra de una palabra cuando es <i>n</i>, <i>m</i>, <i>t</i> o el grupo <i>-ein</i>. El orden de la oración es sujeto, verbo y objeto.</p>
+<h3>Géneros, casos y terminaciones</h3>
+<p>Tiene tres géneros (neutro, femenino y masculino) y cuatro casos: nominativo (sin marca), acusativo <i>-os</i>, dativo <i>-ew</i> y genitivo <i>-ell</i>. El orden de las piezas de una palabra es raíz, derivativo, género, número y caso.</p>
+${TW(['Categoría','Neutro','Femenino','Masculino'],[['Género','-o','-e','-us'],['Verbo (presente)','-op','-ep','-up'],['Plural','-ols','-els','-uls'],['Derivativos','-nno','-nne','-nnu'],['Sustantivos','-so','-se','-su'],['Adjetivos','-iqo','-iqe','-iqu'],['Diminutivo','-iwo','-iwe','-iwu'],['Aumentativo','-opo','-ope','-opu'],['Adverbiales','-mo','-me','-mu']])}
+<h3>Pronombres y tiempos</h3>
+${TW(['Persona','Nominativo','Acusativo','Dativo','Genitivo'],[['Yo','Mu','Muos','Muew','Muell'],['Tú','Du','Duos','Duew','Duell'],['Él','Fus','Fusos','Fusew','Fusell'],['Ella','Fe','Feos','Feew','Feell'],['Ello','Fo','Foos','Foew','Foell']])}
+<p>Plurales: <i>Mols</i> (nosotros), <i>Dols</i> (vosotros), <i>Fuls</i>, <i>Fels</i> y <i>Fols</i> (ellos, ellas, ellos neutros). Los tiempos se marcan entre la raíz y la terminación de género: presente sin marca, pasado <i>-ill-</i>, futuro <i>-um-</i> e imperativo <i>-ow</i>, invariable. La negación es <i>dow</i>, antes del verbo, y la pregunta se abre con <i>wiq</i>.</p>
+<h3>Vocabulario</h3>
+${VOC([['Fenno','fuego'],['Mollo','lluvia'],['Puqo','nieve'],['Dilo','niebla'],['Sowo','brisa'],['Wunno','sombra'],['Disso','rocío'],['Messo','hielo'],['Duppe','árbol'],['Lomme','hoja'],['Mowe','hierba'],['Dolle','vaca'],['Nolle','cabra'],['Fowe','ave'],['Susse','abeja'],['Lowe','uva'],['Qonnus','campo'],['Fodus','casa'],['Rowus','camino'],['Sennus','río'],['Dumus','pan'],['Qilus','piedra'],['Doqus','puerta'],['Wissus','ventana'],['sul-','ser, estar'],['qid-','ver'],['pod-','ir'],['mif-','comer'],['deq-','dar'],['lof-','cuidar']])}`);
+
+/* ---------- Molsa: Ștrape ---------- */
+add('molsa',`
+<h3>Escritura y sonidos</h3>
+<p>El <b>ștrape</b> conserva el alfabeto, la escritura y la fonética del strophe, con siete reglas de transformación. Se añade la letra <i>ș</i>, que representa el sonido [θ] y marca un sonido «bajo». No tiene las letras o, f ni w. Su gramática es la del strophe: orden sujeto, verbo y objeto, tres géneros y terminaciones propias. Alrededor del 15 % de las raíces proceden del abaren y se adaptan a sus reglas.</p>
+<h3>Las siete reglas</h3>
+${TW(['Regla','Cambio'],[['1','o pasa a a'],['2','f pasa a p'],['3','w pasa a b'],['4','se pierde la s final de las palabras masculinas (-us pasa a -u)'],['5','las consonantes dobles se simplifican, salvo ll y nn'],['6','la q se lee [kw] al inicio de palabra y [k] en medio'],['7','la s inicial pasa a ș y se lee [θ]; la s en medio de palabra sigue siendo [s]']])}
+<h3>Acentos</h3>
+${TW(['Rasgo','Ștrape de la capital','Ștrape de las colonias'],[['t y n ante e o i','Palatalizadas [tʲ], [nʲ]','Sin palatalizar'],['h tras vocal anterior','[ç]','[h]'],['n, m, t finales','Se conservan','Se pierden'],['r','Uvular [ʁ], más fricativa','Uvular [ʁ], más vibrante'],['Ritmo','Cerrado y ágil, frases cortas','Pausado, con la penúltima sílaba larga'],['Oclusivas iniciales','Sin soplo','Con soplo, [pʰ], [tʰ]']])}
+<h3>Vocabulario</h3>
+${VOC([['Șarine Dueb','buenos días'],['Benne Dueb','buenas noches'],['Ladim Dueb','gracias'],['Dab','no'],['Mu, Du, Pu, Pe, Pa','pronombres de primera, segunda y tercera persona'],['Damu','país'],['Șide','cultura'],['Tamu','padre'],['Mume','madre'],['Pilu','hijo'],['Pile','hija'],['Lanu','abuelo'],['Lane','abuela'],['Lemu','amigo'],['Hume','persona'],['Delme','día'],['Nasle','noche'],['Hada','hoy'],['Pele','ayer'],['Lemde','año'],['Beple','semana'],['Male','mano'],['Apel','ojo'],['Duble','boca'],['Șulde','cabeza'],['Qarme','corazón'],['Pilde','pie'],['Lade','aldea'],['Șildu','ciudad'],['Rable','calle'],['Lemadu','escuela'],['Lupadu','mercado'],['Dimu','iglesia'],['Tublpadu','hospital'],['Buqu','libro'],['Gelda','dinero'],['Buqupadu','biblioteca'],['Qannu','campo'],['Șennu','río'],['Penna','fuego'],['Benne','estrella'],['Pabe','ave'],['Șarine','luz']])}`);
+
+/* ---------- Colosso: Colusa ---------- */
+add('colosso',`
+<h3>Escritura y sonidos</h3>
+<p>El <b>colusa</b> usa un alfabeto latino de 19 letras, sin k, q, h, z, x ni j, y unos 32 sonidos. Cada letra vale un solo sonido y el habla no tiene melodía: todas las sílabas pesan igual, el tono es constante y las consonantes finales se pronuncian completas. La <i>r</i> es uvular.</p>
+${TW(['Escritura','Sonido'],[['tt, pp, cc','[tʼ] [pʼ] [kʼ], eyectivas'],['ll frente a l','[ɫ] frente a [l]'],['sc','[ʃ]'],['st','[ʂt]'],['ng','[ŋ]'],['gn','[ɲ]'],['cu','[kw]'],['cs','[ks]'],['ts','[ts]'],['w','[w]'],['y','[ɪ]'],['ai, au, ei','diptongos [aɪ] [aʊ] [eɪ]'],['e̊, ů, o̊','vocales hundidas [ə] [ʊ] [ɔ]'],['ä, ë, ö, ü','vocales largas']])}
+<h3>Gramática</h3>
+<p>El orden de la oración es verbo, objeto y sujeto. Tiene cinco géneros (neutro, femenino, masculino, animado e inanimado) y no tiene casos. El verbo concuerda con el género del sujeto.</p>
+${TW(['Categoría','Neutro','Femenino','Masculino','Animado','Inanimado'],[['Nombre de persona o cosa','-ot','-at','-ut','-et','-it'],['Verbo (presente)','-ong','-ang','-ung','-eng','-ing'],['Plural','-ols','-als','-uls','-els','-ils']])}
+${TW(['Persona','Pronombre'],[['Yo','men'],['Tú','tyn'],['Nosotros','nes'],['Vosotros','wys'],['Tercera persona','ut (él), at (ella), ot (neutro), et (animado), it (inanimado)'],['Tercera plural','uls, als, ols, els, ils']])}
+<p>Los posesivos añaden <i>-ald</i> al pronombre. Los tiempos se marcan entre la raíz y la terminación: pasado <i>-ed-</i>, futuro <i>-wil-</i> e imperativo <i>-ow</i>, invariable. La negación es <i>nyt</i>. Para hijo e hija de se usan <i>-bir</i> y <i>-bil</i>.</p>
+<h3>Vocabulario</h3>
+${VOC([['fyrot','fuego'],['reinot','lluvia'],['wyndot','viento'],['nysot','nieve'],['sunot','sol'],['tymot','tiempo'],['wacuot','agua'],['lydrot','luz'],['nactot','noche'],['dytot','día'],['lyfot','vida'],['pacsot','paz'],['cauet','vaca'],['capret','cabra'],['byrdet','ave'],['arbret','árbol'],['floret','flor'],['graset','hierba'],['orsalet','caballo'],['bufalet','búfalo'],['rabnet','conejo'],['turget','pavo'],['dognet','perro'],['catmet','gato'],['domit','casa'],['stretit','calle'],['stonit','piedra'],['dorit','puerta'],['bredit','pan'],['citit','ciudad'],['tabmit','mesa'],['librit','libro'],['mertrit','mercado'],['eclisit','iglesia'],['scolit','escuela'],['platsit','plaza'],['patrut / matrat','padre / madre'],['filut / filat','hijo / hija'],['frendut / frendat','amigo / amiga'],['braflut / braflat','hermano / hermana'],['mestrut / mestrat','maestro / maestra'],['negfinut / negfinat','vecino / vecina'],['esb-','ser, estar'],['gir-','ir'],['sid-','ver'],['mang-','comer'],['dap-','dar'],['cuid-','cuidar'],['splas-','hablar'],['cab-','tener'],['weld-','querer'],['lyb-','vivir'],['orat-','rezar'],['labr-','trabajar']])}`);
+
+/* ---------- Torfeld: Turfæl ---------- */
+add('torfeld',`
+<h3>Escritura y sonidos</h3>
+<p>El <b>turfæl</b> tiene 22 letras: a, b, c, ç, d, e, f, g, h, i, l, m, n, o, p, r, t, u, w y x, además de æ, œ, ä, ë, ö, o̊ y ů. No existen k, v, j, y, q, z ni s. Es una lengua retrofleja y fricativa, con las oclusivas suavizadas, de modo que casi no hay explosiones. No se escriben diptongos: se usan æ y œ.</p>
+${TW(['Letra','Sonido'],[['p, t, c','[p] [t] [k]; c es siempre dura'],['b, d, g','[β] [ð] [ɣ], fricativas'],['f, h','[f] [x]'],['ç','[s]'],['x','[ʂ]'],['m, n, l, w','[m] [n] [l] [w]'],['r','[ɻ]'],['tr, dr','[ʈ] [ɖ]'],['nr, lr','[ɳ] [ɭ]'],['tx','[ʈʂ]'],['tç','[ts]'],['a, e, i, o, u','[ɐ] [ɛ] [i] [ɔ] [u]'],['ä, ë, ö','[ɐː] [ɛː] [ɔː]'],['æ, œ','[æ] [œ]'],['o̊, ů','[ɔˤ] [uˤ], faríngeas']])}
+<h3>Gramática</h3>
+<p>El orden de la oración es verbo, objeto y sujeto; en las preguntas es objeto, verbo y sujeto. Tiene cinco géneros y seis casos: nominativo, acusativo, dativo, genitivo, vocativo y ablativo. El orden de las piezas de una palabra es raíz, derivativo, apreciativo, género, número y caso.</p>
+${TW(['Categoría','Neutro','Femenino','Masculino','Animado','Inanimado'],[['Género','-om','-am','-um','-em','-im'],['Plural','-olr','-alr','-ulr','-elr','-ilr'],['Verbo (presente)','-onr','-anr','-unr','-enr','-inr'],['Diminutivo','-otx','-atx','-utx','-etx','-itx'],['Aumentativo','-oh','-ah','-uh','-eh','-ih']])}
+${TW(['Casos','Terminación'],[['Nominativo','sin marca'],['Acusativo','-ur'],['Dativo','-eg'],['Genitivo','-ëd'],['Vocativo','-ö'],['Ablativo','-af']])}
+<p>Otras terminaciones: sustantivos <i>-utr</i>, adjetivos <i>-aç</i>, adverbiales <i>-eb</i> y derivativos <i>-idr</i>.</p>
+<h3>Pronombres y tiempos</h3>
+${TW(['Persona','Pronombre'],[['Yo','mun'],['Tú','dul'],['Nosotros','mur'],['Vosotros','dur'],['Tercera persona','um (él), am (ella), om (neutro), em (animado), im (inanimado)'],['Tercera plural','ulr, alr, olr, elr, ilr']])}
+<p>Los casos se añaden al pronombre. Los tiempos se marcan entre la raíz y la terminación: pasado <i>-ed-</i>, futuro <i>-ul-</i> e imperativo <i>-ëh</i>, invariable. Con «yo» y «tú» el verbo va en neutro. La negación es <i>ne</i>, antes del verbo, y provoca una mutación de la consonante inicial (p a b, t a d, c a g, f a w). La lengua tiene siete tipos de irregularidades: verbos fuertes, suplétivos, defectivos, rección de caso, mutación, plurales irregulares y casos irregulares.</p>
+<h3>Vocabulario</h3>
+${VOC([['Unom','agua'],['Tolom','fuego'],['Argom','luz'],['Hänom','noche'],['Ugom','día'],['Reom','lluvia'],['Uitom','viento'],['Lunom','nieve'],['Pugem','árbol'],['Lulem','flor'],['Belem','hierba'],['Buhem','vaca'],['Getem','cabra'],['Dinem','pavo'],['Etxim','casa'],['Tänim','calle'],['Harim','piedra'],['Doarim','puerta'],['Legim','pan'],['Hirim','ciudad'],['Aitum / Emam','padre / madre'],['Bernum / Bernam','hijo / hija'],['Lagum / Lagam','amigo / amiga'],['wel-','ser, estar'],['gem-','ir'],['näg-','ver'],['mäg-','comer'],['dun-','dar'],['höl-','cuidar'],['räg-','hablar'],['hab-','tener'],['wol-','querer'],['leb-','vivir'],['tör-','trabajar'],['tëd-','saber'],['dolm-','dormir'],['drin-','beber'],['cirb-','escribir']])}
+<h3>Acento de Luzien</h3>
+<p>Existe un único acento, el de las colonias más alejadas, en el noreste de Luzien, llamado <b>luçienaç</b>. Conserva la fonética y la estructura de la lengua y añade sonidos africados que dependen de la posición.</p>
+${TW(['Posición','Cambio'],[['Inicio de palabra','p, t, c pasan a [pf], [ts] y [kx]'],['Entre vocales','b, d, g añaden una oclusiva delante: [bβ], [dð], [gɣ]'],['Final de palabra','h, f y ç pasan a [kx], [pf] y [ts]'],['Ante i o u','ç y x pasan a [ts] y [ʈʂ]']])}
+<p>Las africadas son más largas y las vocales de alrededor se acortan, por lo que el habla resulta más cortante que la estándar.</p>`);
+
+/* ---------- Crontos: Cronts ---------- */
+add('crontos',`
+<h3>Escritura y sonidos</h3>
+<p>El <b>cronts</b> [kʼronts] se escribe de arriba abajo, en columnas que se leen de izquierda a derecha. Tiene 19 letras, de trazo continuo y cursivo: a, b, c, d, e, f, g, h, i, j, l, m, n, o, p, r, s, t y u. No tiene k, q, v, w, x, y ni z.</p>
+${TW(['Grupo','Letras y valores'],[['Eyectivas','p, t, c'],['Africadas','ts, ds, ch, j, pf, tl'],['Sonoras','b, d, g'],['Fricativas','f, s, h'],['Nasales y líquidas','m, n, l, r'],['Vocales','i, e, u, o, a [ɐ]']])}
+<p>La vocal inicial lleva una marca de clase: <i>å</i> señala un objeto (con golpe glotal), <i>â</i> un lugar (con aspiración), <i>ä</i> un nombre propio (con consonante larga) y la vocal simple, un nombre común. Tras una consonante nasal, las eyectivas pierden la explosión; <i>ts</i> ante <i>i</i> suena [tʃ]; la <i>r</i> inicial es larga.</p>
+<h3>Acentos</h3>
+<p>Tiene tres acentos: el de Occidente, que es la base, el de Oriente y el Costero. Se distinguen en la entonación de las preguntas y las exclamaciones y en el ritmo.</p>
+<h3>Gramática</h3>
+<p>El orden de la oración es objeto, verbo y sujeto; en las preguntas y las exclamaciones es objeto, sujeto y verbo. Tiene cinco géneros y seis casos. El orden de las piezas de una palabra es raíz, derivativo, apreciativo, género, número y caso.</p>
+${TW(['Categoría','Neutro','Femenino','Masculino','Animado','Inanimado'],[['Género','-ots','-ats','-uts','-ets','-its'],['Plural','-och','-ach','-uch','-ech','-ich'],['Verbo (presente)','-oj','-aj','-uj','-ej','-ij'],['Diminutivo','-opf','-apf','-upf','-epf','-ipf'],['Aumentativo','-ods','-ads','-uds','-eds','-ids']])}
+${TW(['Casos','Terminación'],[['Nominativo','sin marca'],['Acusativo','-on'],['Dativo','-eb'],['Genitivo','-ul'],['Vocativo','-a'],['Ablativo','-ag']])}
+<p>Otras terminaciones: sustantivos <i>-urs</i>, adjetivos <i>-ast</i>, adverbiales <i>-elf</i> y derivativos <i>-ilm</i>.</p>
+<h3>Pronombres y tiempos</h3>
+${TW(['Persona','Pronombre'],[['Yo','mo'],['Tú','to'],['Nosotros','moch'],['Vosotros','toch'],['Tercera persona','uts (él), ats (ella), ots (neutro), ets (animado), its (inanimado)'],['Tercera plural','uch, ach, och, ech, ich']])}
+${TW(['Tiempo','Marca','Uso'],[['Presente','sin marca','lo que ocurre ahora'],['Pasado','-ts-','lo ya ocurrido'],['Futuro','-ch-','lo que ocurrirá'],['Atemporal personal','-pf-','lo que alguien hace o es siempre'],['Atemporal impersonal','-tl-','lo que es verdad siempre; no lleva sujeto'],['Imperativo','-ec','invariable']])}
+<p>La negación es <i>nap</i>, antes del verbo, y vuelve africada la consonante inicial que sigue (p a pf, t a ts, c a ch, d a ds). Los verbos <i>mil-</i>, <i>turc-</i> y <i>delb-</i> no tienen atemporal impersonal. Cuatro verbos cambian la vocal en el pasado (<i>dod-</i>, <i>hab-</i>, <i>sat-</i> y <i>delb-</i>), y <i>bel-</i> y <i>cam-</i> usan otra raíz en pasado (<i>fud-</i> y <i>fod-</i>).</p>
+<h3>Vocabulario</h3>
+${VOC([['nurots','agua'],['fotlots','fuego'],['tsupits','casa'],['bel-','ser, estar'],['cam-','ir'],['tisp-','ver'],['mesc-','comer'],['dod-','dar'],['gard-','cuidar'],['pral-','hablar'],['hab-','tener'],['delb-','querer'],['lib-','vivir'],['trab-','trabajar'],['sat-','saber'],['mil-','amar'],['turc-','respetar'],['sembr-','sembrar'],['crij-','criar']])}`);
+})();
+
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
 (()=>{
 const rx=/(<th[^>]*>\s*(?:Nacimiento|Fallecimiento)\s*<\/th>\s*<td[^>]*>)([\s\S]*?)(<\/td>)/g;
