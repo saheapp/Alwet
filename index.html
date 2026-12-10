@@ -5005,21 +5005,24 @@ IB2('Lyve Miyu Kruger','Diseñadora gráfica','img/lyve-miyu.jpg','Lyve Miyu Kru
 
 const G2=[['Láriso Miblun Miyu','c. 2058','2150','Kira Sonn','c. 2085'],['Rose Miblun Miyu','c. 2061','2156','Torvan Kelmar','c. 2088'],['Bramm Miblun Miyu','c. 2064','—','Sabrina Holl','c. 2091']];
 const G3=[['Otto Miyu','2088',72,'Láriso','Nidia Torek','c. 2115'],['Doli Miyu','2091',69,'Láriso','Dirck Vlasak','c. 2118'],['Wernher Miyu','2090',70,'Rose','Bianca Strohv','c. 2117'],['Nita Miyu','2093',67,'Rose','Ronen Overt','c. 2120'],['Elan Miyu','2094',66,'Bramm','Katryn Merkaden','c. 2121']];
-const G4=[['Kaan Miyu','2117',43,'Otto Miyu'],['Aura Miyu','2120',40,'Otto Miyu'],['Ilania Miyu','2121',39,'Doli Miyu'],['Yorn Miyu','2119',41,'Wernher Miyu'],['Idalia Miyu','2122',38,'Wernher Miyu'],['Tott Miyu','2123',37,'Nita Miyu'],['Frydda Miyu','2124',36,'Elan Miyu']];
+const G4=[['Kaan Miyu','2117',43,'Otto Miyu','Sabine Von Donnersmarck'],['Aura Miyu','2120',40,'Otto Miyu','Esteban Lang'],['Ilania Miyu','2121',39,'Doli Miyu','Rolf Corbin'],['Yorn Miyu','2119',41,'Wernher Miyu','Maeve Faeleen'],['Idalia Miyu','2122',38,'Wernher Miyu','Hendrik Vaisanen'],['Tott Miyu','2123',37,'Nita Miyu','Lena Marketen'],['Frydda Miyu','2124',36,'Elan Miyu','Ansel Kenedy']];
+const G5=[['Merletta Miyu',2136,'Kaan'],['Soren Miyu',2140,'Kaan'],['Linnea Miyu',2143,'Kaan'],['Ansgar Miyu',2145,'Kaan'],['Danica Miyu',2141,'Aura'],['Teodor Miyu',2143,'Aura'],['Ilse Miyu',2145,'Aura'],['Caoimhe Miyu',2140,'Ilania'],['Bastien Miyu',2142,'Ilania'],['Odile Miyu',2144,'Ilania'],['Ronan Miyu',2138,'Yorn'],['Fiora Miyu',2141,'Yorn'],['Emeric Miyu',2144,'Yorn'],['Cordelia Miyu',2141,'Idalia'],['Lucan Miyu',2143,'Idalia'],['Marit Miyu',2145,'Idalia'],['Alaric Miyu',2142,'Tott'],['Noelle Miyu',2145,'Tott'],['Iren Miyu',2143,'Frydda'],['Jorin Miyu',2145,'Frydda']];
 P['familia-miyu']={t:'Familia Miyu',ed:ed(),d:'Descendencia de la diseñadora Lyve Miyu Kruger, autora de los escudos del país.',html:
-IB2('Familia Miyu','',null,'',[
+IB2('Familia Miyu','','img/103410.png','Escudo de la familia Miyu',[
  ['Fundadora',L('lyve-miyu','Lyve Miyu Kruger')+' (2027 – 2102)'],
  ['Origen','Madison (Wisconsin); desde 2044, Estado de Miyu (hoy en '+L('est-vorenia','Vorenia')+')'],
- ['Generaciones','Cuatro'],
- ['Miembros','16 con el apellido Miyu y 9 por matrimonio']])
-+`<p>La <b>familia Miyu</b> es la descendencia de ${L('lyve-miyu','Lyve Miyu Kruger')}, diseñadora de los escudos del Estado, de las instituciones y de las escuelas, y de su esposo Appot Malblun. El apellido Miyu se ha mantenido como apellido familiar en cuatro generaciones.</p><div id="toc"></div>
-<h2>Origen</h2><p>La familia tiene su origen en Madison, Wisconsin, en lo que entonces eran los Estados Unidos. En 2044 se instaló en el Estado de Miyu, del antiguo ordenamiento territorial, hoy integrado en ${L('est-vorenia','Vorenia')}. Lyve Miyu Kruger, nacida en 2027, estudió Diseño gráfico después de la guerra de independencia y diseñó entre 2050 y 2055 los escudos del país. Fue condecorada con la ${L('condecoraciones','Medalla del Mérito de la Nación')}. Falleció en 2102 en el Distrito de Mersal.</p>
+ ['Generaciones','Cinco'],
+ ['Miembros','36 con el apellido Miyu y 16 por matrimonio']])
++`<p>La <b>familia Miyu</b> es la descendencia de ${L('lyve-miyu','Lyve Miyu Kruger')}, diseñadora de los escudos del Estado, de las instituciones y de las escuelas, y de su esposo Appot Malblun. El apellido Miyu se ha mantenido como apellido familiar en cinco generaciones.</p><div id="toc"></div>
+<h2>Origen</h2><p>La familia tiene su origen en Madison, Wisconsin, en lo que entonces eran los Estados Unidos. En 2044 se instaló en el Estado de Miyu, del antiguo ordenamiento territorial, hoy integrado en ${L('est-vorenia','Vorenia')}. Lyve Miyu Kruger, nacida en 2027, estudió Diseño gráfico después de la guerra de independencia y diseñó entre 2050 y 2055 los escudos del país. Fue condecorada con la ${L('condecoraciones','Medalla del Mérito de la Nación')}. Falleció el 21 de noviembre de 2102 en Rondanus, Distrito de Valsol, Estado de Vorenia.</p>
 <h2>Segunda generación</h2><p>Lyve y Appot Malblun tuvieron tres hijos. Láriso y Rose fallecieron por causas naturales, a los 92 y 95 años; Bramm es el único que sigue con vida.</p>
 ${TW(['Nombre','Nacimiento','Fallecimiento','Cónyuge','Matrimonio'],G2.map(r=>[r[0],r[1],r[2],r[3],r[4]]))}
 <h2>Tercera generación</h2><p>Los hijos de Lyve tuvieron cinco hijos en total, que en 2160 tienen entre 66 y 72 años.</p>
 ${TW(['Nombre','Nacimiento','Edad (2160)','Hijo/a de','Cónyuge','Matrimonio'],G3.map(r=>[r[0],r[1],r[2],r[3]+' Miblun Miyu',r[4],r[5]]))}
 <h2>Cuarta generación</h2><p>Los nietos de Lyve tuvieron siete hijos, bisnietos de la fundadora, de 36 a 43 años en 2160.</p>
-${TW(['Nombre','Nacimiento','Edad (2160)','Hijo/a de'],G4.map(r=>[r[0],r[1],r[2],r[3]]))}
+${TW(['Nombre','Nacimiento','Edad (2160)','Hijo/a de','Cónyuge'],G4.map(r=>[r[0],r[1],r[2],r[3],r[4]]))}
+<h2>Quinta generación</h2><p>Los bisnietos de Lyve tuvieron veinte hijos, tataranietos de la fundadora, de 15 a 24 años en 2160. Todos llevan el apellido Miyu.</p>
+${TW(['Nombre','Nacimiento','Edad (2160)','Hijo/a de'],G5.map(r=>[r[0],r[1],2160-r[1],r[2]+' Miyu']))}
 <h2>Miembros destacados</h2><p>Lyve Miyu Kruger es el único miembro de la familia con página propia.</p>`
 +SEE([['lyve-miyu','Lyve Miyu Kruger'],['simbolos','Símbolos de Abaria'],['familias','Familias de dinero viejo'],['familia','Familia Xopa']],'Personas de Abaria · Cultura de Abaria',NAVI)};
 
