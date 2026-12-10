@@ -5225,6 +5225,64 @@ G('torfeld','',[['Fiestas',103379,'Mesa de gala con candelabros.']]);
 G('crontos','',[['Fiestas',103376,'Danza con antorchas en el bosque.']]);
 })();
 
+/* ===== Palacios de Abaria ===== */
+(()=>{
+const L=(k,t)=>`<a href="#${k}">${t}</a>`;
+const PAL=(k,t,d,rows,html,see,img,cap)=>{P[k]={t,ed:ed(),d,html:IB2(t,'',img||null,cap||'',rows)+html+SEE(see,'Palacios de Abaria · Cultura de Abaria')};if(PG)PG[t]=k;};
+const FAM='la familia del <a href="#lider">Líder del Estado</a>';
+const SEEP=[['cultura','Cultura de Abaria'],['klarbau','Klarbau'],['palacio-bremell','Palacio de Brëmell']];
+const otros=[
+ ['palacio-madre-patria','Palacio Madre Patria','Neoclásico','Cinco pisos','Piedra blanca; pórtico monumental','Kerza, capital del Estado de Belovik','est-belovik','Belovik',
+  'Kerza, capital del Estado de <a href="#est-belovik">Belovik</a>','El edificio es de estilo neoclásico y tiene cinco pisos. Su fachada es de piedra blanca y está presidida por un pórtico monumental.'],
+ ['palacio-danzine','Palacio Danzine','Barroco','Cuatro pisos','Gran salón de baile revestido de espejos','Merval, capital del Estado de Sensivo','est-sensivo','Sensivo',
+  'Merval, capital del Estado de <a href="#est-sensivo">Sensivo</a>','El edificio es de estilo barroco y tiene cuatro pisos. Cuenta con un gran salón de baile revestido de espejos.'],
+ ['palacio-catalina','Palacio Catalina','Gótico','Tres pisos','Torres y vitrales; sobre una colina','Talveno, Distrito de Toreva (Sensivo)','est-sensivo','Sensivo',
+  'Talveno, en el Distrito de Toreva, Estado de <a href="#est-sensivo">Sensivo</a>','El edificio es de estilo gótico y tiene tres pisos. Se levanta sobre una colina y cuenta con torres y vitrales.'],
+ ['palacio-lepem','Palacio Lepém','Barroco','Tres pisos','Estucos blancos con detalles dorados','Velosa, Distrito de Dovlar (Soko)','est-soko','Soko',
+  'Velosa, en el Distrito de Dovlar, Estado de <a href="#est-soko">Soko</a>','El edificio es de estilo barroco y tiene tres pisos. Su fachada es de estucos blancos con detalles dorados.'],
+ ['palacio-rojo','Palacio Rojo','Gótico','Cuatro pisos','Piedra roja','Torelo, Distrito de Nesvik (Miravia)','est-miravia','Miravia',
+  'Torelo, en el Distrito de Nesvik, Estado de <a href="#est-miravia">Miravia</a>','El edificio es de estilo gótico y tiene cuatro pisos. Está construido en piedra roja.'],
+ ['palacio-tirsone','Palacio Tirsone','Neoclásico','Tres pisos','Piedra oscura; patio central','Silvanoa, Distrito de Kerval (Vostok)','est-vostok','Vostok',
+  'Silvanoa, en el Distrito de Kerval, Estado de <a href="#est-vostok">Vostok</a>','El edificio es de estilo neoclásico y tiene tres pisos. Está construido en piedra oscura y se organiza en torno a un patio central.']
+];
+otros.forEach(([k,t,est,pis,mat,ubi,sk,sn,ubl,arq])=>{
+ PAL(k,t,`Palacio de ${est.toLowerCase()} en ${sn}.`,[['Ubicación',ubi],['Estilo',est],['Plantas',pis],['Rasgos',mat],['Uso','Palacio de '+'la familia del Líder del Estado']],
+ `<p>El <b>${t}</b> es un palacio de estilo ${est.toLowerCase()} situado en ${ubl}. Forma parte de los palacios que utiliza ${FAM}.</p><div id="toc"></div>
+<h2>Ubicación</h2><p>Se encuentra en ${ubl}.</p>
+<h2>Arquitectura</h2><p>${arq}</p>`,
+ [[sk,'Estado de '+sn],...SEEP]);
+});
+PAL('palacio-lupen','Palacio de Lupen','Palacio barroco en Orma, Estado de Or.',
+ [['Nombre en abaren','Palat Lupen'],['Ubicación','Orma, Estado de Or (fuera de la Ciudad Autónoma de Or)'],['Estilo','Barroco'],['Plantas','Tres pisos y buhardillas'],['Fachada','Rosa, con relieves y esculturas'],['Uso','Casa de la familia del Líder del Estado']],
+ `<p>El <b>Palacio de Lupen</b> (en abaren, <i>Palat Lupen</i>) es un palacio barroco situado en Orma, Estado de <a href="#est-or">Or</a>, fuera de la <a href="#ciudad-or">Ciudad Autónoma de Or</a>. Es la casa de ${FAM}.</p><div id="toc"></div>
+<h2>Ubicación</h2><p>Se encuentra en Orma, capital del Estado de Or. Queda fuera de los límites de la Ciudad Autónoma de Or, donde está la <a href="#casa-gobierno">Casa de Gobierno de Abaria</a>.</p>
+<h2>Arquitectura</h2><p>El edificio es de estilo barroco, con tres pisos y buhardillas. Su fachada es de color rosa, con un frontón de relieves en el centro y esculturas a ambos lados del acceso. Tiene un pórtico de columnas en la planta baja y ventanas enmarcadas con molduras.</p>`,
+ [['est-or','Estado de Or'],['ciudad-or','Ciudad Autónoma de Or'],['casa-gobierno','Casa de Gobierno de Abaria'],...SEEP],'img/103394.jpg','Palacio de Lupen.');
+PAL('palacio-catela','Palacio de Catela','Casona neoclásica entre los Estados de Catela y Valleska.',
+ [['Ubicación','Límite entre los Estados de Catela y Valleska'],['Estilo','Neoclásico'],['Tipo','Casona'],['Uso','Reuniones y fiestas de la familia del Líder del Estado']],
+ `<p>El <b>Palacio de Catela</b> es una casona de estilo neoclásico situada entre los Estados de <a href="#est-catela">Catela</a> y <a href="#est-valleska">Valleska</a>. En él se celebran las reuniones y las fiestas de ${FAM}.</p><div id="toc"></div>
+<h2>Ubicación</h2><p>Se encuentra en el límite entre los Estados de Catela y Valleska.</p>
+<h2>Arquitectura</h2><p>El edificio es una casona de estilo neoclásico.</p>`,
+ [['est-catela','Estado de Catela'],['est-valleska','Estado de Valleska'],...SEEP]);
+PAL('casa-gobierno','Casa de Gobierno de Abaria','Sede del Gobierno de Abaria en la Ciudad Autónoma de Or.',
+ [['Nombre en abaren','Regirshuis Abaria'],['Ubicación','Ciudad Autónoma de Or'],['Plantas','Tres pisos'],['Materiales','Arenisca blanca y piedra de cantera naranja; columnas de mármol'],['Función','Sede del Gobierno; residencia de la familia del Líder del Estado']],
+ `<p>La <b>Casa de Gobierno de Abaria</b> (en abaren, <i>Regirshuis Abaria</i>) es el edificio sede del Gobierno de Abaria, en la <a href="#ciudad-or">Ciudad Autónoma de Or</a>. Es también la residencia de ${FAM}.</p><div id="toc"></div>
+<h2>Ubicación</h2><p>Se encuentra en la Ciudad Autónoma de Or, en una plaza pequeña.</p>
+<h2>Arquitectura</h2><p>El edificio tiene tres pisos. Está construido en arenisca blanca, con piedra de cantera naranja y columnas de mármol.</p>`,
+ [['ciudad-or','Ciudad Autónoma de Or'],['politica','Política de Abaria'],['lider','Líder del Estado de Abaria'],['palacio-lupen','Palacio de Lupen']]);
+PAL('palacio-provisional','Palacio Provisional','Antigua sede de la segunda capital, en Zelkornel (Xopa).',
+ [['Ubicación','Zelkornel, Distrito de Zelkorn (Xopa)'],['Período','2052 – 2054'],['Función','Sede de la segunda capital'],['Fin','Ocupado por México en 2054']],
+ `<p>El <b>Palacio Provisional</b> fue la sede de la segunda capital del país entre 2052 y 2054, durante la <a href="#guerra-abaro-mexicana">guerra con México</a>. Se encuentra en Zelkornel, en el Distrito de Zelkorn, Estado de <a href="#est-xopa">Xopa</a>. México lo ocupó en 2054.</p><div id="toc"></div>
+<h2>Ubicación</h2><p>Zelkornel es uno de los <a href="#pueblos-magicos">pueblos mágicos</a> del Estado de Xopa. El Palacio Provisional es uno de sus seis edificios históricos.</p>
+<h2>Historia</h2><p>El Gobierno lo utilizó como sede entre 2052 y 2054, mientras duró la guerra con México. En 2054 las tropas mexicanas ocuparon el edificio. En 2055 se firmó en Zelkornel, en la Sala del Acta de Devolución, la devolución de los territorios.</p>`,
+ [['est-xopa','Estado de Xopa'],['guerra-abaro-mexicana','Guerra abaro-mexicana'],['historia','Historia de Abaria'],['pueblos-magicos','Pueblos mágicos']]);
+
+/* caja de Abaria: se retira el mapa y se pone el Palacio de Lupen */
+P.abaria.html=P.abaria.html.replace(/<div class="c"><div class="mapbox"><img src="mapa\.png"[^>]*><\/div><small class="cap">[^<]*<\/small><\/div>/,'<div class="c"><img src="img/103394.jpg" alt="Palacio de Lupen"><small class="cap"><a href="#palacio-lupen">Palacio de Lupen</a>, Orma</small></div>');
+/* enlace de la sede del Gobierno desde Or */
+P['ciudad-or'].html=P['ciudad-or'].html.replace('<li>Sede del <a href="#politica">Gobierno de Abaria</a>.</li>','<li>Sede del <a href="#politica">Gobierno de Abaria</a>, en la <a href="#casa-gobierno">Casa de Gobierno de Abaria</a>.</li>');
+})();
+
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
 (()=>{
 const rx=/(<th[^>]*>\s*(?:Nacimiento|Fallecimiento)\s*<\/th>\s*<td[^>]*>)([\s\S]*?)(<\/td>)/g;
@@ -5258,7 +5316,7 @@ const CATS=[
  {id:'servicios',n:'Servicios públicos',d:'Infraestructura, emergencias, policía y salud civil.',g:()=>[['General',['servicios','infraestructura','nucleares','cosima','oii']],['Fuerzas de servicio civil',['ongs','onp','onb','ons']]]},
  {id:'educacion',n:'Educación',d:'Sistema educativo e institutos.',g:()=>[['Artículos',['educacion']]]},
  {id:'sociedad',n:'Sociedad',d:'Etnias y costumbres.',g:()=>[['General',['demografia','censo-2146','religion','simbolos','etnias','saludos']],['Etnias',VA.etnias.map(e=>'etnia-'+e.id)]]},
- {id:'cultura',n:'Cultura',d:'Arte, música, letras, vida nocturna y deporte.',g:()=>[['Artículos',['cultura','klarbau','ilvaren','apolon','arte-purista','werktasp','sten','voss','creadores-lexico','fronkel','gwen-sat','antonella-voon-braan','florencia-rellau','braven','medios','ovlankrit','creencias','festividades','vellonar','musicos','personas-cultura','cendra-bolastel','lyve-miyu','familia-miyu']],['Ligas y federaciones',['ligas-futbol','liga-premier','liga-profesional','liga-nacional','hockey','otros-deportes']],['Deporte',['deporte','mundiales','copas','medallero','spardt']],['Discotecas',['discotecas',...CLUBS.map(c=>c[0]),'fagaranhaint']]]},
+ {id:'cultura',n:'Cultura',d:'Arte, música, letras, vida nocturna y deporte.',g:()=>[['Artículos',['cultura','klarbau','ilvaren','apolon','arte-purista','werktasp','sten','voss','creadores-lexico','fronkel','gwen-sat','antonella-voon-braan','florencia-rellau','braven','medios','ovlankrit','creencias','festividades','vellonar','musicos','personas-cultura','cendra-bolastel','lyve-miyu','familia-miyu']],['Palacios',['casa-gobierno','palacio-lupen','palacio-catela','palacio-madre-patria','palacio-danzine','palacio-catalina','palacio-lepem','palacio-rojo','palacio-tirsone','palacio-provisional','palacio-bremell']],['Ligas y federaciones',['ligas-futbol','liga-premier','liga-profesional','liga-nacional','hockey','otros-deportes']],['Deporte',['deporte','mundiales','copas','medallero','spardt']],['Discotecas',['discotecas',...CLUBS.map(c=>c[0]),'fagaranhaint']]]},
  {id:'tradiciones',n:'Tradiciones',d:'Fiestas, gastronomía, leyendas e indumentaria.',g:()=>[['Artículos',['fiestas','gastronomia','leyendas','indumentaria','saludos','pueblos-magicos']]]},
 ];
 const CATOF={};CATS.forEach(c=>c.g().forEach(([,ks])=>ks.forEach(k=>{if(!CATOF[k])CATOF[k]=c})));
