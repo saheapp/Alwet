@@ -5148,6 +5148,52 @@ ${TW(['Tiempo','Marca','Uso'],[['Presente','sin marca','lo que ocurre ahora'],['
 ${VOC([['nurots','agua'],['fotlots','fuego'],['tsupits','casa'],['bel-','ser, estar'],['cam-','ir'],['tisp-','ver'],['mesc-','comer'],['dod-','dar'],['gard-','cuidar'],['pral-','hablar'],['hab-','tener'],['delb-','querer'],['lib-','vivir'],['trab-','trabajar'],['sat-','saber'],['mil-','amar'],['turc-','respetar'],['sembr-','sembrar'],['crij-','criar']])}`);
 })();
 
+/* ===== Vestimenta de las etnias ===== */
+(()=>{
+const TW=(h,rows)=>`<div class="tw"><table class="w"><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
+const addAfter=(id,after,html)=>{const p=P['etnia-'+id];if(!p)return;const re=new RegExp('(<h2>'+after+'</h2><p>[\\s\\S]*?</p>)');p.html=p.html.replace(re,'$1'+html);};
+const NAV='<h2>Vestimenta</h2>';
+
+/* Gotales */
+addAfter('gotales','Vida diaria',`${NAV}
+<p>Toda la ropa es de algodón, que los propios Gotales producen. Las mujeres llevan un vestido blanco, un pañuelo de cabeza atado y un cinturón crema, y en los días especiales añaden una corona de flores. Los hombres llevan pantalón, camisa blanca, botas negras y una capa negra.</p>`);
+
+/* Astrope */
+addAfter('astrope','Arquitectura y oficios',`${NAV}
+<p>La vestimenta de invierno nació en Molsa y se extendió a toda la etnia hacia 2115. En verano, las mujeres llevan un vestido de seda crema, un chaleco vino, un sombrero de copa Derby y botas negras. Los hombres llevan pantalón corto negro, calcetas, botas cortas, una camisa beige de seda y un suéter negro con gorro de copa Derby. En invierno, los hombres visten botas negras, pantalón recto café y una camisa blanca con un suéter café. La seda se adquiere por comercio. El atuendo es obligatorio en las tres festividades de ofrenda.</p>`);
+
+/* Molsa */
+addAfter('molsa','Las colonias',`${NAV}
+<p>La vestimenta de invierno es la misma que se usa en toda la etnia astrope, y nació en Molsa. La de primavera y verano es propia, de colores claros y telas ligeras que se compran por comercio. Es obligatoria en las 11 festividades de ofrenda.</p>
+${TW(['','Mujeres','Hombres'],[
+['Camisa o blusa','Blusa de lino blanco hueso, de manga corta y cuello redondo, con bordado azul pálido','Camisa de algodón azul pálido, de manga corta o arremangada'],
+['Parte inferior','Falda larga de algodón azul pálido, hasta media pantorrilla, con dobladillo bordado','Pantalón recto de lino blanco hueso'],
+['Chaleco','Chaleco corto de algodón gris perla','Chaleco gris perla'],
+['Cabeza','Moño azul pálido y sombrero de copa Derby de paja clara','Sombrero de copa Derby de paja clara'],
+['Calzado','Botines bajos de cuero claro','Botas bajas de cuero claro']])}`);
+
+/* Colosso */
+addAfter('colosso','Arquitectura',`${NAV}
+<p>Tienen ropa festiva y ropa de trabajo para cada estación, en tonos oscuros: azul marino, gris, café, negro y burdeos apagado. Las capas son la prenda que más los distingue. Las botas altas solo se usan en las festividades de invierno y de otoño.</p>
+${TW(['Estación','Festiva, mujer','Festiva, hombre','Trabajo, mujer','Trabajo, hombre'],[
+['Invierno','Vestido largo de lana azul marino, cuello alto, capa larga negra con broche, cinturón café, guantes y botas altas negras','Traje de tres piezas de lana gris oscuro, camisa gris claro, capa corta azul marino, guantes y botas negras','Falda larga de lana gris oscuro, blusa café, chaleco acolchado negro, capa corta de lona encerada','Pantalón de lana café, camisa gris, chaleco, capa corta de lona azul marino'],
+['Primavera','Vestido de lana fina azul marino con cuello de seda gris, capa corta gris oscuro, botines negros','Traje de lana fina negro, camisa blanca apagada, chaleco verde musgo, capa corta gris','Falda de algodón gris oscuro, blusa café, chaleco azul marino, capa de lona ligera','Pantalón de algodón café, camisa gris, chaleco verde apagado, capa corta'],
+['Verano','Vestido de seda azul marino de manga corta, falda amplia hasta media pantorrilla, capa fina de algodón gris, botines bajos','Pantalón de algodón fino gris oscuro, camisa de seda gris perla, chaleco azul marino, capa corta de algodón','Vestido de algodón café de manga corta con delantal gris, capa corta ligera','Pantalón de algodón café, camisa de algodón gris sin chaleco, capa fina de lona'],
+['Otoño','Vestido de lana gris oscuro con cuello burdeos apagado, capa larga azul marino, botas altas negras','Traje de lana azul marino, camisa gris perla, chaleco burdeos apagado, capa larga negra','Falda de lana café, blusa gris, chaleco negro, capa corta de lona encerada','Pantalón de lana gris oscuro, camisa café, chaleco azul marino, capa corta']])}`);
+
+/* Torfeld: ya tiene sección */
+
+/* Crontos */
+addAfter('crontos','Las colonias',`${NAV}
+<p>Cada rama tiene tres trajes por estación, de trabajo, religioso y festivo, para hombre y para mujer: 24 conjuntos por rama y 72 en total. La paleta es de blanco, beige, hueso, crema, verde oliva, vino, negro y carmesí. El lino, la seda, el terciopelo y la cachemira se compran fuera; el trabajo diario se hace sobre todo en algodón. Durante las dos primeras semanas de cada estación se conserva una pieza del color de la anterior, como la capa o el fajín.</p>
+<h3>Occidente</h3>
+<p>Ligera en primavera y verano, con capas en otoño e invierno. En primavera el hombre trabaja con pantalón corto de lino verde oliva y camisa de algodón beige; en las ceremonias usa una túnica blanca hasta las rodillas, y en las festividades, pantalón de lino hueso y camisa de seda verde oliva. La mujer trabaja con un vestido ligero de algodón beige con aberturas laterales, usa en las ceremonias una túnica de lino hueso con velo de seda blanca y en las festividades un vestido de seda verde oliva con detalles carmesí. En verano, el hombre lleva calzón de lino blanco y chaleco de algodón perforado; la mujer, falda-pantalón de lino beige y blusa sin mangas. En otoño predominan el negro y el vino, con túnicas hueso de mangas bordadas con cornamentas, y en invierno, calzas de algodón negro, túnicas de lino grueso verde oliva, vestidos de seda vino con estola de lino crema y capas de algodón pesado negro. El calzado es de cuero, y en el sur de Sensivo se añaden una capa interior acolchada y guantes gruesos.</p>
+<h3>Oriente</h3>
+<p>Más cerrada y pesada, con mangas largas y cuellos cerrados, de cachemira y terciopelo. En primavera, el hombre trabaja con pantalones ajustados de algodón negro y camisa de lino beige de cuello cerrado, y en las festividades lleva un jubón de terciopelo verde oliva; la mujer, una túnica de lino grueso beige con calzas negras, y en las festividades un vestido de terciopelo verde oliva con mangas de seda crema. En verano, camisas de manga larga contra el sol de montaña y túnicas de algodón de alto gramaje. En otoño e invierno, chalecos acolchados de cachemira vino, mantos de terciopelo verde oliva, túnicas taladas de terciopelo negro forradas de cachemira hueso y capas de cachemira negra o carmesí. En Raqqa y la parte montañosa de Xopa se añaden guantes y una capa interior acolchada.</p>
+<h3>Costa</h3>
+<p>La más ligera, de tejido abierto y túnicas lisas. En primavera el hombre trabaja con pantalones de lino verde oliva bajo la rodilla y camisa de algodón negro; la mujer, con una túnica cruzada de lino beige y bandas de algodón negro, y en las festividades una falda de lino crema con corpiño de terciopelo carmesí. En verano, para la pesca, el hombre lleva pantalón corto de lino negro, con el torso descubierto o con camisa de algodón blanco de tejido abierto. En otoño e invierno se usan mantos y abrigos de cachemira beige, capas de terciopelo negro y vestidos de seda vino con estola de terciopelo carmesí, además de una capa de algodón encerado contra la lluvia y el salitre. Es la rama con el invierno más frío y húmedo.</p>`);
+})();
+
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
 (()=>{
 const rx=/(<th[^>]*>\s*(?:Nacimiento|Fallecimiento)\s*<\/th>\s*<td[^>]*>)([\s\S]*?)(<\/td>)/g;
