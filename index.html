@@ -5194,6 +5194,18 @@ addAfter('crontos','Las colonias',`${NAV}
 <p>La más ligera, de tejido abierto y túnicas lisas. En primavera el hombre trabaja con pantalones de lino verde oliva bajo la rodilla y camisa de algodón negro; la mujer, con una túnica cruzada de lino beige y bandas de algodón negro, y en las festividades una falda de lino crema con corpiño de terciopelo carmesí. En verano, para la pesca, el hombre lleva pantalón corto de lino negro, con el torso descubierto o con camisa de algodón blanco de tejido abierto. En otoño e invierno se usan mantos y abrigos de cachemira beige, capas de terciopelo negro y vestidos de seda vino con estola de terciopelo carmesí, además de una capa de algodón encerado contra la lluvia y el salitre. Es la rama con el invierno más frío y húmedo.</p>`);
 })();
 
+/* ===== Imágenes de las etnias ===== */
+(()=>{
+const G=(id,after,items)=>{const p=P['etnia-'+id];if(!p)return;
+ items.forEach(([h2,n,cap])=>{const re=new RegExp('(<h2>'+h2+'</h2>)');p.html=p.html.replace(re,'$1'+FIG('img/'+n+'.jpg',cap));});};
+G('olwor','',[['Casas y vida diaria',103338,'Casa de entramado de madera y piedra.']]);
+G('gotales','',[['Vida diaria',103339,'Calle de un poblado.'],['Vestimenta',103345,'Vestido blanco.'],['Gastronomía',103351,'Pastel y té.']]);
+G('astrope','',[['Arquitectura y oficios',103342,'Edificio de ladrillo y piedra.'],['Vestimenta',103335,'Atuendos de invierno.'],['Vestimenta',103346,'Atuendos claros.'],['Gastronomía',103349,'Mesa familiar.']]);
+G('molsa','',[['Las colonias',103343,'Casa de campo con jardín.'],['Vestimenta',103344,'Sombreros de paja.'],['Las colonias',103336,'Edificio neoclásico en la capital.'],['Gastronomía',103353,'Mesa con queso fresco.']]);
+G('colosso','',[['Arquitectura',103337,'Plaza con escultura y edificios de piedra.'],['Arquitectura',103341,'Jardín con balaustrada.'],['Vestimenta',103347,'Atuendo festivo.'],['Vestimenta',103348,'Capas de invierno.'],['Gastronomía',103352,'Pastel de fresa.']]);
+G('torfeld','',[['Vestimenta',103333,'Atuendos de invierno.'],['Gastronomía',103350,'Pastel con cerezas.']]);
+})();
+
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
 (()=>{
 const rx=/(<th[^>]*>\s*(?:Nacimiento|Fallecimiento)\s*<\/th>\s*<td[^>]*>)([\s\S]*?)(<\/td>)/g;
