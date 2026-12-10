@@ -5283,13 +5283,14 @@ P.abaria.html=P.abaria.html.replace(/<div class="c"><div class="mapbox"><img src
 P['ciudad-or'].html=P['ciudad-or'].html.replace('<li>Sede del <a href="#politica">Gobierno de Abaria</a>.</li>','<li>Sede del <a href="#politica">Gobierno de Abaria</a>, en la <a href="#casa-gobierno">Casa de Gobierno de Abaria</a>.</li>');
 const SI=(k,n,cap)=>{const p=P[k];if(!p)return;p.html=p.html.replace(/(<aside class="ib"><div class="t">[\s\S]*?<\/div>)/,'$1<div class="c"><img src="img/'+n+'.jpg" alt="'+cap+'"><small class="cap">'+cap+'</small></div>');};
 SI('casa-gobierno',103395,'Casa de Gobierno de Abaria.');
-SI('palacio-tirsone',103393,'Palacio Tirsone.');
 SI('palacio-catela',103398,'Palacio de Catela.');
-SI('palacio-danzine',103400,'Palacio Danzine.');
-SI('palacio-lepem',103402,'Palacio Lepém.');
+SI('palacio-madre-patria',103397,'Palacio Madre Patria.');
+SI('palacio-danzine',103399,'Palacio Danzine.');
 SI('palacio-catalina',103396,'Palacio Catalina.');
+SI('palacio-lepem',103400,'Palacio Lepém.');
 SI('palacio-rojo',103401,'Palacio Rojo.');
-SI('palacio-provisional',103397,'Palacio Provisional.');
+SI('palacio-tirsone',103393,'Palacio Tirsone.');
+SI('palacio-provisional',103402,'Palacio Provisional.');
 })();
 
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
