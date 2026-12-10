@@ -4822,7 +4822,7 @@ const A4=(k,t)=>`<a href="#${k}">${t}</a>`;
 P['aria-gottin']={t:'Aria Göttin',ed:ed(),d:'Ministra de Educación y Cultura (2136–2150) e impulsora de Raíz Abaren.',html:
 IB2('Aria Göttin','','img/102685.jpg','Aria Göttin',[
  ['Nacimiento','14.02.2093<br>Miravia'],
- ['Padres','Volfram Göttin (profesor de letras en un instituto literario; ascendencia alemana) y Aveline Gendron (trabajadora social; ascendencia francesa)'],
+ ['Padres','Volfram Göttin y Aveline Gendron'],
  ['Hermanos','Un hermano (8 años mayor) y una hermana (4 años mayor)'],
  ['Cónyuge','Ghea Lawrence'],
  ['Hijos','Erot Gottinlawn Lawrence'],
@@ -4966,6 +4966,22 @@ REORD('sten',{bio:[['Instituto Literario Sten','Actividad docente']],rest:[['Pen
   if(k==='fronkel')h=h.replace('(México, 12.03.2021 – Abaria, 2101)','(12.03.2021 – 19.05.2101)');
   P[k].html=h;
  });
+})();
+
+/* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
+(()=>{
+const rx=/(<th[^>]*>\s*(?:Nacimiento|Fallecimiento)\s*<\/th>\s*<td[^>]*>)([\s\S]*?)(<\/td>)/g;
+Object.keys(P).forEach(k=>{
+ const pg=P[k];if(!pg||typeof pg.html!=='string')return;
+ pg.html=pg.html.replace(rx,(m,a,c,z)=>{
+  const i=c.indexOf('<br>');if(i<0)return m;
+  const dt=c.slice(0,i),pl=c.slice(i+4);
+  if(!pl.trim()||/^\s*<img/.test(pl))return m;
+  let q=pl.replace(/\s*\(((?:Distrito de)[^)]*|Torfeld)\)/g,', $1');
+  const cc=/México/.test(q)?'mx':/Estados Unidos|Pittsburgh|Columbus|Chicago/.test(q)?'us':'ab';
+  return a+dt+'<br>'+FI(cc)+' '+q+z;
+ });
+});
 })();
 
 /* ===== Categorías, portada, búsqueda y navegación ===== */
