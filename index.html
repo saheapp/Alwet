@@ -5208,6 +5208,21 @@ G('crontos','',[['Las colonias',103363,'Juego de nieve en una calle.'],['Vestime
 G('torfeld','',[['Campo y animales',103365,'Dibujo al aire libre.'],['Danzas y fiestas',103371,'Ensayo en un teatro.'],['Gastronomía',103361,'Pan con mermelada.']]);
 G('gotales','',[['Vida diaria',103368,'Terraza bajo arcadas.'],['Vestimenta',103369,'Atuendos blancos en el campo.']]);
 G('colosso','',[['Arquitectura',103370,'Vidrieras de una sala de piedra.']]);
+const IBI=(id,n,cap)=>{const p=P['etnia-'+id];if(!p)return;p.html=p.html.replace(/(<aside class="ib"><div class="t">[\s\S]*?<\/div>)(<table>)/,'$1<div class="c"><img src="img/'+n+'.jpg" alt="'+cap+'"><small class="cap">'+cap+'</small></div>$2');};
+IBI('olwor',103386,'Atuendo tradicional junto a un estanque.');
+IBI('gotales',103391,'Atuendo tradicional de los Gotales.');
+IBI('astrope',103390,'Atuendo de invierno.');
+IBI('molsa',103384,'Trenzado de coronas de hierba.');
+IBI('colosso',103388,'Atuendo tradicional en las montañas.');
+IBI('torfeld',103385,'Ramos de flores y hierbas en la fiesta.');
+IBI('crontos',103392,'Danza con cintas y atuendos bordados.');
+G('olwor','',[['Fiestas',103375,'Danza nocturna alrededor de una hoguera.']]);
+G('gotales','',[['Fiestas',103381,'Coronas de flores y antorcha.'],['Fiestas',103377,'Ronda en torno a la hoguera.']]);
+G('astrope','',[['Fiestas',103378,'Ofrenda con velas y pétalos.']]);
+G('molsa','',[['Fiestas',103383,'Mesa de fiesta a la luz de las velas.']]);
+G('colosso','',[['Fiestas',103380,'Ronda nocturna junto a la hoguera.']]);
+G('torfeld','',[['Fiestas',103379,'Mesa de gala con candelabros.']]);
+G('crontos','',[['Fiestas',103376,'Danza con antorchas en el bosque.']]);
 })();
 
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
