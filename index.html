@@ -5403,6 +5403,52 @@ SETIMG('noelle-miyu','img/102683.jpg','Noelle Miyu');
 if(P.simbolos)P.simbolos.html=P.simbolos.html.replace('<h2>Lema y saludo</h2>',`<p>Los escudos de las fuerzas militares y de los ministerios fueron diseñados entre 2155 y 2160 por ${A('caoimhe-miyu','Caoimhe Miyu')}, descendiente de la fundadora.</p><h2>Lema y saludo</h2>`);
 })();
 
+/* Once Grados (Ababen Trivonkalest) y fundadores */
+(function(){
+const A=(k,t)=>P[k]?`<a href="#${k}">${t}</a>`:t;
+const TW=(h,rows)=>`<div class="tw"><table class="w"><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
+const PG2=(k,t,d,box,html,cat,see)=>{P[k]={t,ed:ed(),d,html:IB2(t,'',null,'',box)+html+SEE(see,cat)}};
+const CAT='Personas de Abaria · Cultura de Abaria';
+const CATE='Empresas de Abaria · Cultura de Abaria';
+const OG='<a href="#once-grados">Once Grados</a>';
+const FAM=A('familia-miyu','familia Miyu'), LY=A('lyve-miyu','Lyve Miyu Kruger');
+
+const PROY=[['2101','Versión vigente del escudo del país',A('simbolos','Símbolos de Abaria')],['2115','Logo del Mundial masculino de fútbol 2116',A('mundiales','Mundiales')],['2116','Logo del Mundial femenino de fútbol 2117',A('mundiales','Mundiales')],['2121','Identidad visual de Ilquara',A('aerolineas','Aerolíneas')],['2129','Identidad visual de Mostaril',A('aerolineas','Aerolíneas')],['2151','Logo del Mundial masculino de fútbol 2152',A('mundiales','Mundiales')],['2152','Logo del Mundial femenino de fútbol 2153',A('mundiales','Mundiales')],['2154','Logo de LiAe',A('liae','LiAe')],['2155','Logo y entorno visual de Sahe',A('sahe','Sahe')],['2156','Identidad visual de Stefkoar',A('stefkoar-empresa','Stefkoar')],['2158','Uniformes actuales de las selecciones de fútbol',A('seleccion-masculina','Selección masculina')+' · '+A('seleccion-femenina','Selección femenina')]];
+
+const DIS=[['Adelheyd Nalden','14.08.2072','Diseñadora de identidad corporativa; directora creativa 2118–2150','Escudo del país (2101), Ilquara'],['Casimir Peldon','03.02.2079','Diseñador tipográfico; creó las tipografías institucionales de la firma','Familia tipográfica de los Mundiales'],['Ludara Vandyk','27.11.2084','Diseñadora de señalética y sistemas de orientación','Señalética de los estadios de los Mundiales'],['Brunelle Tormon','19.06.2090','Diseñadora de vestuario deportivo','Uniformes de las selecciones (2158)'],['Darian Pallmer','08.10.2097','Diseñador de marcas y logotipos','Logo de LiAe, Stefkoar'],['Thais Kuffen','22.04.2105','Diseñadora editorial y de empaques','Entorno visual de Sahe'],['Leonor Strass','15.01.2112','Directora creativa desde 2150','Logos de los Mundiales 2152 y 2153'],['Hakon Bidmen','30.09.2118','Diseñador de identidad visual','Uniformes de las selecciones (2158)']];
+
+P['once-grados']={t:'Once Grados',ed:ed(),d:'Estudio de diseño independiente más grande de Abaria, fundado en 2100 por los hermanos Miyu.',html:IB2('Once Grados','',null,'',[['Nombre','Once Grados'],['En abaren','Ababen Trivonkalest'],['Tipo','Estudio de diseño independiente'],['Fundación','11.07.2100'],['Sede','Vardaniel, Distrito de Zolvina, Sensivo'],['Fundadores','Láriso, Rose y Bramm Miblun Miyu'],['Socios','24 diseñadores'],['Empleados','Aprox. 500'],['Ingresos','Aprox. 640 millones de Markt anuales (2159)']])+
+`<p><b>Once Grados</b> (en abaren, <i>Ababen Trivonkalest</i>) es el estudio de diseño independiente más grande de Abaria. Fue fundado el 11 de julio de 2100 en Vardaniel, en el Distrito de Zolvina, Estado de Sensivo, por los hermanos ${A('lariso-miyu','Láriso')}, ${A('rose-miyu','Rose')} y ${A('bramm-miyu','Bramm')} Miblun Miyu, hijos de ${LY}.</p>
+<h2>Propiedad y dirección</h2>
+<p>El estudio es de propiedad exclusiva de sus diseñadores socios y es dirigido únicamente por ellos. Cuenta con 24 socios, que deciden por mayoría los proyectos, la admisión de nuevos socios y el reparto de utilidades. Ninguna persona ajena al ejercicio del diseño puede ser socia ni integrar la dirección. Los ingresos mensuales de los socios oscilan entre 140.000 y 420.000 Markt.</p>
+<h2>Actividad</h2>
+<p>El estudio trabaja en identidad corporativa, uniformes y vestuario deportivo, tipografía, señalética y diseño editorial. Su estilo es sobrio, geométrico y legible, en la línea de la obra de ${LY}, y evita el ornamento que no cumple función. Dispone de oficinas en Vardaniel, Or y Torma. Su plantilla es de aproximadamente 500 personas y sus ingresos anuales de 2159 fueron de unos 640 millones de Markt.</p>
+<h2>Proyectos principales</h2>
+${TW(['Año','Proyecto','Relacionado'],PROY)}
+<p>El estudio ha elaborado además los logos de varias empresas privadas del país.</p>
+<h2>Diseñadores destacados</h2>
+${TW(['Nombre','Nacimiento','Cargo','Obra destacada'],DIS)}
+<h2>Fundadores</h2>
+<p>${A('lariso-miyu','Láriso Miblun Miyu')} (2058–2150), ${A('rose-miyu','Rose Miblun Miyu')} (2061–2156) y ${A('bramm-miyu','Bramm Miblun Miyu')} (n. 2064) pertenecen a la tercera generación de la ${FAM}.</p>`+SEE([['familia-miyu','Familia Miyu'],['lyve-miyu','Lyve Miyu Kruger'],['simbolos','Símbolos de Abaria'],['mundiales','Mundiales'],['liae','LiAe']],CATE)};
+
+const FUND=[
+['lariso-miyu','Láriso Miblun Miyu','12.03.2058','19.05.2150','92 años','Kira Sonn','Otto y Doli','Cofundador de Once Grados y su director creativo hasta 2145.','img/102716.jpg'],
+['rose-miyu','Rose Miblun Miyu','25.09.2061','30.11.2156','95 años','Torvan Kelmar','Wernher y Nita','Cofundadora de Once Grados y responsable de identidad corporativa y tipografía.','img/88508.jpg'],
+['bramm-miyu','Bramm Miblun Miyu','07.01.2064','','96 años','Sabrina Holl','Elan','Cofundador de Once Grados y responsable de diseño de vestuario deportivo.','img/102724.jpg']];
+FUND.forEach(f=>{const [k,n,b,d,ed_,sp,hij,rol,img]=f;const vivo=!d;
+PG2(k,n,rol.replace('.',''),[['Nombre',n],['Nacimiento',b+(vivo?' ('+ed_+')':'')+'<br>Landmerkan, Distrito de Sormela, Vorenia'],...(vivo?[]:[['Fallecimiento',d+' ('+ed_+')<br>Vardaniel, Distrito de Zolvina, Sensivo']]),['Ocupación','Diseñador'+(k==='rose-miyu'?'a':'')+' gráfic'+(k==='rose-miyu'?'a':'o')],['Estudio','Once Grados'],['Cónyuge',sp],['Hijos',hij],['Familia','Miyu']],
+`<p><b>${n}</b> (${vivo?'n. '+b:b+' – '+d}) ${vivo?'es':'fue'} ${k==='rose-miyu'?'una diseñadora gráfica abarense':'un diseñador gráfico abarense'}, hij${k==='rose-miyu'?'a':'o'} de ${LY}. ${rol} Pertenece a la tercera generación de la ${FAM}.</p>
+<h2>Biografía</h2>
+<p>Nació en Landmerkan, en el Distrito de Sormela, Estado de Vorenia, en el seno de la ${FAM}. Se formó en el diseño gráfico junto a su madre. Se casó con ${sp}, con quien tuvo como hij${hij.includes(' y ')?'os a ':'o a '}${hij}.</p>
+<p>El 11 de julio de 2100 fundó con sus hermanos el estudio ${OG} (en abaren, <i>Ababen Trivonkalest</i>) en Vardaniel, Estado de Sensivo, ${vivo?'donde reside':'donde residió hasta su fallecimiento'}.</p>`,CAT,[['once-grados','Once Grados'],['familia-miyu','Familia Miyu'],['lyve-miyu','Lyve Miyu Kruger']]);
+SETIMG(k,img,n);});
+
+const sl=P['lyve-miyu'];
+if(sl)sl.html=sl.html.replace('reunidos en la familia Miyu.','reunidos en la familia Miyu. Sus tres hijos fundaron en 2100 el estudio <a href="#once-grados">Once Grados</a>.');
+const fm=P['familia-miyu'];
+if(fm){fm.html=fm.html.replace(/Láriso Miblun Miyu(?!<)/,'<a href="#lariso-miyu">Láriso Miblun Miyu</a>').replace(/Rose Miblun Miyu(?!<)/,'<a href="#rose-miyu">Rose Miblun Miyu</a>').replace(/Bramm Miblun Miyu(?!<)/,'<a href="#bramm-miyu">Bramm Miblun Miyu</a>');}
+})();
+
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
 (()=>{
 const rx=/(<th[^>]*>\s*(?:Nacimiento|Fallecimiento)\s*<\/th>\s*<td[^>]*>)([\s\S]*?)(<\/td>)/g;
@@ -5436,7 +5482,7 @@ const CATS=[
  {id:'servicios',n:'Servicios públicos',d:'Infraestructura, emergencias, policía y salud civil.',g:()=>[['General',['servicios','infraestructura','nucleares','cosima','oii']],['Fuerzas de servicio civil',['ongs','onp','onb','ons']]]},
  {id:'educacion',n:'Educación',d:'Sistema educativo e institutos.',g:()=>[['Artículos',['educacion']]]},
  {id:'sociedad',n:'Sociedad',d:'Etnias y costumbres.',g:()=>[['General',['demografia','censo-2146','religion','simbolos','etnias','saludos']],['Etnias',VA.etnias.map(e=>'etnia-'+e.id)]]},
- {id:'cultura',n:'Cultura',d:'Arte, música, letras, vida nocturna y deporte.',g:()=>[['Artículos',['cultura','klarbau','ilvaren','apolon','arte-purista','werktasp','sten','voss','creadores-lexico','fronkel','gwen-sat','antonella-voon-braan','florencia-rellau','braven','medios','ovlankrit','creencias','festividades','vellonar','musicos','personas-cultura','cendra-bolastel','lyve-miyu','familia-miyu','danica-miyu','caoimhe-miyu','noelle-miyu','guntar-orwend','escuela-ajedrez-orwend']],['Palacios',['casa-gobierno','palacio-lupen','palacio-catela','palacio-madre-patria','palacio-danzine','palacio-catalina','palacio-lepem','palacio-rojo','palacio-tirsone','palacio-provisional','palacio-bremell']],['Ligas y federaciones',['ligas-futbol','liga-premier','liga-profesional','liga-nacional','hockey','otros-deportes']],['Deporte',['deporte','mundiales','copas','medallero','spardt']],['Discotecas',['discotecas',...CLUBS.map(c=>c[0]),'fagaranhaint']]]},
+ {id:'cultura',n:'Cultura',d:'Arte, música, letras, vida nocturna y deporte.',g:()=>[['Artículos',['cultura','klarbau','ilvaren','apolon','arte-purista','werktasp','sten','voss','creadores-lexico','fronkel','gwen-sat','antonella-voon-braan','florencia-rellau','braven','medios','ovlankrit','creencias','festividades','vellonar','musicos','personas-cultura','cendra-bolastel','lyve-miyu','familia-miyu','danica-miyu','caoimhe-miyu','noelle-miyu','guntar-orwend','escuela-ajedrez-orwend','once-grados','lariso-miyu','rose-miyu','bramm-miyu']],['Palacios',['casa-gobierno','palacio-lupen','palacio-catela','palacio-madre-patria','palacio-danzine','palacio-catalina','palacio-lepem','palacio-rojo','palacio-tirsone','palacio-provisional','palacio-bremell']],['Ligas y federaciones',['ligas-futbol','liga-premier','liga-profesional','liga-nacional','hockey','otros-deportes']],['Deporte',['deporte','mundiales','copas','medallero','spardt']],['Discotecas',['discotecas',...CLUBS.map(c=>c[0]),'fagaranhaint']]]},
  {id:'tradiciones',n:'Tradiciones',d:'Fiestas, gastronomía, leyendas e indumentaria.',g:()=>[['Artículos',['fiestas','gastronomia','leyendas','indumentaria','saludos','pueblos-magicos']]]},
 ];
 const CATOF={};CATS.forEach(c=>c.g().forEach(([,ks])=>ks.forEach(k=>{if(!CATOF[k])CATOF[k]=c})));
