@@ -5546,27 +5546,26 @@ Object.entries(MLIST).forEach(([k,rows])=>{
   p.html=i>=0?p.html.slice(0,i)+sec+p.html.slice(i):p.html+sec;
 });
 })();
-/* Caja principal de ministerios y ministros militantes */
+/* Caja principal de ministerios y militancia de los partidos */
+const MILD=[["Vostok", 14092058, 2823278, 2705226, 1227653, 433584], ["Or (Estado)", 9235473, 541546, 417157, 365711, 757751], ["Or (Ciudad Autónoma)", 3582727, 210083, 161828, 141871, 293955], ["Soko", 6130443, 479300, 449972, 339859, 607780], ["Merkat", 6767373, 330686, 267466, 294776, 717197], ["Luzien", 8598544, 1386546, 873872, 680979, 293955], ["Ortak", 8598544, 504198, 388387, 340489, 705493], ["Magnolia", 6130443, 419387, 380746, 436961, 398201], ["Valleska", 5493514, 402658, 279153, 348056, 338049], ["Vorenia", 4936201, 675377, 445926, 371386, 202503], ["Sensivo", 5493514, 456346, 310171, 282795, 375610], ["Belovik", 4299272, 546215, 267016, 238343, 220466], ["Xopa", 4299272, 399157, 509758, 289416, 235164], ["Catela", 3662343, 340023, 248136, 217535, 212845], ["Torfeld", 4936201, 482412, 390185, 742771, 151877], ["Valdovia", 4060424, 674599, 504364, 385888, 111050], ["Valkor", 2706949, 171956, 137554, 128629, 203591], ["Tratis", 3423494, 184017, 135306, 203348, 152149], ["Stalgor", 2945798, 129551, 99794, 104984, 332333], ["Miravia", 3105030, 273107, 175314, 209023, 169841], ["Markot", 3105030, 182072, 140251, 504113, 95535], ["Raqqa", 2468101, 289447, 236898, 254106, 84376], ["Pitas", 2229252, 98039, 75520, 291308, 106695]];
 (()=>{
-const KP={'PFNA':'pfna','Stalgard':'stalgard','Abaria Unaal':'abaria-unaal','Stemm fon Trikt':'stemm','Ewrane Jongt':'ewrane','Fed cund Tru':'fedcundtru','Wushcha':'wushcha'};
-const TIT={};
+const fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+const pc=(a,b)=>(a/b*100).toFixed(2).replace('.',',')+' %';
 Object.entries(MLIST).forEach(([k,rows])=>{
-  const p=P[k];if(!p)return;TIT[k]=p.t.replace(/^Ministerio de /,'');
+  const p=P[k];if(!p)return;
   const cur=rows[rows.length-1];
   p.html=p.html.replace('<tr><th>En abaren</th>',`<tr><th>Duración del cargo</th><td>5 años</td></tr><tr><th>Ministro actual</th><td>${cur[0]} (desde ${cur[1]})</td></tr><tr><th>En abaren</th>`);
 });
-const ac=[];
-Object.entries(KP).forEach(([par,pk])=>{
-  const p=P[pk];if(!p)return;
-  const rows=[];
-  Object.entries(MLIST).forEach(([k,rs])=>rs.forEach(r=>{if(r[3]===par)rows.push([r[0],k,r[1],r[2]])}));
-  if(!rows.length)return;
-  const key=s=>s.slice(-4)+s.slice(3,5)+s.slice(0,2);
-  rows.sort((a,b)=>key(a[2])<key(b[2])?1:-1);
-  const sec=`<h2>Ministros militantes</h2><div class="tw"><table class="w"><tr><th>Ministro</th><th>Ministerio</th><th>Periodo</th></tr>${rows.map(r=>`<tr><td>${r[0]}</td><td><a href="#${r[1]}">${P[r[1]].t}</a></td><td>${r[2]} – ${r[3]}</td></tr>`).join('')}</table></div>`;
+const AD=120300000;
+const PAR={'stalgard':[0,12000000],'abaria-unaal':[1,9600000],'stemm':[2,8400000],'ewrane':[3,7200000],'fedcundtru':[-1,1350000],'wushcha':[-1,1800000],'pfna':[-2,116100000]};
+Object.entries(PAR).forEach(([k,[ix,tot]])=>{
+  const p=P[k];if(!p)return;
+  let h=`<h2>Militancia</h2><p>El partido cuenta con ${fmt(tot)} militantes, el ${pc(tot,AD)} de la población adulta.</p>`;
+  if(ix>=0)h+=`<div class="tw"><table class="w"><tr><th>Estado</th><th>Militantes</th><th>% de adultos</th></tr>${MILD.map(r=>`<tr><td>${r[0]}</td><td>${fmt(r[2+ix])}</td><td>${pc(r[2+ix],r[1])}</td></tr>`).join('')}<tr><th>Total</th><th>${fmt(tot)}</th><th>${pc(tot,AD)}</th></tr></table></div>`;
+  if(ix===-2)h+=`<p>De ellos, ${fmt(80100000)} pertenecen solo al PFNA y ${fmt(36000000)} militan además en un partido local.</p>`;
   const i=p.html.lastIndexOf('<h2>Véase también</h2>');
-  p.html=i>=0?p.html.slice(0,i)+sec+p.html.slice(i):p.html+sec;
-  ac.push([par,rows.length]);
+  p.html=i>=0?p.html.slice(0,i)+h+p.html.slice(i):p.html+h;
+  p.html=p.html.replace('</table></aside>',`<tr><th>Militantes</th><td>${fmt(tot)}</td></tr></table></aside>`);
 });
 })();
 
