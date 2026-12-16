@@ -5592,6 +5592,27 @@ AC.forEach(a=>{
 p.html=h+tail;
 })();
 
+/* Mastelwirf y su fundador (inst31.js) */
+EMP('mastelwirf','Mastelwirf',"Foro en internet de videos de contenido impactante, fundado en 2152.",
+[['Nombre en español','Sitio Podrido'],['Tipo','Foro en internet'],['Fundación','06.04.2152'],['Fundador',A('garmund-llubenny','Garmund Llubenny')],['Lema','Nem Weer fon Wahrt']],
+`<p><b>Mastelwirf</b> (en español, «Sitio Podrido») es un foro en internet de videos de contenido impactante y violento, fundado el 6 de abril de 2152 por ${A('garmund-llubenny','Garmund Llubenny')}.</p><div id="toc"></div>
+<h2>Propósito</h2>
+<p>Según su fundador, el foro tiene por objeto difundir noticias que los medios de comunicación tradicionales y comerciales no emiten.</p>
+<h2>Contenido</h2>
+<p>El foro admite la publicación de videos de accidentes, guerras y asesinatos, así como de otros sucesos de carácter impactante.</p>
+<h2>Restricciones</h2>
+<p>Quedan prohibidos los videos protagonizados por menores de edad y la propaganda directa de cualquier organización. Ambas restricciones responden a la decisión del fundador de reformular el planteamiento original del foro.</p>
+<h2>Lema</h2>
+<p>El lema del foro es <i>Nem Weer fon Wahrt</i> («Para la defensa de la verdad»).</p>`,
+'Sociedad de Abaria · Medios de comunicación',[['garmund-llubenny','Garmund Llubenny'],['cultura','Cultura de Abaria']]);
+SETIMG('mastelwirf','img/mastelwirf.jpg','Logotipo de Mastelwirf');
+EMP('garmund-llubenny','Garmund Llubenny',"Fundador del foro Mastelwirf.",
+[['Ocupación','Fundador de '+A('mastelwirf','Mastelwirf')]],
+`<p><b>Garmund Llubenny</b> es el fundador del foro ${A('mastelwirf','Mastelwirf')}, creado el 6 de abril de 2152.</p><div id="toc"></div>
+<h2>Mastelwirf</h2>
+<p>Fundó el foro como un medio dedicado a difundir contenido que los medios de comunicación tradicionales y comerciales no emiten. Posteriormente definió las restricciones que rigen la publicación de videos en el sitio.</p>`,
+'Personas de Abaria · Medios de comunicación',[['mastelwirf','Mastelwirf']]);
+
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
 (()=>{
 const rx=/(<th[^>]*>\s*(?:Nacimiento|Fallecimiento)\s*<\/th>\s*<td[^>]*>)([\s\S]*?)(<\/td>)/g;
@@ -5624,7 +5645,7 @@ const CATS=[
  {id:'transporte',n:'Transporte',d:'Metros, trenes, aeropuertos, puertos y carreteras.',g:()=>[['General',['transporte','transito']],['Urbano',['metros','tren-or','metro-torma','metro-kerva','metro-havlen','metro-talsor','metro-norva','metro-kerza','metro-korzel','metro-ferval','metro-merval','metro-valmir','metro-belsar','metro-zolva','metro-selvora','metro-balguriv','metro-orma','metro-lorva','metro-salvora','metro-sormela','metro-tarsuna','metro-othae','metro-sornish','metro-velsam','metro-maluno','metro-keldar','metro-pormar','metro-talsar','metro-braeling','metro-kalar','metro-glarvos','metro-mirasol','metro-swaarweerha','metro-sorvalisol','metro-hamela','metro-saelden','metro-roskano','metro-krantel','metro-lindenos','metro-varduno','metro-tirevino','metro-serlanu','metro-silvovim','metro-havrenzo','metro-kosmosan','metro-solmira','metro-vardaniel','metro-aurelian','metro-belvisas','metro-nordaliz','metro-vorkanzet','metro-frantir','carreteras']],['Interurbano',['ferrocarril','aeropuertos','puertos']]]},
  {id:'servicios',n:'Servicios públicos',d:'Infraestructura, emergencias, policía y salud civil.',g:()=>[['General',['servicios','infraestructura','nucleares','cosima','oii']],['Fuerzas de servicio civil',['ongs','onp','onb','ons']]]},
  {id:'educacion',n:'Educación',d:'Sistema educativo e institutos.',g:()=>[['Artículos',['educacion']]]},
- {id:'sociedad',n:'Sociedad',d:'Etnias y costumbres.',g:()=>[['General',['demografia','censo-2146','religion','simbolos','etnias','saludos']],['Etnias',VA.etnias.map(e=>'etnia-'+e.id)]]},
+ {id:'sociedad',n:'Sociedad',d:'Etnias y costumbres.',g:()=>[['General',['demografia','censo-2146','religion','simbolos','etnias','saludos']],['Etnias',VA.etnias.map(e=>'etnia-'+e.id)],['Medios',['mastelwirf','garmund-llubenny']]]},
  {id:'cultura',n:'Cultura',d:'Arte, música, letras, vida nocturna y deporte.',g:()=>[['Artículos',['cultura','klarbau','ilvaren','apolon','arte-purista','werktasp','sten','voss','creadores-lexico','fronkel','gwen-sat','antonella-voon-braan','florencia-rellau','braven','medios','ovlankrit','creencias','festividades','vellonar','musicos','personas-cultura','cendra-bolastel','lyve-miyu','familia-miyu','danica-miyu','caoimhe-miyu','noelle-miyu','guntar-orwend','escuela-ajedrez-orwend','once-grados','lariso-miyu','rose-miyu','bramm-miyu']],['Palacios',['casa-gobierno','palacio-lupen','palacio-catela','palacio-madre-patria','palacio-danzine','palacio-catalina','palacio-lepem','palacio-rojo','palacio-tirsone','palacio-provisional','palacio-bremell']],['Ligas y federaciones',['ligas-futbol','liga-premier','liga-profesional','liga-nacional','hockey','otros-deportes']],['Deporte',['deporte','mundiales','copas','medallero','spardt']],['Discotecas',['discotecas',...CLUBS.map(c=>c[0]),'fagaranhaint']]]},
  {id:'tradiciones',n:'Tradiciones',d:'Fiestas, gastronomía, leyendas e indumentaria.',g:()=>[['Artículos',['fiestas','gastronomia','leyendas','indumentaria','saludos','pueblos-magicos']]]},
 ];
