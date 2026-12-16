@@ -5611,7 +5611,7 @@ EMP('garmund-llubenny','Garmund Llubenny',"Militar y fundador del foro Mastelwir
 `<p><b>Garmund Llubenny</b> (5 de agosto de 2130) es un militar de Abaria, fundador del foro ${A('mastelwirf','Mastelwirf')}.</p><div id="toc"></div>
 <h2>Biografía</h2>
 <h3>Origen y familia</h3>
-<p>Nació en Corlusa, en el Distrito de Zelnora, Estado de Luzien. Es hijo de Ulbert Lluba, empresario al frente de ${A('drevolsk','Drevolsk')}, y de Yunona Henny, profesora de español en un instituto. Tiene cuatro hermanos: Dornel, Zharina, Vonderik y Gauzlin.</p>
+<p>Nació en Corlusa, en el Distrito de Zelnora, Estado de Luzien. Es hijo de Ulbert Lluba, empresario al frente de ${A('ergolen','Ergolen')}, y de Yunona Henny, profesora de español en un instituto. Tiene cuatro hermanos: Dornel, Zharina, Vonderik y Gauzlin.</p>
 <h3>Formación</h3>
 <p>Cursó la licenciatura en Periodismo por la vía general de las universidades generales.</p>
 <h3>Trayectoria</h3>
@@ -5629,9 +5629,9 @@ EMP('escuela-militar','Escuela Militar',"Institución de educación superior vin
 <p>Los años cursados en la Escuela Militar cuentan como años del servicio militar.</p>
 `,
 'Educación en Abaria',[['educacion','Educación en Abaria']]);
-EMP('drevolsk','Drevolsk',"Empresa de Abaria.",
+EMP('ergolen','Ergolen',"Empresa de Abaria.",
 [['Tipo','Empresa'],['Dirección',"Ulbert Lluba"]],
-`<p><b>Drevolsk</b> es una empresa de Abaria dirigida por Ulbert Lluba, padre de ${A('garmund-llubenny','Garmund Llubenny')}.</p>`,
+`<p><b>Ergolen</b> es una empresa de Abaria dirigida por Ulbert Lluba, padre de ${A('garmund-llubenny','Garmund Llubenny')}.</p>`,
 'Economía de Abaria',[['garmund-llubenny','Garmund Llubenny'],['economia','Economía de Abaria']]);
 
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
@@ -5662,7 +5662,7 @@ const CATS=[
  {id:'idioma',n:'Idioma',d:'El abaren, su escritura y sus acentos.',g:()=>[['Artículos',['abaren','grasnova','neogras','acentos','academia']]]},
  {id:'estados',n:'Estados',d:'Los veintidós Estados, con mapa.',g:()=>[['General',['estados','stel-verloozht']],['Estados',ST.map(EK)]]},
  {id:'geografia',n:'Geografía',d:'Capital, lagos, ríos y relieve.',g:()=>[['General',['geografia','estados','ciudad-or']],['Lagos',geoKeys().filter(k=>P[k].t.startsWith('Lago'))],['Ríos',geoKeys().filter(k=>P[k].t.startsWith('Río'))],['Relieve',['hobrenil','zalpudi']]]},
- {id:'economia',n:'Economía',d:'Sectores, moneda, banca, comercio y turismo.',g:()=>[['Artículos',['economia','markt','krigar','turismo']],['Empresas y familias',['familias','liae','becker','aerolineas','palacio-bremell','marcas','aplicaciones','douttin','casas-diseno','restaurantes','enclaves','drevolsk']]]},
+ {id:'economia',n:'Economía',d:'Sectores, moneda, banca, comercio y turismo.',g:()=>[['Artículos',['economia','markt','krigar','turismo']],['Empresas y familias',['familias','liae','becker','aerolineas','palacio-bremell','marcas','aplicaciones','douttin','casas-diseno','restaurantes','enclaves','ergolen']]]},
  {id:'transporte',n:'Transporte',d:'Metros, trenes, aeropuertos, puertos y carreteras.',g:()=>[['General',['transporte','transito']],['Urbano',['metros','tren-or','metro-torma','metro-kerva','metro-havlen','metro-talsor','metro-norva','metro-kerza','metro-korzel','metro-ferval','metro-merval','metro-valmir','metro-belsar','metro-zolva','metro-selvora','metro-balguriv','metro-orma','metro-lorva','metro-salvora','metro-sormela','metro-tarsuna','metro-othae','metro-sornish','metro-velsam','metro-maluno','metro-keldar','metro-pormar','metro-talsar','metro-braeling','metro-kalar','metro-glarvos','metro-mirasol','metro-swaarweerha','metro-sorvalisol','metro-hamela','metro-saelden','metro-roskano','metro-krantel','metro-lindenos','metro-varduno','metro-tirevino','metro-serlanu','metro-silvovim','metro-havrenzo','metro-kosmosan','metro-solmira','metro-vardaniel','metro-aurelian','metro-belvisas','metro-nordaliz','metro-vorkanzet','metro-frantir','carreteras']],['Interurbano',['ferrocarril','aeropuertos','puertos']]]},
  {id:'servicios',n:'Servicios públicos',d:'Infraestructura, emergencias, policía y salud civil.',g:()=>[['General',['servicios','infraestructura','nucleares','cosima','oii']],['Fuerzas de servicio civil',['ongs','onp','onb','ons']]]},
  {id:'educacion',n:'Educación',d:'Sistema educativo e institutos.',g:()=>[['Artículos',['educacion','escuela-militar']]]},
