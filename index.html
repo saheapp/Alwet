@@ -2334,7 +2334,7 @@ ${IB2('Alia Izel',AFI('Alia Izel'),'img/81.jpg','Alia Izel en una reunión y cen
  ['Ocupación','Diseñadora de moda, DJ, productora y actriz'],
  ['Formación','Diseño de Moda y Textil'],
  ['Sello','Braihom'],
- ['Marca de ropa','Godon'],
+ ['Marca de ropa','<a href="#godon">Godon</a>'],
  ['Idiomas','Abaren, inglés, español, francés, alemán, finés y turfæl'],
  ['Padres',LNK('drina')+' y '+FI('mx')+' Adolfo Quintana'],
  ['Hermanos',LNK('fatima')+', '+LNK('anton')+' (gemelo) y Carlo'],
@@ -2346,7 +2346,7 @@ ${IB2('Alia Izel',AFI('Alia Izel'),'img/81.jpg','Alia Izel en una reunión y cen
 <h3>Música</h3>
 <p>Bajo el nombre de Lilil produjo trap, R&amp;B, pop y synthpop, y fundó el sello <i>Braihom</i>. Interpretaba el violín, la guitarra, el arpa, el piano y los sintetizadores, y formó parte del colectivo <i>An slapuz nem anun sametstaaturv</i>.</p>
 <h3>Moda</h3>
-<p>Su marca, <i>Godon</i>, presentó su primer desfile, <i>Knoldrlek</i>, el 01.12.2152 en la colonia turfæl de Lundrim. La segunda temporada, titulada «Mujeres sin hogar», tuvo lugar el 01.01.2154 en un castillo de Saló, en el Estado de Vostok, con acompañamiento de la orquesta del instituto. Para la corriente <a href="#apolon">Apolon</a> concibió la línea «Corona sin rey».</p>
+<p>Su marca, <a href="#godon"><i>Godon</i></a>, presentó su primer desfile, <i>Knoldrlek</i>, el 01.12.2152 en la colonia turfæl de Lundrim. La segunda temporada, titulada «Mujeres sin hogar», tuvo lugar el 01.01.2154 en un castillo de Saló, en el Estado de Vostok, con acompañamiento de la orquesta del instituto. Para la corriente <a href="#apolon">Apolon</a> concibió la línea «Corona sin rey».</p>
 <h3>Cine</h3>
 <div class="tw"><table class="w"><tr><th>Estreno</th><th>Título en abaren</th><th>Título en español</th><th>Papel</th></tr>
 <tr><td>16.10.2153</td><td><i>Ta azkint</i></td><td>El último</td><td>Aeliana Madison</td></tr>
@@ -5404,7 +5404,7 @@ SETIMG('noelle-miyu','img/102683.jpg','Noelle Miyu');
 if(P.simbolos)P.simbolos.html=P.simbolos.html.replace('<h2>Lema y saludo</h2>',`<p>Los escudos de las fuerzas militares y de los ministerios fueron diseñados entre 2155 y 2160 por ${A('caoimhe-miyu','Caoimhe Miyu')}, descendiente de la fundadora.</p><h2>Lema y saludo</h2>`);
 })();
 
-/* Once Grados (Ababen Trivonkalest) y fundadores */
+/* Once Grados (Ababen dhegran) y fundadores */
 (function(){
 const UP='<span class="up">▲</span> ';
 const A=(k,t)=>P[k]?`<a href="#${k}">${t}</a>`:t;
@@ -5419,8 +5419,8 @@ const PROY=[['2101','Versión vigente del escudo del país',A('simbolos','Símbo
 
 const DIS=[['Adelheyd Nalden','14.08.2057','Diseñadora de identidad corporativa; socia desde 2100 y directora creativa 2118–2150','Escudo del país (2101), Ilquara'],['Casimir Peldon','03.02.2059','Diseñador tipográfico; socio desde 2100; creó las tipografías institucionales de la firma','Familia tipográfica de los Mundiales'],['Ludara Vandyk','02.05.2063','Diseñadora de señalética y sistemas de orientación; coautora del programa digital del estudio','Señalética de los estadios de los Mundiales'],['Brunelle Tormon','19.06.2090','Diseñadora de vestuario deportivo','Uniformes de las selecciones (2158)'],['Darian Pallmer','17.10.2062','Diseñador de marcas y logotipos; coautor del programa digital del estudio','Identidad de Ilquara y Mostaril'],['Thais Kuffen','22.04.2065','Diseñadora editorial y de empaques; coautora del programa digital del estudio','Revistas del estudio'],['Leonor Strass','15.01.2112','Directora creativa desde 2150','Logos de los Mundiales 2152 y 2153'],['Hakon Bidmen','30.09.2118','Diseñador de identidad visual','Uniformes de las selecciones (2158)']];
 
-P['once-grados']={t:'Once Grados',ed:ed(),d:'Estudio de diseño independiente más grande de Abaria, fundado en 2100 por los hermanos Miyu.',html:IB2('Once Grados','',null,'',[['Nombre','Once Grados'],['En abaren','Ababen Trivonkalest'],['Tipo','Estudio de diseño independiente'],['Fundación','11.07.2100'],['Sede','Vardaniel, Distrito de Zolvina, Sensivo'],['Fundadores','Láriso, Rose y Bramm Miblun Miyu'],['Socios','24 diseñadores'],['Empleados','Aprox. 500'],['Ingresos',UP+'Aprox. 640 millones de Markt anuales (2159)']])+
-`<p><b>Once Grados</b> (en abaren, <i>Ababen Trivonkalest</i>) es el estudio de diseño independiente más grande de Abaria. Fue fundado el 11 de julio de 2100 en Vardaniel, en el Distrito de Zolvina, Estado de Sensivo, por los hermanos ${A('lariso-miyu','Láriso')}, ${A('rose-miyu','Rose')} y ${A('bramm-miyu','Bramm')} Miblun Miyu, hijos de ${LY}.</p>
+P['once-grados']={t:'Once Grados',ed:ed(),d:'Estudio de diseño independiente más grande de Abaria, fundado en 2100 por los hermanos Miyu.',html:IB2('Once Grados','',null,'',[['Nombre','Once Grados'],['En abaren','Ababen dhegran'],['Tipo','Estudio de diseño independiente'],['Fundación','11.07.2100'],['Sede','Vardaniel, Distrito de Zolvina, Sensivo'],['Fundadores','Láriso, Rose y Bramm Miblun Miyu'],['Socios','24 diseñadores'],['Empleados','Aprox. 500'],['Ingresos',UP+'Aprox. 640 millones de Markt anuales (2159)']])+
+`<p><b>Once Grados</b> (en abaren, <i>Ababen dhegran</i>) es el estudio de diseño independiente más grande de Abaria. Fue fundado el 11 de julio de 2100 en Vardaniel, en el Distrito de Zolvina, Estado de Sensivo, por los hermanos ${A('lariso-miyu','Láriso')}, ${A('rose-miyu','Rose')} y ${A('bramm-miyu','Bramm')} Miblun Miyu, hijos de ${LY}.</p>
 <h2>Propiedad y dirección</h2>
 <p>El estudio es de propiedad exclusiva de sus diseñadores socios y es dirigido únicamente por ellos. Cuenta con 24 socios, que deciden por mayoría los proyectos, la admisión de nuevos socios y el reparto de utilidades. Ninguna persona ajena al ejercicio del diseño puede ser socia ni integrar la dirección. Los ingresos mensuales de los socios oscilan entre 140.000 y 420.000 Markt.</p>
 <h2>Actividad</h2>
@@ -5444,7 +5444,7 @@ PG2(k,n,rol.replace('.',''),[['Nombre',n],['Nacimiento',b+(vivo?' ('+ed_+')':'')
 `<p><b>${n}</b> (${vivo?'n. '+b:b+' – '+d}) ${vivo?'es':'fue'} ${k==='rose-miyu'?'una diseñadora gráfica abarense':'un diseñador gráfico abarense'}, hij${k==='rose-miyu'?'a':'o'} de ${LY}. ${rol} Pertenece a la tercera generación de la ${FAM}.</p>
 <h2>Biografía</h2>
 <p>Nació en Landmerkan, en el Distrito de Sormela, Estado de Vorenia, en el seno de la ${FAM}. Se formó en el diseño gráfico junto a su madre. Se casó con ${sp}, con quien tuvo como hij${hij.includes(' y ')?'os a ':'o a '}${hij}.</p>
-<p>El 11 de julio de 2100 fundó con sus hermanos el estudio ${OG} (en abaren, <i>Ababen Trivonkalest</i>) en Vardaniel, Estado de Sensivo, ${vivo?'donde reside':'donde residió hasta su fallecimiento'}.</p>`,CAT,[['once-grados','Once Grados'],['familia-miyu','Familia Miyu'],['lyve-miyu','Lyve Miyu Kruger']]);
+<p>El 11 de julio de 2100 fundó con sus hermanos el estudio ${OG} (en abaren, <i>Ababen dhegran</i>) en Vardaniel, Estado de Sensivo, ${vivo?'donde reside':'donde residió hasta su fallecimiento'}.</p>`,CAT,[['once-grados','Once Grados'],['familia-miyu','Familia Miyu'],['lyve-miyu','Lyve Miyu Kruger']]);
 SETIMG(k,img,n);});
 
 
@@ -5457,7 +5457,7 @@ PG2('lariso-miyu','Láriso Miblun Miyu','Diseñador gráfico abarense, cofundado
 <h3>Formación</h3>
 <p>Estudió diseño gráfico en el Instituto Cultural Universal de Norva, en Torfeld. En él conoció a dos compañeros, ${A('once-grados','Adelheyd Nalden y Casimir Peldon')}. En 2083, un año después de su matrimonio, se trasladó con su esposa a Atenas, donde residió hasta 2087. Una beca le permitió continuar los estudios de diseño gráfico en la Universidad de Ática.</p>
 <h3>Trayectoria</h3>
-<p>En 2087, al terminar sus estudios en Atenas, se instaló en Palermo, donde fue maestro de abaren en una escuela hasta 2098. En ese año regresó a Abaria y el 11 de julio de 2100 fundó con sus hermanos Rose y Bramm el estudio ${OG} (en abaren, <i>Ababen Trivonkalest</i>) en Vardaniel.</p>
+<p>En 2087, al terminar sus estudios en Atenas, se instaló en Palermo, donde fue maestro de abaren en una escuela hasta 2098. En ese año regresó a Abaria y el 11 de julio de 2100 fundó con sus hermanos Rose y Bramm el estudio ${OG} (en abaren, <i>Ababen dhegran</i>) en Vardaniel.</p>
 <p>Entre 2125 y 2130 presidió la casa ${A('douttin','Douttin')}. Contribuyó además al diseño de la <i>Corona de espinas</i>, concluida el 12 de octubre de 2131.</p>
 <h3>Idiomas</h3>
 <p>Habló abaren, griego, italiano, inglés y ruso.</p>
@@ -5479,7 +5479,7 @@ PG2('rose-miyu','Rose Miblun Miyu','Diseñadora gráfica y escritora abarense, c
 <h3>Formación</h3>
 <p>Sus primeros años de trabajo, anteriores a los estudios, transcurrieron como asistente en una oficina del ${A('min-educacion','Ministerio de Educación y Cultura')}. Después estudió diseño gráfico en el Instituto Cultural Universal de Norva, en Torfeld. A los treinta años inició una segunda carrera, de arte digital orientada a la caricatura.</p>
 <h3>Trayectoria</h3>
-<p>A diferencia de sus hermanos, tras graduarse se dedicó a diseñar logotipos de empresas de noticias y de periódicos. Participó también como asistente en varios proyectos de series animadas y de videojuegos. Durante una estancia de seis meses de vacaciones por el Mediterráneo realizó sus primeros bocetos de logotipos, personajes e historias y comenzó a escribir su novela. En la década de 2090 diseñó para las revistas del país y, el 11 de julio de 2100, fundó con sus hermanos el estudio ${OG} (en abaren, <i>Ababen Trivonkalest</i>) en Vardaniel, donde se ocupó de la identidad corporativa y del diseño editorial.</p>
+<p>A diferencia de sus hermanos, tras graduarse se dedicó a diseñar logotipos de empresas de noticias y de periódicos. Participó también como asistente en varios proyectos de series animadas y de videojuegos. Durante una estancia de seis meses de vacaciones por el Mediterráneo realizó sus primeros bocetos de logotipos, personajes e historias y comenzó a escribir su novela. En la década de 2090 diseñó para las revistas del país y, el 11 de julio de 2100, fundó con sus hermanos el estudio ${OG} (en abaren, <i>Ababen dhegran</i>) en Vardaniel, donde se ocupó de la identidad corporativa y del diseño editorial.</p>
 <h3>Idiomas</h3>
 <p>Habló abaren, turfæl, italiano y turco.</p>
 <h3>Vida personal</h3>
@@ -5649,7 +5649,7 @@ P['educacion'].html=P['educacion'].html.replace('<h2>Profesorado</h2>',`<p>La ${
 /* Revista +18, Club Rubelle y fundadores (inst32.js) */
 
 EMP('mas18','+18',"Revista de moda y cultura de Abaria, fundada en 2156.",
-[['Tipo','Revista de moda y cultura'],['Fundación','20.06.2156'],['Fundadores',A('cellanie-delfalor','Cellanie Delfalör')+' y '+A('dorcan-brenlusai','Dorcan Brenlusai')],['Periodicidad','Mensual'],['Idioma','Abaren'],['Pertenece a',A('club-rebelde','Club Rubelle')]],
+[['Categoría','Moda y cultura'],['Periodicidad','Mensual'],['Fundación','20.06.2156'],['Fundadores',A('cellanie-delfalor','Cellanie Delfalör')+' y '+A('dorcan-brenlusai','Dorcan Brenlusai')],['Editorial',A('club-rebelde','Club Rubelle')],['País','Abaria'],['Idioma','Abaren'],['Sitio web','plus18.ab']],
 `<p><b>+18</b> es una revista de moda y cultura de Abaria, fundada el 20 de junio de 2156 por ${A('cellanie-delfalor','Cellanie Delfalör')} y ${A('dorcan-brenlusai','Dorcan Brenlusai')}. Forma parte del ${A('club-rebelde','Club Rubelle')}.</p><div id="toc"></div>
 <h2>Orientación</h2>
 <p>La publicación toma la moda como eje para el estudio de la cultura contemporánea. Combina el método de investigación con la producción creativa y adopta una estética propia de la cultura <i>underground</i>. Cada número se estructura en torno a un concepto central, entre ellos la contracultura, el legado y el futuro digital, que se analiza desde varias disciplinas.</p>
@@ -5670,12 +5670,12 @@ EMP('mas18','+18',"Revista de moda y cultura de Abaria, fundada en 2156.",
 SETIMG('mas18','img/mas18.jpg','Logotipo de +18');
 
 EMP('club-rebelde','Club Rubelle',"Club de Abaria que agrupa casas de moda, de joyería, locales nocturnos y publicaciones.",
-[['Nombre en español','Club Rebelde'],['Tipo','Club'],['Fundación','13.10.2156'],['Fundadora',A('merletta-miyu','Merletta Miyu')],['Miembros','11'],['Publicaciones',A('mas18','+18')+' y <i>Libamoort</i>']],
+[['Nombre en español','Club Rebelde'],['Tipo','Club'],['Sectores','Moda, joyería, vida nocturna y medios'],['Fundación','13.10.2156'],['Fundadora',A('merletta-miyu','Merletta Miyu')],['Personas clave',A('merletta-miyu','Merletta Miyu')+' (fundadora)'],['Ámbito','Abaria'],['Miembros','11'],['Publicaciones',A('mas18','+18')+' y <i>Libamoort</i>'],['Sitio web','clubrubelle.ab']],
 `<p>El <b>Club Rubelle</b> (en español, «Club Rebelde») es un club de Abaria fundado el 13 de octubre de 2156 por ${A('merletta-miyu','Merletta Miyu')}. Está integrado por casas de moda, una casa de joyería, locales de vida nocturna y publicaciones periódicas.</p><div id="toc"></div>
 <h2>Miembros</h2>
 <p>El club cuenta con once miembros, distribuidos en cuatro áreas.</p>
 <h3>Moda y diseño</h3>
-<p>El área comprende tres miembros. ${A('casas-diseno','Mussert')} es una casa textil con sede en Miravia. ${A('casas-diseno','Alina Bald')} es una diseñadora de referencia del sector de la moda. ${A('alia','Godon')} es la marca de ropa de Alia Izel, que presentó su primer desfile, <i>Knoldrlek</i>, el 1 de diciembre de 2152.</p>
+<p>El área comprende tres miembros. ${A('casas-diseno','Mussert')} es una casa textil con sede en Miravia. ${A('casas-diseno','Alina Bald')} es una diseñadora de referencia del sector de la moda. ${A('godon','Godon')} es la marca de ropa de Alia Izel, que presentó su primer desfile, <i>Knoldrlek</i>, el 1 de diciembre de 2152.</p>
 <h3>Joyería</h3>
 <p>La joyería está representada por ${A('douttin','Douttin')}, casa de alta joyería por encargo con sede en Soko y museo propio en Or desde 2150.</p>
 <h3>Vida nocturna</h3>
@@ -5716,7 +5716,7 @@ EMP('merletta-miyu','Merletta Miyu',"Diseñadora de moda, modelo y cantante de R
 <p>Cursó la licenciatura en Química. Habla abaren, bronltä, turfæl y francés.</p>
 <h3>Trayectoria</h3>
 <p>Desde edad temprana adquirió prendas en tiendas de segunda mano, práctica en la que se formó su criterio estético. En 2149 comenzó a cantar con el nombre de Yutt y en 2150 lo sustituyó por Merle. Gran parte de su producción inicial fue eliminada de Internet.</p>
-<p>El 1 de enero de 2154 conoció a ${A('alia','Alia Izel')} durante el desfile de la segunda temporada de ${A('alia','Godon')}, celebrado en Saló, Estado de Vostok. En octubre de 2154 presentó la primera colección de ${A('5am','5AM')}. En 2155, durante su estancia en Norva, conoció a ${A('cendra-bolastel','Cendra Bolastel Bolla')}. El 13 de octubre de 2156, a los 20 años, fundó el ${A('club-rebelde','Club Rubelle')}.</p>
+<p>El 1 de enero de 2154 conoció a ${A('alia','Alia Izel')} durante el desfile de la segunda temporada de ${A('godon','Godon')}, celebrado en Saló, Estado de Vostok. En octubre de 2154 presentó la primera colección de ${A('5am','5AM')}. En 2155, durante su estancia en Norva, conoció a ${A('cendra-bolastel','Cendra Bolastel Bolla')}. El 13 de octubre de 2156, a los 20 años, fundó el ${A('club-rebelde','Club Rubelle')}.</p>
 <h2>Obra</h2>
 <h3>Discografía</h3>
 <p>Ha publicado dos álbumes de R&amp;B.</p>
@@ -5726,7 +5726,7 @@ EMP('merletta-miyu','Merletta Miyu',"Diseñadora de moda, modelo y cantante de R
 <h3>Marca de ropa</h3>
 <p>En 2154 fundó la marca ${A('5am','5AM')}, con sede en ${A('leydine','Leydine')}. Sus colecciones se presentan cada dos años.</p>
 <h3>Desfiles y colaboraciones</h3>
-<p>Ha desfilado para Louis Vuitton, Off-White, ${A('alia','Godon')} y ${A('douttin','Douttin')}. Ha realizado colaboraciones con Louis Vuitton, Gucci, Maison Margiela, Raf Simons, ${A('alia','Godon')} y ${A('douttin','Douttin')}.</p>
+<p>Ha desfilado para Louis Vuitton, Off-White, ${A('godon','Godon')} y ${A('douttin','Douttin')}. Ha realizado colaboraciones con Louis Vuitton, Gucci, Maison Margiela, Raf Simons, ${A('godon','Godon')} y ${A('douttin','Douttin')}.</p>
 <h2>Reconocimientos</h2>
 <ul>
 <li>2157: Premio Billboard a la artista revelación, por <i>Stast Hyperborea</i>.</li>
@@ -5741,7 +5741,7 @@ EMP('merletta-miyu','Merletta Miyu',"Diseñadora de moda, modelo y cantante de R
 SETIMG('merletta-miyu','img/merletta-miyu.jpg','Merletta Miyu');
 
 EMP('5am','5AM',"Marca de ropa y accesorios de lujo de Abaria, fundada por Merletta Miyu en 2154.",
-[['Tipo','Marca de ropa y accesorios de lujo'],['Fundación','2154'],['Fundadora',A('merletta-miyu','Merletta Miyu')],['Sede',A('leydine','Leydine')+', Luzien'],['Tiendas propias','278']],
+[['Tipo','Privada'],['Industria','Moda de lujo'],['Fundación','2154'],['Fundadora',A('merletta-miyu','Merletta Miyu')],['Sede',A('leydine','Leydine')+', Distrito de Gernal, Luzien'],['Tiendas propias','278'],['Ámbito','Mundial'],['Personas clave',A('merletta-miyu','Merletta Miyu')+' (fundadora y directora creativa)'],['Productos','Ropa, accesorios y marroquinería'],['Propietaria',A('merletta-miyu','Merletta Miyu')],['Miembro de',A('club-rebelde','Club Rubelle')],['Sitio web','5am.ab']],
 `<p><b>5AM</b> es una marca de ropa y accesorios de lujo de Abaria, fundada en 2154 por ${A('merletta-miyu','Merletta Miyu')}. Tiene su sede en ${A('leydine','Leydine')}.</p><div id="toc"></div>
 <h2>Producción</h2>
 <p>La marca diseña prendas de vestir y accesorios. Los maletines, las maletas, las carteras, los monederos, los guantes, las bufandas y los detalles de las prendas se elaboran a mano.</p>
@@ -5754,8 +5754,8 @@ EMP('5am','5AM',"Marca de ropa y accesorios de lujo de Abaria, fundada por Merle
 <table class="w"><tr><th>Colección (en abaren)</th><th>Nombre en español</th><th>Presentación</th></tr>
 <tr><td><i>Lerso nul</i></td><td>Línea cero</td><td>15.10.2154</td></tr>
 <tr><td><i>Ke un</i></td><td>Como yo</td><td>16.10.2156</td></tr>
-<tr><td><i>Morlkendravist hatuk</i></td><td>Usuario detestable</td><td>14.10.2158</td></tr>
-<tr><td><i>Ababen Trivonkalest</i></td><td>Once grados</td><td>12.10.2160</td></tr></table>
+<tr><td><i>Bungiel hatuk</i></td><td>Usuario detestable</td><td>14.10.2158</td></tr>
+<tr><td><i>Ababen dhegran</i></td><td>Once grados</td><td>12.10.2160</td></tr></table>
 <h2>Precios</h2>
 <table class="w"><tr><th>Producto</th><th>Precio (Markt)</th></tr>
 <tr><td>Prendas de vestir</td><td>900–6 500</td></tr>
@@ -5767,7 +5767,7 @@ EMP('5am','5AM',"Marca de ropa y accesorios de lujo de Abaria, fundada por Merle
 <h2>Distribución</h2>
 <p>La marca opera de forma directa 278 tiendas repartidas por todo el mundo. Además, vende al por mayor mediante franquicias y grandes almacenes orientados al segmento de lujo.</p>
 <h2>Colaboraciones</h2>
-<p>La marca ha colaborado con Louis Vuitton, Gucci, Maison Margiela, Raf Simons, ${A('alia','Godon')} y ${A('douttin','Douttin')}.</p>`,
+<p>La marca ha colaborado con Louis Vuitton, Gucci, Maison Margiela, Raf Simons, ${A('godon','Godon')} y ${A('douttin','Douttin')}.</p>`,
 'Marcas de Abaria · Moda',[['merletta-miyu','Merletta Miyu'],['leydine','Leydine'],['club-rebelde','Club Rubelle'],['marcas','Marcas de Abaria']]);
 SETIMG('5am','img/5am.jpg','Logotipo de 5AM');
 
@@ -5779,6 +5779,41 @@ EMP('leydine','Leydine',"Ciudad del Distrito de Gernal, en el Estado de Luzien, 
 <h2>Población</h2>
 <p>Entre sus residentes figura ${A('merletta-miyu','Merletta Miyu')}.</p>`,
 'Estados de Abaria · Luzien',[['est-luzien','Estado de Luzien'],['5am','5AM'],['merletta-miyu','Merletta Miyu']]);
+
+EMP('godon','Godon',"Marca de ropa y accesorios de Abaria, fundada en 2152 por Alia Izel.",
+[['Tipo','Privada'],['Industria','Moda'],['Fundación','11.11.2152<br>Rotsformasiega, Distrito de Dalson, Torfeld'],['Fundadora',A('alia','Alia Izel')+' y un grupo de amigos'],['Sede','Rotsformasiega, Torfeld'],['Sucursales','11'],['Ámbito','Abaria'],['Personas clave',A('alia','Alia Izel')+' (fundadora y diseñadora)'],['Productos','Ropa, calzado, accesorios, joyería y perfumería'],['Colectivo','<i>An slapuz nem anun sametstaaturv</i>'],['Sello discográfico','<i>Braihom</i>'],['Miembro de',A('club-rebelde','Club Rubelle')],['Sitio web','godon.ab']],
+`<p><b>Godon</b> es una marca de ropa y accesorios de Abaria, fundada el 11 de noviembre de 2152 en Rotsformasiega por ${A('alia','Alia Izel')} y un grupo de amigos. Forma parte del ${A('club-rebelde','Club Rubelle')}.</p><div id="toc"></div>
+<h2>Historia</h2>
+<h3>Fundación</h3>
+<p>La marca se creó el mismo día que el colectivo <i>An slapuz nem anun sametstaaturv</i> y su sello discográfico <i>Braihom</i>, formados por productores, disyoqueis y artistas de trap, techno, rage y otros géneros. La marca tiene su sede en Rotsformasiega, ciudad del Distrito de Dalson, en el Estado de Torfeld.</p>
+<h3>Primera colección</h3>
+<p>La primera colección, <i>Knoldrlek</i> («Desconocido»), se presentó el 1 de diciembre de 2152 en un castillo gótico de la colonia turfæl de Lundrim, en Torfeld. La puesta en escena incluyó nieve artificial, luces blancas y música de fondo ecualizada. En el desfile se mostró únicamente la ropa; los accesorios, los guantes, los cinturones, las carteras y la perfumería se hicieron públicos el día de la venta general, el 1 de enero de 2153.</p>
+<h3>Segunda colección</h3>
+<p>La segunda colección, «Mujeres sin hogar», se presentó el 1 de enero de 2154 en un castillo de Saló, en el Estado de Vostok, con acompañamiento de la orquesta del instituto. Para la corriente ${A('apolon','Apolon')} la fundadora concibió además la línea «Corona sin rey».</p>
+<h3>Fallecimiento de la fundadora</h3>
+<p>${A('alia','Alia Izel')} falleció el 15 de marzo de 2158.</p>
+<h2>Estética</h2>
+<p>El estilo combina elementos del grunge, el punk, la estética industrial y el gótico medieval. Entre sus motivos figuran las espadas, los vestidos largos, la plata y el oro blanco, las coronas, los collares, el maquillaje y las máscaras negras sin rostro. La marca produce ropa para mujer y para hombre.</p>
+<h3>Línea femenina</h3>
+<p>Comprende vestidos de color crema, negro y gris, y corsés inspirados en un híbrido del gótico medieval y la cultura turfæl. Las modelos llevan máscaras, peinados largos y espadas.</p>
+<h3>Línea masculina</h3>
+<p>Comprende capas de seda, abrigos largos de piel, botas y botas de cuero, en colores negro, crema y café.</p>
+<h3>Accesorios y perfumería</h3>
+<p>La venta general de la primera colección incluyó guantes de cuero, perfumes con notas de madera, cuero y limón, collares de plata, anillos y carteras de cuero.</p>
+<h2>Producción</h2>
+<p>La confección es artesanal y se realiza en las colonias turfæl, sin procesos industriales masivos ni productos tóxicos. La primera colección fue de edición limitada: se fabricaron 1000 unidades de cada artículo y género en cinturones, carteras, ropa, calzado y perfumes, y 2000 unidades de cada artículo en joyería, guantes, pañuelos, presentes y bolsos. Cada categoría comprende ocho diseños, salvo los presentes.</p>
+<h2>Colecciones</h2>
+<div class="tw"><table class="w"><tr><th>Colección</th><th>Fecha</th><th>Lugar</th></tr>
+<tr><td><i>Knoldrlek</i> («Desconocido»)</td><td>01.12.2152</td><td>Lundrim, Torfeld</td></tr>
+<tr><td>«Mujeres sin hogar»</td><td>01.01.2154</td><td>Saló, Vostok</td></tr></table></div>
+<h2>Precios</h2>
+<p>El artículo más económico de la primera colección fueron unos guantes de cuero, de 800 Markt. El más costoso fue un vestido de seda gris con corsé, de unos 53 000 Markt.</p>
+<h2>Distribución</h2>
+<p>La marca dispone de 11 sucursales, una en la capital de cada Estado: Or, Vostok, Magnolia, Stalgor, Raqqa, Xopa, Pitas, Luzien y Vorenia, además de dos en Torfeld, una en Rotsformasiega, donde se fundó, y otra en la capital del Estado.</p>
+<h2>Relación con otras marcas y personas</h2>
+<p>${A('merletta-miyu','Merletta Miyu')} desfiló para Godon y conoció a ${A('alia','Alia Izel')} durante el desfile de la segunda colección. Godon es miembro del ${A('club-rebelde','Club Rubelle')} y ha colaborado con ${A('5am','5AM')}.</p>`,
+'Cultura de Abaria · Moda y medios',[['alia','Alia Izel'],['club-rebelde','Club Rubelle'],['5am','5AM'],['merletta-miyu','Merletta Miyu']]);
+SETIMG('godon','img/102727.png','Logotipo de Godon');
 
 (function(){const f=P['familia-miyu'];if(f){f.html=f.html.replace('Merletta Miyu',A('merletta-miyu','Merletta Miyu')).replace('y Noelle Miyu.','Noelle Miyu y Merletta Miyu.');}})();
 
@@ -5814,7 +5849,7 @@ const CATS=[
  {id:'transporte',n:'Transporte',d:'Metros, trenes, aeropuertos, puertos y carreteras.',g:()=>[['General',['transporte','transito']],['Urbano',['metros','tren-or','metro-torma','metro-kerva','metro-havlen','metro-talsor','metro-norva','metro-kerza','metro-korzel','metro-ferval','metro-merval','metro-valmir','metro-belsar','metro-zolva','metro-selvora','metro-balguriv','metro-orma','metro-lorva','metro-salvora','metro-sormela','metro-tarsuna','metro-othae','metro-sornish','metro-velsam','metro-maluno','metro-keldar','metro-pormar','metro-talsar','metro-braeling','metro-kalar','metro-glarvos','metro-mirasol','metro-swaarweerha','metro-sorvalisol','metro-hamela','metro-saelden','metro-roskano','metro-krantel','metro-lindenos','metro-varduno','metro-tirevino','metro-serlanu','metro-silvovim','metro-havrenzo','metro-kosmosan','metro-solmira','metro-vardaniel','metro-aurelian','metro-belvisas','metro-nordaliz','metro-vorkanzet','metro-frantir','carreteras']],['Interurbano',['ferrocarril','aeropuertos','puertos']]]},
  {id:'servicios',n:'Servicios públicos',d:'Infraestructura, emergencias, policía y salud civil.',g:()=>[['General',['servicios','infraestructura','nucleares','cosima','oii']],['Fuerzas de servicio civil',['ongs','onp','onb','ons']]]},
  {id:'educacion',n:'Educación',d:'Sistema educativo e institutos.',g:()=>[['Artículos',['educacion','escuela-militar']]]},
- {id:'sociedad',n:'Sociedad',d:'Etnias y costumbres.',g:()=>[['General',['demografia','censo-2146','religion','simbolos','etnias','saludos']],['Etnias',VA.etnias.map(e=>'etnia-'+e.id)],['Moda y medios',['mastelwirf','garmund-llubenny','mas18','club-rebelde','cellanie-delfalor','dorcan-brenlusai','merletta-miyu','5am','leydine']]]},
+ {id:'sociedad',n:'Sociedad',d:'Etnias y costumbres.',g:()=>[['General',['demografia','censo-2146','religion','simbolos','etnias','saludos']],['Etnias',VA.etnias.map(e=>'etnia-'+e.id)],['Moda y medios',['mastelwirf','garmund-llubenny','mas18','club-rebelde','cellanie-delfalor','dorcan-brenlusai','merletta-miyu','5am','godon','leydine']]]},
  {id:'cultura',n:'Cultura',d:'Arte, música, letras, vida nocturna y deporte.',g:()=>[['Artículos',['cultura','klarbau','ilvaren','apolon','arte-purista','werktasp','sten','voss','creadores-lexico','fronkel','gwen-sat','antonella-voon-braan','florencia-rellau','braven','medios','ovlankrit','creencias','festividades','vellonar','musicos','personas-cultura','cendra-bolastel','lyve-miyu','familia-miyu','danica-miyu','caoimhe-miyu','noelle-miyu','guntar-orwend','escuela-ajedrez-orwend','once-grados','lariso-miyu','rose-miyu','bramm-miyu']],['Palacios',['casa-gobierno','palacio-lupen','palacio-catela','palacio-madre-patria','palacio-danzine','palacio-catalina','palacio-lepem','palacio-rojo','palacio-tirsone','palacio-provisional','palacio-bremell']],['Ligas y federaciones',['ligas-futbol','liga-premier','liga-profesional','liga-nacional','hockey','otros-deportes']],['Deporte',['deporte','mundiales','copas','medallero','spardt']],['Discotecas',['discotecas',...CLUBS.map(c=>c[0]),'fagaranhaint']]]},
  {id:'tradiciones',n:'Tradiciones',d:'Fiestas, gastronomía, leyendas e indumentaria.',g:()=>[['Artículos',['fiestas','gastronomia','leyendas','indumentaria','saludos','pueblos-magicos']]]},
 ];
