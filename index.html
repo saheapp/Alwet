@@ -5606,13 +5606,31 @@ EMP('mastelwirf','Mastelwirf',"Foro en internet de videos de contenido impactant
 <p>El lema del foro es <i>Nem Weer fon Wahrt</i> («Para la defensa de la verdad»).</p>`,
 'Sociedad de Abaria · Medios de comunicación',[['garmund-llubenny','Garmund Llubenny'],['cultura','Cultura de Abaria']]);
 SETIMG('mastelwirf','img/mastelwirf.jpg','Logotipo de Mastelwirf');
-EMP('garmund-llubenny','Garmund Llubenny',"Fundador del foro Mastelwirf.",
-[['Ocupación','Fundador de '+A('mastelwirf','Mastelwirf')]],
-`<p><b>Garmund Llubenny</b> es el fundador del foro ${A('mastelwirf','Mastelwirf')}, creado el 6 de abril de 2152.</p><div id="toc"></div>
+EMP('garmund-llubenny','Garmund Llubenny',"Militar y fundador del foro Mastelwirf.",
+[['Nacimiento','05.08.2130 (23 años)<br>Corlusa, Distrito de Zelnora, Luzien'],['Ocupación','Militar'],['Formación',A('escuela-militar','Escuela Militar')+' (noticieros)'],['Padres','Ulbert Llubolmim y Yunona Henngaza'],['Hermanos','Dornel, Zharina, Vonderik y Gauzlin'],['Obra','Fundador de '+A('mastelwirf','Mastelwirf')]],
+`<p><b>Garmund Llubenny</b> (Corlusa, 5 de agosto de 2130) es un militar de Abaria, fundador del foro ${A('mastelwirf','Mastelwirf')}.</p><div id="toc"></div>
+<h2>Familia</h2>
+<p>Es hijo de Ulbert Llubolmim, empresario al frente de ${A('drevolsk','Drevolsk')}, y de Yunona Henngaza, profesora de español en un instituto. Tiene cuatro hermanos: Dornel, Zharina, Vonderik y Gauzlin.</p>
+<h2>Formación y carrera militar</h2>
+<p>Nació en Corlusa, en el Distrito de Zelnora, Estado de Luzien. Fue militar y realizó estudios de noticieros en la ${A('escuela-militar','Escuela Militar')}.</p>
 <h2>Mastelwirf</h2>
-<p>Fundó el foro como un medio dedicado a difundir contenido que los medios de comunicación tradicionales y comerciales no emiten. Posteriormente definió las restricciones que rigen la publicación de videos en el sitio.</p>`,
-'Personas de Abaria · Medios de comunicación',[['mastelwirf','Mastelwirf']]);
+<p>El 6 de abril de 2152 fundó el foro ${A('mastelwirf','Mastelwirf')}.</p>`,
+'Personas de Abaria · Medios de comunicación',[['mastelwirf','Mastelwirf'],['escuela-militar','Escuela Militar']]);
 SETIMG('garmund-llubenny','img/garmund-llubenny.jpg','Garmund Llubenny');
+EMP('escuela-militar','Escuela Militar',"Institución de educación superior vinculada al servicio militar de Abaria.",
+[['Tipo','Vía general de ingreso a la educación superior'],['Licenciaturas','Ciencia, contaduría y derecho'],['Ingreso','Sin ensayo ni examen'],['Servicio militar','Los años de estudio cuentan como años del servicio']],
+`<p>La <b>Escuela Militar</b> es una de las dos vías generales de ingreso a la educación superior de Abaria, junto con las universidades generales. Ofrece licenciaturas generales en ciencia, contaduría y derecho.</p><div id="toc"></div>
+<h2>Ingreso</h2>
+<p>La vía no exige ensayo ni examen, y ningún aspirante necesita esperar para acceder a ella. Está subsidiada por el Estado y los estudiantes cuentan con seguro médico.</p>
+<h2>Servicio militar</h2>
+<p>Los años cursados en la Escuela Militar cuentan como años del servicio militar.</p>
+<h2>Personas formadas</h2>
+<p>${A('garmund-llubenny','Garmund Llubenny')}.</p>`,
+'Educación en Abaria',[['educacion','Educación en Abaria'],['garmund-llubenny','Garmund Llubenny']]);
+EMP('drevolsk','Drevolsk',"Empresa de Abaria.",
+[['Tipo','Empresa'],['Dirección',"Ulbert Llubolmim"]],
+`<p><b>Drevolsk</b> es una empresa de Abaria dirigida por Ulbert Llubolmim, padre de ${A('garmund-llubenny','Garmund Llubenny')}.</p>`,
+'Economía de Abaria',[['garmund-llubenny','Garmund Llubenny'],['economia','Economía de Abaria']]);
 
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
 (()=>{
@@ -5642,10 +5660,10 @@ const CATS=[
  {id:'idioma',n:'Idioma',d:'El abaren, su escritura y sus acentos.',g:()=>[['Artículos',['abaren','grasnova','neogras','acentos','academia']]]},
  {id:'estados',n:'Estados',d:'Los veintidós Estados, con mapa.',g:()=>[['General',['estados','stel-verloozht']],['Estados',ST.map(EK)]]},
  {id:'geografia',n:'Geografía',d:'Capital, lagos, ríos y relieve.',g:()=>[['General',['geografia','estados','ciudad-or']],['Lagos',geoKeys().filter(k=>P[k].t.startsWith('Lago'))],['Ríos',geoKeys().filter(k=>P[k].t.startsWith('Río'))],['Relieve',['hobrenil','zalpudi']]]},
- {id:'economia',n:'Economía',d:'Sectores, moneda, banca, comercio y turismo.',g:()=>[['Artículos',['economia','markt','krigar','turismo']],['Empresas y familias',['familias','liae','becker','aerolineas','palacio-bremell','marcas','aplicaciones','douttin','casas-diseno','restaurantes','enclaves']]]},
+ {id:'economia',n:'Economía',d:'Sectores, moneda, banca, comercio y turismo.',g:()=>[['Artículos',['economia','markt','krigar','turismo']],['Empresas y familias',['familias','liae','becker','aerolineas','palacio-bremell','marcas','aplicaciones','douttin','casas-diseno','restaurantes','enclaves','drevolsk']]]},
  {id:'transporte',n:'Transporte',d:'Metros, trenes, aeropuertos, puertos y carreteras.',g:()=>[['General',['transporte','transito']],['Urbano',['metros','tren-or','metro-torma','metro-kerva','metro-havlen','metro-talsor','metro-norva','metro-kerza','metro-korzel','metro-ferval','metro-merval','metro-valmir','metro-belsar','metro-zolva','metro-selvora','metro-balguriv','metro-orma','metro-lorva','metro-salvora','metro-sormela','metro-tarsuna','metro-othae','metro-sornish','metro-velsam','metro-maluno','metro-keldar','metro-pormar','metro-talsar','metro-braeling','metro-kalar','metro-glarvos','metro-mirasol','metro-swaarweerha','metro-sorvalisol','metro-hamela','metro-saelden','metro-roskano','metro-krantel','metro-lindenos','metro-varduno','metro-tirevino','metro-serlanu','metro-silvovim','metro-havrenzo','metro-kosmosan','metro-solmira','metro-vardaniel','metro-aurelian','metro-belvisas','metro-nordaliz','metro-vorkanzet','metro-frantir','carreteras']],['Interurbano',['ferrocarril','aeropuertos','puertos']]]},
  {id:'servicios',n:'Servicios públicos',d:'Infraestructura, emergencias, policía y salud civil.',g:()=>[['General',['servicios','infraestructura','nucleares','cosima','oii']],['Fuerzas de servicio civil',['ongs','onp','onb','ons']]]},
- {id:'educacion',n:'Educación',d:'Sistema educativo e institutos.',g:()=>[['Artículos',['educacion']]]},
+ {id:'educacion',n:'Educación',d:'Sistema educativo e institutos.',g:()=>[['Artículos',['educacion','escuela-militar']]]},
  {id:'sociedad',n:'Sociedad',d:'Etnias y costumbres.',g:()=>[['General',['demografia','censo-2146','religion','simbolos','etnias','saludos']],['Etnias',VA.etnias.map(e=>'etnia-'+e.id)],['Medios',['mastelwirf','garmund-llubenny']]]},
  {id:'cultura',n:'Cultura',d:'Arte, música, letras, vida nocturna y deporte.',g:()=>[['Artículos',['cultura','klarbau','ilvaren','apolon','arte-purista','werktasp','sten','voss','creadores-lexico','fronkel','gwen-sat','antonella-voon-braan','florencia-rellau','braven','medios','ovlankrit','creencias','festividades','vellonar','musicos','personas-cultura','cendra-bolastel','lyve-miyu','familia-miyu','danica-miyu','caoimhe-miyu','noelle-miyu','guntar-orwend','escuela-ajedrez-orwend','once-grados','lariso-miyu','rose-miyu','bramm-miyu']],['Palacios',['casa-gobierno','palacio-lupen','palacio-catela','palacio-madre-patria','palacio-danzine','palacio-catalina','palacio-lepem','palacio-rojo','palacio-tirsone','palacio-provisional','palacio-bremell']],['Ligas y federaciones',['ligas-futbol','liga-premier','liga-profesional','liga-nacional','hockey','otros-deportes']],['Deporte',['deporte','mundiales','copas','medallero','spardt']],['Discotecas',['discotecas',...CLUBS.map(c=>c[0]),'fagaranhaint']]]},
  {id:'tradiciones',n:'Tradiciones',d:'Fiestas, gastronomía, leyendas e indumentaria.',g:()=>[['Artículos',['fiestas','gastronomia','leyendas','indumentaria','saludos','pueblos-magicos']]]},
