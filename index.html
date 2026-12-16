@@ -6037,9 +6037,14 @@ function article(k){
   if(CFG.enl!=='no'){autolink(k);autolink2(k)}
   toc();
 }
-function show(){
-  const k=decodeURIComponent(location.hash.slice(1));
+let CURK='';
+function isPg(k){return !k||k==='portada'||!!P[k]||(k.startsWith('cat-')&&!!CATS.find(c=>'cat-'+c.id===k))}
+function pathKey(){const m=location.pathname.match(/([^\/]+)\.html$/);if(!m)return '';let k;try{k=decodeURIComponent(m[1])}catch(e){return ''}return(P[k]||(k.startsWith('cat-')&&CATS.find(c=>'cat-'+c.id===k)))?k:''}
+function bootKey(){const h=decodeURIComponent(location.hash.slice(1));return h||pathKey()}
+function show(kk){
+  const k=kk!==undefined?kk:decodeURIComponent(location.hash.slice(1));
   if(/^n\d+$/.test(k)){const e=document.getElementById(k);if(e){openUp(e);e.scrollIntoView();return}}
+  CURK=k;
   closeDrawer();closeSearch(true);
   if(!k||k==='portada')portada();
   else if(k.startsWith('cat-')&&CATS.find(c=>'cat-'+c.id===k))catPage(CATS.find(c=>'cat-'+c.id===k));
@@ -6048,22 +6053,31 @@ function show(){
   else{app.innerHTML=`<h1>Página no encontrada</h1><p class="sub">La página «${esc(k)}» no existe. <a href="#">Ir a la portada</a>.</p>`}
   window.scrollTo(0,0);
   document.getElementById('back').hidden=!k||k==='portada';
+  if(isPg(k)){try{history.replaceState(history.state,'',(!k||k==='portada')?'index.html':k+'.html')}catch(e){}}
   drawerHTML();
 }
 
 /* ---------- Historial interno: botón y gesto de atrás ---------- */
-const stack=[location.hash];
+const stack=[bootKey()];
 window.addEventListener('hashchange',()=>{
   const h=location.hash;
   if(/^#n\d+$/.test(h)){show();return}
-  if(stack.length>1&&stack[stack.length-2]===h)stack.pop();else stack.push(h);
+  const hk=decodeURIComponent(h.slice(1));
+  if(stack.length>1&&stack[stack.length-2]===hk)stack.pop();else stack.push(hk);
   show();
+});
+window.addEventListener('popstate',()=>{
+  if(location.hash)return;
+  const pk=pathKey();
+  if(pk===stack[stack.length-1])return;
+  if(stack.length>1&&stack[stack.length-2]===pk)stack.pop();else stack.push(pk);
+  show(pk);
 });
 function goBack(){
   if(document.getElementById('srch').classList.contains('on')){closeSearch();return}
   if(document.getElementById('drawer').classList.contains('on')){closeDrawer();return}
   if(stack.length>1)history.back();
-  else{const k=location.hash.slice(1);const c=CATOF[decodeURIComponent(k)];location.hash=c&&c.id?'cat-'+c.id:''}
+  else{const k=CURK;const c=CATOF[k];location.hash=c&&c.id?'cat-'+c.id:''}
 }
 document.getElementById('back').onclick=goBack;
 (()=>{let x0,y0,t0,ok;
@@ -6078,7 +6092,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSearch();close
 /* ---------- Menú ---------- */
 const drawer=document.getElementById('drawer'),scrim=document.getElementById('scrim');
 function drawerHTML(){
-  const k=decodeURIComponent(location.hash.slice(1)),c=CATOF[k];
+  const k=CURK,c=CATOF[k];
   drawer.innerHTML=`<div class="x"><span class="brand">ALWET</span><button class="ib-btn" onclick="closeDrawer()" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 <a href="#"${!k?' class="on"':''}>Portada</a><a href="#abaria"${k==='abaria'?' class="on"':''}>Abaria</a>
 <h4>Categorías</h4>${CATS.map(x=>`<a href="#cat-${x.id}"${(k==='cat-'+x.id||(c&&c.id===x.id))?' class="on"':''}>${x.n}</a>`).join('')}
@@ -6107,7 +6121,7 @@ q.addEventListener('input',()=>{
 });
 q.addEventListener('keydown',e=>{if(e.key==='Enter'){const a=sres.querySelector('a');if(a)location.hash=a.getAttribute('href').slice(1)}});
 
-show();
+show(bootKey());
 
 </script>
 </body>
