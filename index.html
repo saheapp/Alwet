@@ -5542,7 +5542,7 @@ Object.entries(MLIST).forEach(([k,rows])=>{
   });
   const lg=Object.keys(CO).map(x=>`<span style="white-space:nowrap;margin-right:10px"><span style="display:inline-block;width:10px;height:10px;background:${CO[x]};border:1px solid var(--line2);vertical-align:-1px"></span> ${x||'Sin partido'}</span>`).join('');
   const sec=`<h2>Lista de ministros</h2><div class="tw"><table class="w"><tr><th style="width:8px;padding:0"></th><th>N.º</th><th>Ministro</th><th>Periodo</th></tr>${h}</table></div><p style="font-size:.88em;color:var(--mut)">${lg}</p>`;
-  const i=p.html.lastIndexOf('<h2>Véase también</h2>');
+  const a=Math.max(0,p.html.indexOf('</aside>'));const i=p.html.indexOf('<h2>',a);
   p.html=i>=0?p.html.slice(0,i)+sec+p.html.slice(i):p.html+sec;
 });
 })();
