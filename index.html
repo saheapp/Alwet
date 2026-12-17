@@ -1605,6 +1605,8 @@ const WARS=[
  ['guerra-independencia','Guerra de Independencia','2040–2044'],
  ['primavera-desertica','Primavera Desértica','2045–2046'],
  ['toma-jerusalen','Toma de Jerusalén','2046–2050'],
+ ['operacion-lanza-roja','Operación Lanza Roja','2046–2048'],
+ ['frente-corona-fina','Frente de Corona Fina','2049–2050'],
  ['guerra-abaro-estadounidense','Primera guerra abaro-estadounidense','2051–2052'],
  ['colombia','Intervención en Colombia','2051–2053'],
  ['guerra-abaro-mexicana','Guerra abaro-mexicana','2052–2055'],
@@ -1621,6 +1623,8 @@ P['conflictos']={t:"Conflictos armados de Abaria",ed:ed(),d:"Lista de las guerra
 <tr><td><a href="#guerra-independencia">Guerra de Independencia</a></td><td>2040–2044</td><td>—</td><td>${FI('us')} Estados Unidos y los Aliados</td><td>Victoria; fundación de Abaria</td></tr>
 <tr><td><a href="#primavera-desertica">Primavera Desértica</a></td><td>2045–2046</td><td>Rashov</td><td>Israel y sus aliados</td><td>Victoria</td></tr>
 <tr><td><a href="#toma-jerusalen">Toma de Jerusalén</a></td><td>2046–2050</td><td>Rashov</td><td>Frente Judío</td><td>Victoria de Abaria y Palestina</td></tr>
+<tr><td><a href="#operacion-lanza-roja">Operación Lanza Roja</a></td><td>2046–2048</td><td>Rashov</td><td>${FI('gb')} Reino Unido y ${FI('us')} Estados Unidos</td><td>Victoria; desestabilización del Reino Unido</td></tr>
+<tr><td><a href="#frente-corona-fina">Frente de Corona Fina</a></td><td>2049–2050</td><td>Rashov</td><td>${FI('gb')} Reino Unido</td><td>Victoria; liberación del norte de Gran Bretaña</td></tr>
 <tr><td><a href="#guerra-abaro-estadounidense">Primera guerra abaro-estadounidense</a></td><td>2051–2052</td><td>Plitzen</td><td>${FI('us')} Estados Unidos</td><td>Victoria; fin de los Estados Unidos en el continente</td></tr>
 <tr><td><a href="#colombia">Intervención en Colombia</a></td><td>2051–2053</td><td>Plitzen</td><td>RPSC</td><td>Victoria; régimen derrocado</td></tr>
 <tr><td><a href="#guerra-abaro-mexicana">Guerra abaro-mexicana</a></td><td>2052–2055</td><td>Plitzen</td><td>${FI('mx')} México</td><td>Derrota; ocupación mexicana hasta 2055</td></tr>
@@ -1658,7 +1662,7 @@ ${IBW({t:'Toma de Jerusalén',img:'img/86.jpg',cap:'Tropas palestinas aliadas en
 <p>La <b>toma de Jerusalén</b> (2046–2050) fue la campaña con la que Abaria y Palestina derrotaron al llamado Frente Judío. Israel desapareció como Estado y su territorio pasó a Palestina, aliada de Abaria desde entonces.</p><div id="toc"></div>
 ${FIG('img/91.jpg','Soldados de la coalición durante la campaña.')}
 <h2>Consecuencias</h2><p>Abaria retiró a los colonos israelíes y a la población judía de Palestina y los trasladó a un enclave en Irán, conocido como <b>Estados Judíos Unidos de Oriente</b>, al que llegaron también los estadounidenses desterrados al final de la guerra de independencia. El enclave no es un Estado reconocido; Abaria se opone a cualquier iniciativa para reconocerlo. En 2050 se desmanteló su programa nuclear.</p>
-<p>En la misma época, la operación <b>Cráneo Rojo</b> (2046) desestabilizó al Reino Unido y consolidó la reputación de la <a href="#domas">DOMAS</a>.</p>
+<p>En la misma época, la <a href="#operacion-lanza-roja">operación Lanza Roja</a> (2046–2048) desestabilizó al Reino Unido y consolidó la reputación de la <a href="#domas">DOMAS</a>.</p>
 ${WEND()}`};
 
 P['guerra-abaro-estadounidense']={t:"Primera guerra abaro-estadounidense",ed:ed(),d:"Guerra de 2051–2052 contra el último territorio estadounidense.",html:`
@@ -1843,7 +1847,7 @@ ORG('staka','STAKA','',"Agencia de control interno.",[['Tipo','Agencia de inteli
 <h2>Historia</h2><p>En la década de 2050 reclutó a Fronkel Hosserti Drëzil, fundador de la <a href="#fekona">FEKONA</a>. Durante la operación <a href="#dund-fon-iuppiter">Dund fon Iuppiter</a> incorporó 8 000 agentes al contingente del ejército. Forma parte de la alianza de inteligencia MASS, junto con la DOMAS.</p>`);
 ORG('domas','DOMAS','',"Agencia de espionaje exterior.",[['Tipo','Agencia de inteligencia'],['Ámbito','Exterior']],`
 <p>La <b>DOMAS</b> es la agencia de inteligencia encargada del espionaje exterior, las operaciones encubiertas fuera de las fronteras, la infiltración y el reclutamiento de activos en el extranjero.</p><div id="toc"></div>
-<h2>Historia</h2><p>La operación Cráneo Rojo (2046) consolidó su reputación. Junto con la STAKA representa a Abaria en la alianza de inteligencia MASS, de la que forman parte también la DFS y la DIN de México y el KGB y la NKVD de la Unión Soviética.</p>`);
+<h2>Historia</h2><p>La <a href="#operacion-lanza-roja">operación Lanza Roja</a> (2046–2048) consolidó su reputación. Junto con la STAKA representa a Abaria en la alianza de inteligencia MASS, de la que forman parte también la DFS y la DIN de México y el KGB y la NKVD de la Unión Soviética.</p>`);
 ORG('posus','POSUS','',"Agencia de vigilancia política interna.",[['Tipo','Agencia de inteligencia'],['Ámbito','Política interna']],`
 <p>La <b>POSUS</b> es la agencia de inteligencia encargada de la vigilancia política interna y la infiltración de movimientos y corrientes ideológicas dentro del país, incluidas las facciones de Vielpart.</p><div id="toc"></div>`);
 ORG('aknaka','AKNAKA','',"Agencia de análisis estratégico.",[['Tipo','Agencia de inteligencia'],['Ámbito','Análisis']],`
@@ -2722,8 +2726,8 @@ ${IBW({t:'Intervención en el Congo',parte:'la segunda guerra fría entre Abaria
 <h3>Víctimas</h3><div class="tw"><table class="w"><tr><th>Causa</th><th class="n">Muertos (estimación)</th></tr><tr><td>Represión y purgas del golpe</td><td class="n">8 000 – 12 000</td></tr><tr><td>Demolición de la capital</td><td class="n">6 000 – 9 000</td></tr><tr><td>Falsa bandera y represalias contra comunidades acusadas de comunistas</td><td class="n">4 000 – 7 000</td></tr><tr><td>Instrucción de tortura y violencia derivada</td><td class="n">5 000 – 8 000</td></tr><tr><td><b>Total</b></td><td class="n"><b>23 000 – 36 000</b></td></tr></table></div><p>A esas cifras se suman entre 300 000 y 500 000 desplazados por la demolición de la capital. Los costes para Abaria son absorbibles dentro de su presupuesto; para el Congo, equivalen a una parte considerable de su economía.</p>
 ${WEND()}`};
 const ISO=(k,fn)=>{if(P[k])P[k].html=fn(P[k].html)};
-ISO('conflictos',h=>h.replace('<b>diez conflictos armados</b>','<b>once conflictos armados</b>').replace(/(<tr><td><a href="#dund-fon-iuppiter">)/,'<tr><td><a href="#congo">Intervención en el Congo</a></td><td>2119</td><td>Drina</td><td>Milicias comunistas y gobierno del Congo</td><td>Victoria; gobierno afín y contrato de tierras raras</td></tr>\n$1'));
-Object.keys(P).forEach(k=>{if(P[k].html)P[k].html=P[k].html.replace('diez conflictos armados','once conflictos armados')});
+ISO('conflictos',h=>h.replace('<b>diez conflictos armados</b>','<b>trece conflictos armados</b>').replace(/(<tr><td><a href="#dund-fon-iuppiter">)/,'<tr><td><a href="#congo">Intervención en el Congo</a></td><td>2119</td><td>Drina</td><td>Milicias comunistas y gobierno del Congo</td><td>Victoria; gobierno afín y contrato de tierras raras</td></tr>\n$1'));
+Object.keys(P).forEach(k=>{if(P[k].html)P[k].html=P[k].html.replace('diez conflictos armados','trece conflictos armados')});
 ISO('ejercito',h=>h.replace("['Conflictos','10 (todos los de Abaria)']","['Conflictos','11 (todos los de Abaria)']").replace('<tr><td><a href="#dund-fon-iuppiter">','<tr><td><a href="#congo">Intervención en el Congo</a></td><td>2119</td><td>Fuerzas de despliegue y falsa bandera</td></tr><tr><td><a href="#dund-fon-iuppiter">').replace('<td>10</td>','<td>11</td>'));
 ISO('armada',h=>h.replace('<tr><td><a href="#dund-fon-iuppiter">','<tr><td><a href="#congo">Intervención en el Congo</a></td><td>2119</td><td>Bloqueo del país</td></tr><tr><td><a href="#dund-fon-iuppiter">'));
 ISO('fuerza-aerea',h=>h.replace('<tr><td><a href="#dund-fon-iuppiter">','<tr><td><a href="#congo">Intervención en el Congo</a></td><td>2119</td><td>Apoyo aéreo a las tropas desplegadas</td></tr><tr><td><a href="#dund-fon-iuppiter">'));
@@ -4209,7 +4213,7 @@ ${TB10(['Región','Cambio'],[
 <p>Palestina es aliada de Abaria desde la Toma de Jerusalén. Arabia Saudita estuvo en el bando aliado de Estados Unidos y fue alcanzada por Dund fon Iuppiter. Irak se encuentra en reconstrucción con inversión abarense. Líbano tiene un gobierno elarista moderado. Kuwait existe como país independiente.</p>
 <p>Los Estados Judíos Unidos de Oriente no son un Estado: es el enclave en Irán al que Abaria trasladó a los colonos israelíes y a la población judía de Palestina tras la Toma de Jerusalén, y donde viven también estadounidenses desterrados. Abaria impide que adquiera la condición de país.</p>
 <h2>Europa</h2>
-<p>La Unión Europea subsiste fragmentada: Polonia, Chequia, Eslovaquia, Yugoslavia, Albania y, en menor medida, Grecia pasaron a la influencia soviética. La OTAN no existe. Alemania era aliada de Estados Unidos y del Reino Unido; con la llegada de Abaria a Europa por el sur y por Francia pactó la renuncia de Abaria a represalias a cambio del envío de trabajadores para la reconstrucción, y fue neutral los dos últimos años de la guerra. Francia fue uno de los seis aliados principales y la puerta de entrada de Abaria a Europa; no tiene gobierno elarista. El Reino Unido fue desmembrado tras Cráneo Rojo (2046). Yugoslavia está reunificada.</p>
+<p>La Unión Europea subsiste fragmentada: Polonia, Chequia, Eslovaquia, Yugoslavia, Albania y, en menor medida, Grecia pasaron a la influencia soviética. La OTAN no existe. Alemania era aliada de Estados Unidos y del Reino Unido; con la llegada de Abaria a Europa por el sur y por Francia pactó la renuncia de Abaria a represalias a cambio del envío de trabajadores para la reconstrucción, y fue neutral los dos últimos años de la guerra. Francia fue uno de los seis aliados principales y la puerta de entrada de Abaria a Europa; no tiene gobierno elarista. El Reino Unido fue desmembrado tras la <a href="#operacion-lanza-roja">operación Lanza Roja</a> (2046–2048). Yugoslavia está reunificada.</p>
 <p>Desde c. 2120, durante el gobierno de Drina, Abaria financió en secreto al elarismo en varios países europeos. Alemania, Irlanda e Italia llegaron a tener gobiernos elaristas y negociaron bases abarenses. El Plan Ocular, aprobado y vigente, prevé bases en los países elaristas, apoyo a sus agencias de inteligencia y el despliegue de las Riskoperasies en Alemania.</p>
 <h2>Asia</h2>
 <p>La Unión Soviética absorbió el Cáucaso y Asia Central, China anexó Taiwán y Corea está unificada. Japón e India forman parte de la <a href="#coalicion">coalición de los 32</a>. Corea del Norte apoyó a la Fuerza Roja antes de la unificación. Siria depura el extremismo por su cuenta.</p>
@@ -6084,9 +6088,9 @@ M2('batalla-cairo',{t:`Batalla de Cairo`,d:`Batalla de 2046 en la unión de los 
  fecha:`15.10.2046 – 12.12.2046`,lugar:`Cairo, sur de Illinois, y el oeste de Kentucky, Estados Unidos`,res:`Victoria de Abaria`,
  terr:CST(`el sur de Illinois y Kentucky`,[['Ilinar','Miravia'],['Nebrasa','Pitas'],['Mishigo','Miravia'],['Wiskonda','Pitas'],['Arkanor','Miravia'],['Coranlia','Raqqa']]),
  a:[AB(),['mx','México'],['ca','Canadá'],['fr','Francia'],`<small>Apoyo:</small>`,['cu','Cuba'],['sy','Siria']],
- b:[['us','Estados Unidos'],`<small>Apoyo:</small>`,['sa','Arabia Saudí']],
+ b:[['us','Estados Unidos'],`<small>Apoyo:</small>`,['gb','Reino Unido'],['sa','Arabia Saudí']],
  ca:`Gral. Dorn Zendaru <small>(Ejército)</small><br>Cmte. Cassie Steervind <small>(flotilla fluvial)</small><br>${FI('mx')} Gral. Mauricio Zepeda<br>${FI('ca')} Gral. Colin Ferguson<br>${FI('fr')} Gral. Yves Marchetti<br>${FI('cu')} Gral. Orestes Valdés`,
- cb:`Gral. Lawrence Pruitt`,
+ cb:`Gral. Lawrence Pruitt<br>${FI('gb')} Gral. Hugh Crawley`,
  fa:`≈ 120 000<br><small>≈ 250 tanques, ≈ 90 aviones, 8 buques fluviales</small>`,fb:`≈ 110 000<br><small>≈ 280 tanques, ≈ 80 aviones</small>`,
  ba:`≈ 6 000 muertos<br><small>≈ 40 tanques perdidos</small>`,bb:`≈ 9 000 muertos<br><small>≈ 30 000 prisioneros</small><br><small>Civiles: ≈ 1 000 muertos</small>`,
  lead:`<p>La <b>batalla de Cairo</b> (15 de octubre – 12 de diciembre de 2046) fue la operación con la que Abaria tomó la unión de los ríos Ohio y Misisipi y, tras la evacuación estadounidense de Louisville, todo Kentucky.</p>`,
@@ -6387,6 +6391,30 @@ M4('batalla-dodge-city',{t:`Batalla de Dodge City`,d:`Batalla de 2052 en el oest
  [`Anécdotas`,`<p>Dodge City conserva un cementerio de pioneros, en una colina, y una calle reconstruida de la época del ganado de los años 1870. Los defensores usaron la colina como puesto de artillería, y las tropas abarenses tomaron la calle sin dañarla, porque los edificios de madera eran inservibles como cobertura.</p><p>Las plantas de procesado de carne, que sacrificaban 16 000 animales al día, dejaron sin dueño unas 600 000 cabezas de ganado, que se dispersaron por las llanuras. Las autoridades de Abaria las reunieron durante dos años, y buena parte se incorporó a los rebaños del nuevo estado.</p>`],
  [`Consecuencias y valoración`,`<p>Abaria obtuvo el oeste de Kansas, que se constituyó más tarde como el ${OLDT('Delwara','Valdovia')} y el ${OLDT('Menira','Valdovia')}. Con la caída de Dodge City terminó la primera guerra abaro-estadounidense. Los historiadores discrepan sobre el carácter de la victoria: unos la consideran la culminación de la campaña, y otros, un triunfo que dejó a Abaria sin recursos frente a un aliado que ya preparaba su ofensiva.</p>`]
  ]});
+})();
+
+/* ===== Operación Lanza Roja (2046–2048) y Frente de Corona Fina (2049–2050) ===== */
+(()=>{
+P['operacion-lanza-roja']={t:'Operación Lanza Roja',ed:ed(),d:'Operación de 2046–2048 contra el Reino Unido y los Estados Unidos.',html:`
+${IBW({t:'Operación Lanza Roja',parte:'la guerra mundial',fecha:'2046 – 2048',lugar:'Islas Británicas, Europa y los Estados Unidos',res:'Victoria de Abaria; desestabilización del Reino Unido',
+ a:[['ab','Abaria'],`<small>Apoyo:</small>`,['at','Austria'],['hu','Hungría'],['yu','Yugoslavia'],'Argelia','Brasil <small>(ocupado)</small>',['de','Alemania'],['in','India Libre'],['plns','Polonias'],['ps','Palestina'],'Kenia',['cu','Cuba'],'Sri Lanka',['sn','Senegal'],['ie','Irlanda'],['gb-sct','Escocia'],'Corea del Norte','Nigeria',['pk','Pakistán'],'Guerrilla estadounidense',['ve','Venezuela']],
+ b:[['gb','Reino Unido'],['us','Estados Unidos'],`<small>Apoyo:</small>`,['kr','Corea del Sur'],['gb-wls','Gales'],'Kosovo',['ro','Rumania'],['sa','Arabia Saudí'],['pt','Portugal'],'Mozambique','Liberia',['jp','Japón'],['es','España'],['cz','Checoslovaquia'],'Burkina Faso','Bangladés',['be','Bélgica'],['de','Alemania']],
+ ca:'<a href="#rashov">Rashov Serhemm Tasha</a>'})}
+<p>La <b>operación Lanza Roja</b> (2046–2048) fue la operación con la que Abaria y una amplia coalición de aliados se enfrentaron al Reino Unido y a los Estados Unidos. La conducción de inteligencia estuvo a cargo de la <a href="#domas">DOMAS</a>, que con esta operación consolidó su reputación. Su resultado fue la desestabilización del Reino Unido, que más tarde fue desmembrado.</p><div id="toc"></div>
+<h2>Contexto</h2><p>La operación se desarrolló durante el gobierno de <a href="#rashov">Rashov Serhemm Tasha</a>, en paralelo a la <a href="#toma-jerusalen">toma de Jerusalén</a>. Abaria ya había tomado el este y el centro del antiguo territorio estadounidense en la <a href="#guerra-independencia">guerra de independencia</a>, y el Reino Unido era, junto con los Estados Unidos, el principal sostén exterior de lo que quedaba del bando contrario.</p>
+<h2>Bandos</h2><p>El bando de Abaria reunió a países de Europa (Austria, Hungría, Yugoslavia, las Polonias, Irlanda y Escocia), de África (Argelia, Kenia, Senegal y Nigeria), de Asia (India Libre, Sri Lanka, Pakistán, Corea del Norte y Palestina) y de América (Cuba, Venezuela, Brasil, ocupado, y la guerrilla estadounidense). El bando contrario, formado por el Reino Unido y los Estados Unidos, recibió el apoyo de Europa (Gales, Kosovo, Rumania, Portugal, España, Checoslovaquia y Bélgica), de Asia (Corea del Sur, Japón, Arabia Saudí y Bangladés) y de África (Mozambique, Liberia y Burkina Faso). Alemania figura en los dos bandos: sostuvo a ambos en distintos momentos de la operación y fue neutral los dos últimos años de la guerra mundial.</p>
+<h2>Desarrollo</h2><p>La operación combinó acciones de inteligencia, apoyo a la guerrilla estadounidense en el interior del territorio que los Estados Unidos conservaban y operaciones militares de la coalición en Europa. Su objetivo fue romper la cohesión del Reino Unido, aislarlo de sus aliados y dejarlo sin capacidad de sostener a los Estados Unidos.</p>
+<h2>Consecuencias</h2><p>El Reino Unido quedó desestabilizado y en 2049 Abaria abrió contra él el <a href="#frente-corona-fina">frente de Corona Fina</a>. Después de la guerra el país fue desmembrado, y hoy existen Inglaterra, Escocia, Gales e Irlanda. La DOMAS salió de la operación con una reputación consolidada, y con ella Abaria representa al país en la alianza de inteligencia MASS.</p>
+${WEND()}`};
+
+P['frente-corona-fina']={t:'Frente de Corona Fina',ed:ed(),d:'Frente de 2049–2050 en el norte de la isla de Gran Bretaña.',html:`
+${IBW({t:'Frente de Corona Fina',parte:'la guerra mundial',fecha:'2049 – 2050',lugar:'Norte de la isla de Gran Bretaña',res:'Victoria de Abaria; liberación de la zona norte de la isla',terr:'Liberación de la zona norte de la isla de Gran Bretaña',
+ a:[['ab','Abaria']],b:[['gb','Reino Unido']],ca:'<a href="#rashov">Rashov Serhemm Tasha</a>'})}
+<p>El <b>frente de Corona Fina</b> (2049–2050) fue la campaña con la que Abaria liberó la zona norte de la isla de Gran Bretaña. Continuó la <a href="#operacion-lanza-roja">operación Lanza Roja</a> y fue el último frente de Abaria contra el Reino Unido.</p><div id="toc"></div>
+<h2>Contexto</h2><p>Tras la operación Lanza Roja, el Reino Unido estaba desestabilizado y sin el apoyo de buena parte de sus aliados. Escocia e Irlanda habían figurado en el bando de Abaria durante la operación, y la isla de Gran Bretaña quedó como el último territorio británico por liberar.</p>
+<h2>Desarrollo</h2><p>La campaña se libró entre 2049 y 2050 en el norte de la isla y terminó con la liberación de esa zona.</p>
+<h2>Consecuencias</h2><p>El Reino Unido perdió el norte de la isla y fue desmembrado después de la guerra. Hoy existen Inglaterra, Escocia, Gales e Irlanda.</p>
+${WEND()}`};
 })();
 
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
