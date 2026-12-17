@@ -5847,6 +5847,9 @@ Object.entries(SL).forEach(([k,rows])=>{
 });
 })();
 
+const BIMGM={'batalla-cairo':[3,'Cruce fluvial con puente de pontones'],'batalla-baltimore':[15,'Defensa antiaérea durante la batalla'],'batalla-chicago':[13,'Combate urbano'],'batalla-cincinnati':[1,'Infantería en marcha hacia el frente'],'batalla-cleveland':[20,'Patrulla junto a vehículos destruidos'],'batalla-detroit':[19,'Vehículo blindado inutilizado'],'batalla-louisville':[14,'Blindados y tropas en terreno embarrado'],'batalla-pittsburgh':[5,'Columna en un camino de montaña'],'batalla-portland':[7,'Observadores de la resistencia local'],'batalla-richmond':[16,'Columna de blindados'],'batalla-hudson':[17,'Blindados con apoyo aéreo'],'batalla-minneapolis':[6,'Posición de ametralladora tras sacos de arena'],'batalla-duluth':[18,'Blindados en combate junto al bosque'],'batalla-sioux-falls':[22,'Infantería avanzando por campo abierto'],'batalla-des-moines':[11,'Combatientes sobre un carro de combate capturado'],'batalla-san-luis':[4,'Evacuación de un herido en un pueblo'],'batalla-kansas-city':[9,'Blindados en una avenida de la ciudad'],'batalla-bismarck':[8,'Restos de una aeronave derribada'],'batalla-pierre':[21,'Reconocimiento junto a un transporte blindado'],'batalla-lincoln':[2,'Artillería en acción'],'batalla-north-platte':[12,'Bombardeo incendiario sobre la llanura'],'batalla-wichita':[10,'Tropas sobre un carro de combate destruido']};
+const BIMG=k=>BIMGM[k]?{img:'img/b/b'+String(BIMGM[k][0]).padStart(2,'0')+'.jpg',cap:BIMGM[k][1]}:{};
+
 /* ===== Batallas del mapa 1 (2040–2044) y del mapa 2 (2044–2046) ===== */
 (()=>{
 const GI='<a href="#guerra-independencia">Guerra de Independencia</a>';
@@ -5874,7 +5877,7 @@ const CST=(reg,arr)=>`Territorio estadounidense en ${reg}, constituido después 
 const AB=()=>`${FI('ab')} Abaria<span style="display:block;margin:2px 0 0 1.2em"><img src="img/e/tierra.png" alt="" style="height:1.3em;width:auto;vertical-align:middle;margin-right:.35em"><a href="#ejercito">Ejército</a></span><span style="display:block;margin:2px 0 0 1.2em"><img src="img/e/mar.png" alt="" style="height:1.3em;width:auto;vertical-align:middle;margin-right:.35em"><a href="#armada">Armada</a></span><span style="display:block;margin:2px 0 0 1.2em"><img src="img/e/aire.png" alt="" style="height:1.3em;width:auto;vertical-align:middle;margin-right:.35em"><a href="#fuerza-aerea">Fuerza Aérea</a></span>`;
 const SEEB=(k,L,extra)=>`<h2>Véase también</h2><ul>${extra||''}${L.filter(x=>x[0]!==k).map(x=>`<li><a href="#${x[0]}">${x[1]}</a> <small>(${x[2]})</small></li>`).join('')}</ul>${NAVW()}${CAT('Batallas de la Guerra de Independencia · Historia de Abaria')}`;
 const MK=(k,L,o)=>{
-  P[k]={t:o.t,ed:ed(),d:o.d,html:IBW({t:o.t,parte:o.parte,fecha:o.fecha,lugar:o.lugar,res:o.res,terr:o.terr,a:o.a,b:o.b,ca:o.ca,cb:o.cb,fa:o.fa,fb:o.fb,ba:o.ba,bb:o.bb})+o.lead+'<div id="toc"></div>'+o.sec.map(s=>`<h2>${s[0]}</h2>${s[1]}`).join('')+SEEB(k,L,o.extra)};
+  P[k]={t:o.t,ed:ed(),d:o.d,html:IBW({t:o.t,parte:o.parte,fecha:o.fecha,lugar:o.lugar,res:o.res,terr:o.terr,a:o.a,b:o.b,ca:o.ca,cb:o.cb,fa:o.fa,fb:o.fb,ba:o.ba,bb:o.bb,...BIMG(k)})+o.lead+'<div id="toc"></div>'+o.sec.map(s=>`<h2>${s[0]}</h2>${s[1]}`).join('')+SEEB(k,L,o.extra)};
 };
 const M1=(k,o)=>MK(k,LIST1,Object.assign({parte:GI,extra:`<li>${GI}</li>`},o));
 const M2=(k,o)=>MK(k,LIST2,Object.assign({parte:GM,extra:'<li><a href="#batalla-richmond">Batalla de Richmond</a> <small>(2043–2044)</small></li>'},o));
@@ -6121,7 +6124,7 @@ const CST=(reg,arr)=>`Territorio estadounidense en ${reg}, constituido después 
 const AB=()=>`${FI('ab')} Abaria<span style="display:block;margin:2px 0 0 1.2em"><img src="img/e/tierra.png" alt="" style="height:1.3em;width:auto;vertical-align:middle;margin-right:.35em"><a href="#ejercito">Ejército</a></span><span style="display:block;margin:2px 0 0 1.2em"><img src="img/e/mar.png" alt="" style="height:1.3em;width:auto;vertical-align:middle;margin-right:.35em"><a href="#armada">Armada</a></span><span style="display:block;margin:2px 0 0 1.2em"><img src="img/e/aire.png" alt="" style="height:1.3em;width:auto;vertical-align:middle;margin-right:.35em"><a href="#fuerza-aerea">Fuerza Aérea</a></span>`;
 const SEEB=(k,L,extra)=>`<h2>Véase también</h2><ul>${extra||''}${L.filter(x=>x[0]!==k).map(x=>`<li><a href="#${x[0]}">${x[1]}</a> <small>(${x[2]})</small></li>`).join('')}</ul>${NAVW()}${CAT('Batallas de la Guerra de Independencia · Historia de Abaria')}`;
 const MK=(k,L,o)=>{
-  P[k]={t:o.t,ed:ed(),d:o.d,html:IBW({t:o.t,parte:o.parte,fecha:o.fecha,lugar:o.lugar,res:o.res,terr:o.terr,a:o.a,b:o.b,ca:o.ca,cb:o.cb,fa:o.fa,fb:o.fb,ba:o.ba,bb:o.bb})+o.lead+'<div id="toc"></div>'+o.sec.map(s=>`<h2>${s[0]}</h2>${s[1]}`).join('')+SEEB(k,L,o.extra)};
+  P[k]={t:o.t,ed:ed(),d:o.d,html:IBW({t:o.t,parte:o.parte,fecha:o.fecha,lugar:o.lugar,res:o.res,terr:o.terr,a:o.a,b:o.b,ca:o.ca,cb:o.cb,fa:o.fa,fb:o.fb,ba:o.ba,bb:o.bb,...BIMG(k)})+o.lead+'<div id="toc"></div>'+o.sec.map(s=>`<h2>${s[0]}</h2>${s[1]}`).join('')+SEEB(k,L,o.extra)};
 };
 const M3=(k,o)=>MK(k,LIST3,Object.assign({parte:GM,extra:'<li><a href="#batalla-cairo">Batalla de Cairo</a> <small>(2046)</small></li><li><a href="#toma-jerusalen">Toma de Jerusalén</a> <small>(2046–2050)</small></li>'},o));
 
@@ -6266,7 +6269,7 @@ const CST=(reg,arr)=>`Territorio estadounidense en ${reg}, constituido después 
 const AB=()=>`${FI('ab')} Abaria<span style="display:block;margin:2px 0 0 1.2em"><img src="img/e/tierra.png" alt="" style="height:1.3em;width:auto;vertical-align:middle;margin-right:.35em"><a href="#ejercito">Ejército</a></span><span style="display:block;margin:2px 0 0 1.2em"><img src="img/e/mar.png" alt="" style="height:1.3em;width:auto;vertical-align:middle;margin-right:.35em"><a href="#armada">Armada</a></span><span style="display:block;margin:2px 0 0 1.2em"><img src="img/e/aire.png" alt="" style="height:1.3em;width:auto;vertical-align:middle;margin-right:.35em"><a href="#fuerza-aerea">Fuerza Aérea</a></span>`;
 const SEEB=(k,L,extra)=>`<h2>Véase también</h2><ul>${extra||''}${L.filter(x=>x[0]!==k).map(x=>`<li><a href="#${x[0]}">${x[1]}</a> <small>(${x[2]})</small></li>`).join('')}</ul>${NAVW()}${CAT('Batallas de la Guerra de Independencia · Historia de Abaria')}`;
 const MK=(k,L,o)=>{
-  P[k]={t:o.t,ed:ed(),d:o.d,html:IBW({t:o.t,parte:o.parte,fecha:o.fecha,lugar:o.lugar,res:o.res,terr:o.terr,a:o.a,b:o.b,ca:o.ca,cb:o.cb,fa:o.fa,fb:o.fb,ba:o.ba,bb:o.bb})+o.lead+'<div id="toc"></div>'+o.sec.map(s=>`<h2>${s[0]}</h2>${s[1]}`).join('')+SEEB(k,L,o.extra)};
+  P[k]={t:o.t,ed:ed(),d:o.d,html:IBW({t:o.t,parte:o.parte,fecha:o.fecha,lugar:o.lugar,res:o.res,terr:o.terr,a:o.a,b:o.b,ca:o.ca,cb:o.cb,fa:o.fa,fb:o.fb,ba:o.ba,bb:o.bb,...BIMG(k)})+o.lead+'<div id="toc"></div>'+o.sec.map(s=>`<h2>${s[0]}</h2>${s[1]}`).join('')+SEEB(k,L,o.extra)};
 };
 const M4=(k,o)=>MK(k,LIST4,Object.assign({parte:PG,extra:'<li><a href="#guerra-abaro-estadounidense">Primera guerra abaro-estadounidense</a></li><li><a href="#guerra-abaro-mexicana">Guerra abaro-mexicana</a></li><li><a href="#batalla-kansas-city">Batalla de Kansas City</a> <small>(2050)</small></li>'},o));
 
