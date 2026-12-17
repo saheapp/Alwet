@@ -833,7 +833,7 @@ ${IB("Plitzen Tasha Turkame","img/66.jpg","Plitzen en la capital, otoño de 2049
 <li><b>Apertura comercial:</b> firmó el primer tratado comercial del país (2050) y el de 2058, que abrieron la exportación industrial.</li>
 <li><b>Banca privada:</b> autorizó la fundación de los primeros bancos nacionales privados con participación del Estado: el Bank Or Natsion (2050), el Bank Wast (2052) y el Arvekbank (2055).</li>
 <li><b>Capital:</b> trasladó la sede del gobierno a Xopa en 2052 y, tras la ocupación mexicana, a Or en 2056, con el plano urbano de Valdric Orsolt.</li>
-<li><b>Incorporación del oeste:</b> integró a partir de 2055 los territorios occidentales devueltos por México, entre ellos el Estado de Vostok, formado sobre dos estados y medio del antiguo país, y los llevó al aparato productivo, en la fase de crecimiento más rápida de la economía (+4 % anual hasta 2055).</li>
+<li><b>Incorporación del oeste:</b> integró a partir de 2055 los territorios occidentales devueltos por México, entre ellos el Estado de Vostok, constituido sobre los antiguos estados de Dakora y Vostok y la parte occidental de Konft, y los llevó al aparato productivo, en la fase de crecimiento más rápida de la economía (+4 % anual hasta 2055).</li>
 <li><b>Estabilidad monetaria:</b> bajo su gobierno la inflación descendió del 6–8 % de los primeros años al rango del 2–3 %, en el que se mantiene desde 2060.</li></ul>
 <h2>Muerte</h2>
 <p>En 2058 se le diagnosticó un cáncer de páncreas. Murió en la <a href="#ciudad-or">Ciudad Autónoma de Or</a> el 31.12.2059, a los 41 años. Su hijo Berthold asumió el cargo el 1 de enero de 2060.</p>
@@ -2894,7 +2894,7 @@ Raqqa:{a:100,h:180,k:'Cfa',z:'E',g:'raqqense',s:['Marzelle Hochegger','fc',2159]
 Sensivo:{a:115,h:260,k:'Dfa',z:'E',g:'sensivense',s:['Lorenz Heusinger','stalgard',2159],d:'Natalia Vaisanen',f:'29.02.2044'},
 Soko:{a:115,h:380,k:'Dfb',z:'E',g:'sokense',s:['Gertruud Korhonnen','stalgard',2159],d:'Virgil Nesgard',f:'29.02.2044'},
 Stalgor:{a:35,h:45,k:'Cfa',z:'E',g:'stalgorense',s:['Emil Taillefer','wu',2159],d:'Alba Lundum',f:'29.02.2044'},
-Torfeld:{a:190,h:420,k:'Dfc',z:'C',g:'torfeldense',s:['Ulfred Perlund','au',2160],d:'Sorina Kullervo',f:'29.02.2044'},
+Torfeld:{a:190,h:420,k:'Dfc',z:'C',g:'torfeldense',s:['Ulfred Perlund','au',2160],d:'Sorina Kullervo',f:'06.04.2056'},
 Tratis:{a:95,h:560,k:'Dfb',z:'E',g:'tratense',s:['Adelheyd Kruger','wu',2160],d:'Fenrad Ruff',f:'29.02.2044'},
 Valdovia:{a:190,h:520,k:'BSk',z:'C',g:'valdovense',s:['Canrad Wenbrig','fc',2160],d:'Isolvana Marketen',f:'24.03.2056'},
 Valkor:{a:50,h:30,k:'Cfa',z:'E',g:'valkorense',s:['Lorissa Gaut','ew',2160],d:'Sturvan Obrien',f:'29.02.2044'},
@@ -2968,7 +2968,7 @@ ST.forEach(n=>{
  const W=n===('Or')?'Estado':'Estado';
  const hq=(old.match(/<h2>Historia<\/h2><ul class="lst">[\s\S]*?<\/ul>/)||[''])[0].replace('<h2>Historia</h2>','');
  const west=['Vostok','Luzien','Valdovia','Ortak'].includes(n);
- const orig=west?`El territorio fue ocupado por México durante la guerra abaro-mexicana (2052–2055) y se incorporó a Abaria en 2056; el Estado se constituyó el ${d.f}.`:`El territorio formó parte de Abaria desde la fundación del país, el 29 de febrero de 2044, y adquirió su configuración actual con el ordenamiento de 2100.`;
+ const orig=n==='Torfeld'?`El territorio se incorporó a Abaria en la tercera etapa de expansión (2047–2050); el Estado se constituyó el ${d.f} y adquirió su configuración actual con el ordenamiento de 2100.`:west?`El territorio fue ocupado por México durante la guerra abaro-mexicana (2052–2055) y se incorporó a Abaria en 2056; el Estado se constituyó el ${d.f}.`:`El territorio formó parte de Abaria desde la fundación del país, el 29 de febrero de 2044, y adquirió su configuración actual con el ordenamiento de 2100.`;
  const hist=`<h2>Historia</h2><p>${orig} ${t.h}</p>${hq?`<h3>Hitos</h3>${hq}`:''}<p>La Constitución del 1 de enero de 2100 y el Estatuto Estatal establecieron las competencias del Estado, y en julio de 2152 los poblados étnicos se incorporaron a su ordenamiento territorial.</p>`;
  const geo=`<h2>Geografía</h2><p>${esc(n)} ocupa ${NF(area)} km², el ${DC(d.a/2900*100,1)} % del territorio nacional, a una altitud media de ${NF(d.h)} m. ${REL(t.r)}</p><h3>Flora y fauna</h3><p>${FLO(t.fl)} ${FAU(t.fa)}</p>`;
  const kv=KOP[d.k];const sea=s.seasons;
