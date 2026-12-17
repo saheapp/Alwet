@@ -5843,6 +5843,141 @@ Object.entries(SL).forEach(([k,rows])=>{
 });
 })();
 
+/* ===== Batallas de la Guerra de Independencia (mapa 1: 2040–2044) ===== */
+(()=>{
+const GI='<a href="#guerra-independencia">Guerra de Independencia</a>';
+const B=k=>`<a href="#${k[0]}">${k[1]}</a>`;
+const EO=(old,cur)=>`Estado de ${old} <small>(actual <a href="#est-${cur.toLowerCase()}">Estado de ${cur}</a>)</small>`;
+const TX=(old,cur)=>`Estado de ${old} (actual Estado de ${cur})`;
+const LIST=[
+ ['batalla-baltimore','Batalla de Baltimore','2040–2041'],
+ ['cerco-filadelfia','Cerco de Filadelfia','2041–2042'],
+ ['batalla-hudson','Batalla del Hudson','2042'],
+ ['batalla-pittsburgh','Batalla de Pittsburgh','2042–2043'],
+ ['batalla-portland','Batalla de Portland','2043'],
+ ['batalla-richmond','Batalla de Richmond','2043–2044'],
+];
+const SEEB=k=>`<h2>Véase también</h2><ul><li>${GI}</li>${LIST.filter(x=>x[0]!==k).map(x=>`<li><a href="#${x[0]}">${x[1]}</a> <small>(${x[2]})</small></li>`).join('')}</ul>${NAVW()}${CAT('Batallas de la Guerra de Independencia · Historia de Abaria')}`;
+const MK=(k,o)=>{
+  P[k]={t:o.t,ed:ed(),d:o.d,html:IBW({t:o.t,parte:GI,fecha:o.fecha,lugar:o.lugar,res:o.res,terr:o.terr,a:o.a,b:o.b,ca:o.ca,cb:o.cb,fa:o.fa,fb:o.fb,ba:o.ba,bb:o.bb})+o.lead+'<div id="toc"></div>'+o.sec.map(s=>`<h2>${s[0]}</h2>${s[1]}`).join('')+SEEB(k)};
+};
+
+/* 1. Baltimore */
+MK('batalla-baltimore',{t:'Batalla de Baltimore',d:'Batalla de 2040–2041 en la costa este de los Estados Unidos.',
+ fecha:'12.10.2040 – 27.02.2041',lugar:'Baltimore y la bahía de Chesapeake, costa este de los Estados Unidos',res:'Victoria de la Fuerza Roja',
+ terr:`La Fuerza Roja toma el ${EO('Montera','Valkor')} y el ${EO('Erien','Xopa')}`,
+ a:[['fz','Fuerza Roja'],['mx','México'],['ca','Canadá'],['fr','Francia'],'<small>Apoyo:</small>',['nl','Países Bajos'],['cu','Cuba']],
+ b:[['us','Estados Unidos'],'<small>Apoyo:</small>',['gb','Reino Unido']],
+ ca:`Gral. Wendell Prescott<br>${FI('mx')} Gral. Rodrigo Salazar<br>${FI('ca')} Gral. Marc Tremblay<br>${FI('fr')} Gral. Étienne Marchand`,
+ cb:`Gral. Harlan Pemberton<br>${FI('gb')} Gral. Edmund Ashworth`,
+ fa:'≈ 140 000<br><small>≈ 300 tanques, ≈ 90 aviones, ≈ 40 buques</small>',fb:'≈ 190 000<br><small>≈ 700 tanques, ≈ 210 aviones, ≈ 60 buques</small>',
+ ba:'≈ 18 000 muertos<br><small>≈ 120 tanques y ≈ 40 aviones perdidos</small>',bb:'≈ 31 000 muertos<br><small>≈ 380 tanques, ≈ 95 aviones y 22 buques perdidos</small><br><small>Civiles: ≈ 140 000 muertos</small>',
+ lead:`<p>La <b>batalla de Baltimore</b> (12 de octubre de 2040 – 27 de febrero de 2041) fue el primer enfrentamiento de la ${GI} en el que la Fuerza Roja estableció una posición estable en la costa este de los Estados Unidos.</p>`,
+ sec:[
+ ['Antecedentes','<p>Tras las primeras campañas del interior, la Fuerza Roja carecía de un puerto en el Atlántico. El material de México, Canadá y Francia debía cruzar por tierra, con rutas expuestas a los bombardeos. Baltimore ofrecía puerto, astilleros y la línea ferroviaria hacia el oeste. Los Estados Unidos la defendían además como acceso a Washington. El mando de la Fuerza Roja, a cargo del general Prescott, discrepó del mando aliado, que prefería atacar Filadelfia. Prevaleció el plan de Prescott por el control de la bahía.</p>'],
+ ['Desarrollo','<p>El 12.10.2040 las fuerzas cruzaron el Patapsco y cercaron la ciudad por el norte. La flota de apoyo bloqueó la bahía de Chesapeake. Un error de inteligencia hizo que el primer asalto se dirigiera contra posiciones vacías, y el avance se detuvo tres semanas. En noviembre llegó un contingente británico que reforzó las defensas del puerto. El invierno trajo heladas en la bahía y escasez de combustible, y cerca de 9 000 hombres de la Fuerza Roja cayeron enfermos por disentería y por exposición. El 03.02.2041 un ataque nocturno rompió la línea del Patapsco. La guarnición se rindió el 27.02.2041.</p>'],
+ ['Población civil','<p>Unos 140 000 civiles quedaron atrapados en la ciudad. El mando estadounidense prohibió la evacuación por temor a infiltrados. Murieron miles por frío, hambre y bombardeos. Tras la rendición, la Fuerza Roja distribuyó raciones, y esa medida atenuó la hostilidad de los habitantes.</p>'],
+ ['Anécdotas','<p>Durante el cerco, el mando estadounidense ordenó retirar de los muelles las cuatro locomotoras del ferrocarril del oeste. Un error de coordinación las dejó sin vapor sobre la vía principal, y ese estorbo retrasó una semana la evacuación de su artillería. La Fuerza Roja las capturó intactas y las empleó después para llevar material hasta el Patapsco.</p><p>El Cuerpo de Intendencia de la Fuerza Roja contaba con raciones para treinta días, pero un error de inventario reveló que la mitad eran latas sin etiquetar. Una parte contenía alimento para ganado, y un batallón mexicano se alimentó con él durante diez días sin que nadie lo advirtiera.</p><p>Los archivos del puerto registran que, antes de rendirse, la guarnición estadounidense subastó sus reservas de café entre los comerciantes de la ciudad para evitar que cayeran en manos enemigas. El pago se hizo en cheques que ningún banco aceptó después.</p>'],
+ ['Consecuencias y valoración',`<p>La Fuerza Roja ganó la bahía y los territorios que la rodean: el ${TX('Montera','Valkor')} y el ${TX('Erien','Xopa')}. Quedó disponible el puerto para el <a href="#cerco-filadelfia">cerco de Filadelfia</a>. Los historiadores discrepan sobre el coste: unos califican el plan de Prescott de acierto estratégico, y otros señalan que la toma costó la mitad de la reserva de invierno.</p>`]
+ ]});
+
+/* 2. Filadelfia */
+MK('cerco-filadelfia',{t:'Cerco de Filadelfia',d:'Cerco de 2041–2042 a la ciudad de Filadelfia.',
+ fecha:'18.04.2041 – 20.03.2042',lugar:'Filadelfia y el valle del Delaware, costa este de los Estados Unidos',res:'Victoria de la Fuerza Roja',
+ terr:`La Fuerza Roja toma el ${EO('Vité','Merkat')} y el ${EO('Susquen','Merkat')}`,
+ a:[['fz','Fuerza Roja'],['mx','México'],['ca','Canadá'],['fr','Francia'],'<small>Apoyo:</small>',['su','Unión Soviética'],'Serbia <small>(brigada voluntaria)</small>'],
+ b:[['us','Estados Unidos'],'<small>Apoyo:</small>',['de','Alemania']],
+ ca:`Gral. Ingrid Hallström<br>${FI('mx')} Gral. Alejandro Bermúdez<br>${FI('ca')} Gral. Pierre Gagnon<br>${FI('fr')} Gral. Henri Delorme<br>${FI('su')} Gral. Pável Orlenko`,
+ cb:`Gral. Dwight Calloway<br>${FI('de')} Gral. Konrad Brenner`,
+ fa:'≈ 210 000<br><small>≈ 520 tanques, ≈ 140 aviones, ≈ 300 piezas de artillería pesada</small>',fb:'≈ 260 000 <small>(guarnición y fuerzas de socorro)</small><br><small>≈ 650 tanques, ≈ 180 aviones</small>',
+ ba:'≈ 52 000 muertos<br><small>≈ 210 tanques y ≈ 70 aviones perdidos</small>',bb:'≈ 64 000 muertos<br><small>≈ 41 000 prisioneros</small><br><small>Civiles: ≈ 210 000 muertos</small>',
+ lead:`<p>El <b>cerco de Filadelfia</b> (18 de abril de 2041 – 20 de marzo de 2042) fue la operación con la que la Fuerza Roja tomó la mayor ciudad industrial del Atlántico medio de los Estados Unidos. Se resolvió sin asalto general, por aislamiento de la plaza durante once meses.</p>`,
+ sec:[
+ ['Antecedentes',`<p>Tras la <a href="#batalla-baltimore">batalla de Baltimore</a>, la Fuerza Roja controlaba la bahía de Chesapeake y podía avanzar hacia el nordeste por la costa. Filadelfia concentraba los astilleros del Delaware, las refinerías y uno de los mayores depósitos de reservas del Atlántico medio. El mando aliado en América, a cargo del general Thomas Whitcombe, pidió un asalto antes del invierno. La general Hallström se opuso por el coste previsible del combate urbano y propuso aislar la plaza. Los mandos soviéticos defendieron el asalto, y la decisión se tomó tras dos semanas de discusión, a favor del cerco.</p>`],
+ ['Desarrollo',`<p>El 18.04.2041 las fuerzas cerraron un cinturón de unos 70 km sobre el Schuylkill y el Delaware, mientras la flota bloqueaba el estuario. Los Estados Unidos intentaron romperlo en tres ocasiones: en junio, con una columna desde Allentown; en octubre, con una ofensiva de blindados alemanes por el sur; y en diciembre, con un desembarco en la orilla de Nueva Jersey, que fue rechazado en tres días. La artillería soviética batió los depósitos de combustible y las centrales eléctricas durante el invierno, sin bombardear las zonas residenciales, y desde febrero la plaza quedó sin electricidad. El 20.03.2042 el general Calloway aceptó una capitulación negociada que conservaba la vida de la guarnición.</p>`],
+ ['Abastecimiento y sanidad',`<p>La ciudad entró en el cerco con reservas de alimentos para unos setenta días. El racionamiento comenzó en junio de 2041 y el pan se reducía en enero de 2042 a 90 gramos diarios por adulto. La falta de agua tratada provocó un brote de tifus en enero de 2042, con unos 12 000 casos. En febrero, la Cruz Roja negoció un corredor humanitario de once días por el que salieron 180 000 civiles, bajo custodia de la brigada voluntaria serbia. Los hospitales de la ciudad atendieron a ambos bandos en la zona neutral del distrito universitario, según un acuerdo verbal entre sus directores y los dos mandos.</p>`],
+ ['Anécdotas','<p>La prensa de la ciudad siguió publicándose durante todo el cerco. Sus ediciones del invierno consignan el precio del pan, que se multiplicó por cuarenta, y las listas diarias de bienes subastados por las familias para comprar alimento.</p><p>Una vez por semana, un camión de la Cruz Roja cruzaba el puente de la calle Market con sacos de cartas de civiles dirigidas al exterior. Ambos mandos las abrían antes de dejarlas pasar. Los archivos conservan 11 000 cartas de febrero, de las que solo 14 fueron retenidas.</p>'],
+ ['Consecuencias y valoración',`<p>La Fuerza Roja tomó la ciudad intacta en su mayor parte y, con ella, el ${TX('Vité','Merkat')} y el ${TX('Susquen','Merkat')}. Filadelfia pasó a ser sede del mando político de la Fuerza Roja, y la capital se estableció en el Estado de Vité. Los historiadores discrepan sobre el cerco: unos lo consideran más eficaz que un asalto por el coste evitado, y otros lo critican por los once meses que dio a los Estados Unidos para fortificar la línea del Hudson, que dio lugar a la <a href="#batalla-hudson">batalla del Hudson</a>.</p>`]
+ ]});
+
+/* 3. Hudson */
+MK('batalla-hudson',{t:'Batalla del Hudson',d:'Batalla de 2042 por el cruce del río Hudson.',
+ fecha:'02.06.2042 – 25.09.2042',lugar:'Valle del Hudson, entre Poughkeepsie y Kingston, nordeste de los Estados Unidos',res:'Victoria de la Fuerza Roja',
+ terr:`La Fuerza Roja toma el ${EO('Stila','Belovik')} y el ${EO('Huronel','Stalgor')}`,
+ a:[['fz','Fuerza Roja'],['mx','México'],['ca','Canadá'],['fr','Francia'],'<small>Apoyo:</small>',['ir','Irán']],
+ b:[['us','Estados Unidos'],'<small>Apoyo:</small>',['gb','Reino Unido'],['tw','Taiwán']],
+ ca:`Gral. Tomás Ibarra<br>${FI('mx')} Gral. Lucía Navarro<br>${FI('ca')} Gral. Alan MacRae<br>${FI('fr')} Gral. Camille Fontaine<br>${FI('ir')} Gral. Reza Karimi`,
+ cb:`Gral. Marcus Thorne<br>${FI('gb')} Gral. Oliver Hartley<br>${FI('tw')} Gral. Chen Wei-lun`,
+ fa:'≈ 120 000<br><small>≈ 260 tanques, ≈ 110 aviones, ≈ 90 embarcaciones fluviales</small>',fb:'≈ 150 000<br><small>≈ 410 tanques, ≈ 130 aviones</small>',
+ ba:'≈ 12 000 muertos<br><small>≈ 70 tanques y ≈ 25 aviones perdidos</small>',bb:'≈ 22 000 muertos<br><small>≈ 190 tanques y ≈ 60 aviones perdidos</small><br><small>Civiles: ≈ 18 000 muertos</small>',
+ lead:`<p>La <b>batalla del Hudson</b> (2 de junio – 25 de septiembre de 2042) fue la operación por la que la Fuerza Roja cruzó el río Hudson y rompió la línea de defensa que los Estados Unidos habían organizado tras la caída de Filadelfia. Es considerada el cruce fluvial más complejo de la ${GI}.</p>`,
+ sec:[
+ ['Antecedentes',`<p>Después del <a href="#cerco-filadelfia">cerco de Filadelfia</a>, el general Marcus Thorne organizó la defensa sobre el Hudson, un obstáculo de entre uno y tres kilómetros de ancho con orillas altas en el margen oeste. Las fuerzas estadounidenses ocupaban las alturas y habían volado los puentes entre Poughkeepsie y Albany, con la excepción de uno. El general Tomás Ibarra planteó tres cruces simultáneos, con el principal en Kingston. Los mandos aliados criticaron el plan por la dispersión de fuerzas.</p>`],
+ ['Desarrollo',`<p>El 02.06.2042 comenzó el bombardeo, con artillería de cohetes iraní que batió las alturas durante diez días. El primer intento de cruce, el 17 de junio, fracasó por el fuego de las baterías ocultas en las laderas, y la Fuerza Roja perdió dos tercios de sus pasarelas. El segundo, el 9 de julio, estableció una cabeza de puente de 4 km en Kingston que se perdió en una contraofensiva. Tras tres tentativas más, el 4 de agosto una cabeza de puente en el sur resistió el tiempo suficiente para tender un puente de pontones. El 25.09.2042 el frente estadounidense se rompió a la altura de Poughkeepsie, y Thorne retiró sus fuerzas al margen norte.</p>`],
+ ['Fuerzas y terreno',`<p>Los ingenieros canadienses construyeron 14 puentes de pontones durante la batalla, de los que ocho fueron destruidos. Las tormentas de agosto elevaron el nivel del río y arrastraron dos pasarelas, con la pérdida de unos 300 hombres. La flotilla de apoyo, de unas 90 embarcaciones, se concentró en los afluentes para ocultarse a la aviación. Las cartas de sondeo del río procedían de un levantamiento de 1938, con errores de hasta cuatro metros en el fondo.</p>`],
+ ['Anécdotas','<p>Los 31 prácticos del río, miembros de la asociación de pilotos del Hudson, se negaron a trabajar para ningún bando. Ambos mandos acabaron ofreciéndoles el mismo salario, y los prácticos trabajaron por turnos, un mes para cada uno, sin que ninguno obtuviera la exclusividad.</p><p>El puente ferroviario de Poughkeepsie, de 1889, fue dinamitado con una carga calculada para una estructura más ligera. Resistió, y la Fuerza Roja lo empleó como paso peatonal desde el 11 de agosto.</p>'],
+ ['Consecuencias y valoración',`<p>Con la ruptura del frente, la Fuerza Roja tomó el ${TX('Stila','Belovik')} y el ${TX('Huronel','Stalgor')}, y controló ambas orillas del Hudson desde Poughkeepsie hasta Albany. Los historiadores discrepan sobre el balance: unos subrayan el éxito de un cruce fluvial contra una línea fortificada, y otros señalan que cinco intentos fallidos costaron la mitad de los pontones y retrasaron el avance cuatro meses.</p>`]
+ ]});
+
+/* 4. Pittsburgh */
+MK('batalla-pittsburgh',{t:'Batalla de Pittsburgh',d:'Batalla de 2042–2043 por la ciudad industrial de Pittsburgh.',
+ fecha:'14.11.2042 – 09.04.2043',lugar:'Pittsburgh y los valles del Allegheny y el Monongahela, Pensilvania',res:'Victoria de la Fuerza Roja',
+ terr:`La Fuerza Roja toma el ${EO('Misura','Soko')} y el ${EO('Chesapa','Soko')}`,
+ a:[['fz','Fuerza Roja'],['mx','México'],['ca','Canadá'],['fr','Francia'],'<small>Apoyo:</small>',['cn','China'],'Nación seneca <small>(milicias)</small>'],
+ b:[['us','Estados Unidos'],'<small>Apoyo:</small>',['de','Alemania'],['kkk','República Fascista del KKK']],
+ ca:`Gral. Gunnar Westlund<br>${FI('mx')} Gral. Ignacio Cárdenas<br>${FI('ca')} Gral. Robert Lavoie<br>${FI('fr')} Gral. Luc Bertrand<br>${FI('cn')} Gral. Liu Zhenhua`,
+ cb:`Gral. Warren Leclair<br>${FI('de')} Gral. Friedrich Voss<br>${FI('kkk')} Cnel. Hollis Tuggle`,
+ fa:'≈ 150 000<br><small>≈ 330 tanques, ≈ 100 aviones</small>',fb:'≈ 170 000<br><small>≈ 380 tanques, ≈ 120 aviones; ≈ 9 000 milicianos</small>',
+ ba:'≈ 15 000 muertos<br><small>≈ 90 tanques y ≈ 30 aviones perdidos</small>',bb:'≈ 24 000 muertos<br><small>≈ 130 tanques y ≈ 50 aviones perdidos</small><br><small>Civiles: ≈ 38 000 muertos</small>',
+ lead:`<p>La <b>batalla de Pittsburgh</b> (14 de noviembre de 2042 – 9 de abril de 2043) fue la operación con la que la Fuerza Roja tomó el principal centro siderúrgico de los Estados Unidos. La ciudad es el lugar de nacimiento de <a href="#rashov">Rashov Serhemm Tasha</a>.</p>`,
+ sec:[
+ ['Antecedentes',`<p>Pittsburgh producía cerca de un tercio del acero estadounidense, con 61 altos hornos en los valles de sus tres ríos. Tras la <a href="#batalla-hudson">batalla del Hudson</a>, el mando de la Fuerza Roja decidió dirigirse al oeste, para cortar el suministro de acero a los Estados Unidos y asegurar el flanco del territorio ya ganado. El general Gunnar Westlund recibió el mando de la operación. Los Estados Unidos reforzaron la plaza con una división alemana y con las milicias del KKK de los Apalaches.</p>`],
+ ['Desarrollo',`<p>El 14.11.2042 las fuerzas avanzaron por el valle del Allegheny y llegaron a las afueras el 2 de diciembre. El combate en la ciudad se desarrolló barrio por barrio durante el invierno, con el frente sobre el Monongahela entre enero y marzo. Las milicias del KKK, replegadas a las colinas del sur, mantuvieron una guerra de guerrillas que se prolongó hasta junio. El 09.04.2043 el general Leclair retiró sus fuerzas hacia el oeste y la ciudad quedó bajo control de la Fuerza Roja. Las milicias de la nación seneca, de la reserva de Allegany, guiaron a las unidades de la Fuerza Roja por los pasos de montaña del norte.</p>`],
+ ['Industria y población civil',`<p>El mando de ambos bandos evitó dañar las acerías, que no podían apagarse sin quedar inservibles. Unos 40 000 obreros siguieron trabajando durante la batalla, y las fábricas estuvieron en producción cuatro meses con la línea del frente a seis kilómetros. Murieron unos 38 000 civiles, la mayoría por bombardeos en los barrios del sur y por el invierno. Tras la toma, las acerías pasaron a producir para la Fuerza Roja desde mayo.</p>`],
+ ['Anécdotas','<p>Con unos 440 puentes, la ciudad obligó a la Fuerza Roja a crear una oficina específica para su inventario. Al terminar la batalla, 61 estaban destruidos y 119 dañados.</p><p>Durante todo el invierno, el resplandor de los hornos encendidos iluminó la ciudad de noche. Los observadores de ambos lados lo usaron como referencia para ajustar el tiro, y la artillería evitó el centro de las instalaciones por orden expresa de los dos mandos.</p>'],
+ ['Consecuencias y valoración',`<p>La Fuerza Roja tomó el ${TX('Misura','Soko')} y el ${TX('Chesapa','Soko')}, y con ellos las acerías, que pasaron a abastecer a su industria. Los historiadores discrepan: unos señalan que la ciudad fue tomada con daños industriales mínimos, y otros, que el coste civil fue elevado y que la guerrilla de las colinas retrasó el uso de las acerías hasta el verano.</p>`]
+ ]});
+
+/* 5. Portland */
+MK('batalla-portland',{t:'Batalla de Portland',d:'Batalla naval y terrestre de 2043 en la costa de Maine.',
+ fecha:'20.05.2043 – 11.08.2043',lugar:'Portland y la bahía de Casco, Maine, costa nordeste de los Estados Unidos',res:'Victoria de la Fuerza Roja',
+ terr:`La Fuerza Roja toma el ${EO('Wyomar','Markot')} y el ${EO('Teksan','Tratis')}`,
+ a:[['fz','Fuerza Roja'],['mx','México'],['ca','Canadá'],['fr','Francia'],'<small>Apoyo:</small>','Corea del Norte <small>(submarinos)</small>'],
+ b:[['us','Estados Unidos'],'<small>Apoyo:</small>',['gb','Reino Unido'],['ar','Argentina']],
+ ca:`Almte. Corinne Delacroix<br>${FI('mx')} Almte. Federico Salinas<br>${FI('ca')} Almte. Neil Fraser<br>${FI('fr')} Contralmte. Yves Kermadec<br>Almte. Ri Chol-su <small>(Corea del Norte)</small>`,
+ cb:`Almte. Ellis Brandt<br>${FI('gb')} Almte. Charles Whitlock<br>${FI('ar')} Contralmte. Raúl Ferrero`,
+ fa:'≈ 60 000<br><small>≈ 120 tanques, ≈ 50 aviones, ≈ 60 buques y 6 submarinos</small>',fb:'≈ 70 000<br><small>≈ 170 tanques, ≈ 70 aviones, ≈ 54 buques</small>',
+ ba:'≈ 5 000 muertos<br><small>11 buques perdidos</small>',bb:'≈ 9 000 muertos<br><small>19 buques perdidos</small><br><small>Civiles: ≈ 6 000 muertos</small>',
+ lead:`<p>La <b>batalla de Portland</b> (20 de mayo – 11 de agosto de 2043) fue la única operación de la ${GI} librada sobre todo en el mar, y se resolvió con un desembarco que tomó la principal base naval estadounidense del nordeste.</p>`,
+ sec:[
+ ['Antecedentes',`<p>Portland protegía las rutas marítimas que unían el nordeste de los Estados Unidos con el Atlántico norte, y albergaba el fondeadero de la flota estadounidense del nordeste en la bahía de Casco. Con el territorio al norte del Hudson ya bajo control de la Fuerza Roja, la base amenazaba los puertos de Canadá, el principal aliado terrestre. La almirante Corinne Delacroix recibió el mando de una fuerza combinada de México, Canadá y Francia, con submarinos norcoreanos.</p>`],
+ ['Desarrollo',`<p>La niebla de la bahía, frecuente en esos meses, condicionó la batalla. Los combates navales del 3 y el 4 de junio se libraron casi a ciegas, y los buques se localizaban por el sonido de las boyas de campana. El 18 de junio un desembarco en cabo Elizabeth estableció una cabeza de puente al sur de la ciudad, y la fuerza naval cerró la bahía. El cerco terrestre se completó el 25 de julio. El 11.08.2043 la guarnición se rindió.</p>`],
+ ['Repercusión internacional',`<p>El gobierno argentino, que había enviado cuatro destructores en apoyo de los Estados Unidos, cayó el 2 de julio de 2043 tras una moción de censura, y su sucesor retiró la escuadra una semana después. El Reino Unido protestó ante México y Francia por el hundimiento de un transporte británico, y reclamó una compensación que no obtuvo.</p>`],
+ ['Anécdotas','<p>Los pescadores de langosta de la bahía, que conocían los bajíos, fueron reclutados como prácticos por ambos bandos. Tras la rendición, la Fuerza Roja pagó certificados de servicio a 61 familias de pescadores, de los que solo 22 se hicieron efectivos antes de la fundación del país.</p><p>Durante tres semanas, el mando de Delacroix ordenó silenciar a cañonazos las boyas de campana de la entrada de la bahía. El efecto fue inverso al previsto: sin su sonido, dos buques propios chocaron entre sí.</p>'],
+ ['Consecuencias y valoración',`<p>La Fuerza Roja tomó el ${TX('Wyomar','Markot')} y el ${TX('Teksan','Tratis')}, y cerró la salida al Atlántico norte de los Estados Unidos. Los historiadores discrepan: unos destacan la coordinación entre cuatro armadas distintas, y otros señalan que la pérdida de 11 buques, casi una quinta parte de la flota empeñada, fue desproporcionada para una base que ya estaba aislada por tierra.</p>`]
+ ]});
+
+/* 6. Richmond */
+MK('batalla-richmond',{t:'Batalla de Richmond',d:'Última gran batalla de la Guerra de Independencia, 2043–2044.',
+ fecha:'07.10.2043 – 28.02.2044',lugar:'Richmond y el valle del James, Virginia',res:'Victoria de la Fuerza Roja',
+ terr:`La Fuerza Roja toma el ${EO('Kansar','Valkor')} y el ${EO('Coloran','Xopa')}`,
+ a:[['fz','Fuerza Roja'],['mx','México'],['ca','Canadá'],['fr','Francia'],'<small>Apoyo:</small>','Chechenos <small>(voluntarios)</small>',['sy','Siria']],
+ b:[['us','Estados Unidos'],'<small>Apoyo:</small>',['de','Alemania'],['sa','Arabia Saudí']],
+ ca:`Gral. Wendell Prescott<br>${FI('mx')} Gral. Joaquín Ledesma<br>${FI('ca')} Gral. Mark Dunphy<br>${FI('fr')} Gral. Jean-Luc Moreau<br>Cmte. Ruslan Zaurbekov <small>(chechenos)</small><br>${FI('sy')} Gral. Nabil Haddad`,
+ cb:`Gral. Harlan Pemberton<br>${FI('de')} Gral. Dieter Kraus`,
+ fa:'≈ 165 000<br><small>≈ 380 tanques, ≈ 120 aviones</small>',fb:'≈ 175 000<br><small>≈ 420 tanques, ≈ 130 aviones</small>',
+ ba:'≈ 27 000 muertos<br><small>≈ 140 tanques y ≈ 40 aviones perdidos</small>',bb:'≈ 33 000 muertos<br><small>≈ 41 000 prisioneros</small><br><small>Civiles: ≈ 30 000 muertos</small>',
+ lead:`<p>La <b>batalla de Richmond</b> (7 de octubre de 2043 – 28 de febrero de 2044) fue la última gran batalla de la ${GI}. Terminó con la rendición de la plaza un día antes de la proclamación de la República de Abaria, el 29 de febrero de 2044.</p>`,
+ sec:[
+ ['Antecedentes',`<p>Tras la <a href="#batalla-portland">batalla de Portland</a>, los Estados Unidos concentraron su reserva en Virginia, la última posición que cubría el sur y el centro del país. El general Harlan Pemberton, derrotado en <a href="#batalla-baltimore">Baltimore</a>, fortificó el valle del James con tres líneas sucesivas. El general Wendell Prescott recibió el mando de la fuerza que debía atacarlas, en lo que la prensa aliada llamó la revancha de Baltimore.</p>`],
+ ['Desarrollo',`<p>El 07.10.2043 la Fuerza Roja rompió la primera línea, al este de la ciudad. La segunda resistió hasta el 14 de diciembre, cuando una ofensiva de blindados por el sur la envolvió. El combate en la ciudad duró seis semanas, con las unidades chechenas y sirias en los barrios del casco antiguo, donde su experiencia en combate urbano redujo las bajas de las unidades regulares. El 28.02.2044 el general Pemberton firmó la rendición.</p>`],
+ ['Inteligencia y comunicaciones',`<p>Durante cuatro meses, los servicios de la Fuerza Roja interceptaron los partes diarios del mando estadounidense, que usaba la misma clave de cifrado desde 2038. Prescott decidió no actuar sobre dos oportunidades de ataque que habrían revelado la interceptación. Los historiadores discrepan sobre esa decisión: unos la consideran la causa de que la batalla se resolviera sin una derrota táctica, y otros la critican por haber prolongado el combate dos meses.</p>`],
+ ['Prisioneros y población civil',`<p>Se capturaron unos 41 000 prisioneros estadounidenses, alojados en campamentos del valle del James bajo supervisión de la Cruz Roja. Unos 30 000 civiles murieron durante la batalla, y cerca de 90 000 abandonaron la ciudad entre noviembre y enero por un corredor acordado entre ambos mandos.</p>`],
+ ['Anécdotas','<p>El Cuerpo de Mapas de la Fuerza Roja capturó la biblioteca estatal de Virginia, con 1 200 mapas históricos. Prescott ordenó su copia fotográfica y la devolución de los originales a la institución, el primer acto de este tipo en el territorio que se convertiría en Abaria.</p><p>El acta de rendición lleva fecha del 28 de febrero. La proclamación de la República se hizo al día siguiente, 29 de febrero de 2044, sin que las noticias de la rendición hubieran llegado aún a los frentes del oeste.</p>'],
+ ['Consecuencias y valoración',`<p>La Fuerza Roja tomó el ${TX('Kansar','Valkor')} y el ${TX('Coloran','Xopa')}. Con ello alcanzó el territorio que, el 29.02.2044, formó la República de Abaria. Los historiadores discrepan sobre la coincidencia de fechas: unos la consideran planificada por el mando político, y otros, casual.</p>`]
+ ]});
+})();
+
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
 (()=>{
 const rx=/(<th[^>]*>\s*(?:Nacimiento|Fallecimiento)\s*<\/th>\s*<td[^>]*>)([\s\S]*?)(<\/td>)/g;
@@ -5865,7 +6000,7 @@ const LIDERES=['rashov','plitzen','berthold','drina','anton'];
 const WK=()=>WARS.map(w=>w[0]);
 const geoKeys=()=>Object.keys(P).filter(k=>/^(Lago|Río) /.test(P[k].t)||k==='hobrenil'||k==='zalpudi');
 const CATS=[
- {id:'historia',n:'Historia',d:'Fundación, guerras, líderes y familia.',g:()=>[['Artículos',['historia','conflictos','noche-roja','familia']],['Guerras',WK()],['Líderes',['lider',...LIDERES]],['Familia',['amalia','fatima','alia','familia','nuevas-trece-colonias']]]},
+ {id:'historia',n:'Historia',d:'Fundación, guerras, líderes y familia.',g:()=>[['Artículos',['historia','conflictos','noche-roja','familia']],['Guerras',WK()],['Batallas de la Guerra de Independencia',['batalla-baltimore','cerco-filadelfia','batalla-hudson','batalla-pittsburgh','batalla-portland','batalla-richmond']],['Líderes',['lider',...LIDERES]],['Familia',['amalia','fatima','alia','familia','nuevas-trece-colonias']]]},
  {id:'politica',n:'Política',d:'Gobierno, instituciones, inteligencia y fuerzas armadas.',g:()=>[['Artículos',['politica','instituciones','geopolitica','elarismo']],['Personas',['aria-gottin','lyss-roossan']],['Organizaciones',['ovat','purgaal','zakron']],['Relaciones exteriores',['orden-mundial','coalicion','tratados','embajadas','africa']],['Incidentes',['incidentes', 'atq-malblun-2112', 'atq-lissana-2140', 'atq-crossixoga-2141', 'atq-connelie-2150', 'atq-oconee-2151', 'atq-vessin-2151', 'atq-haelmun-2151', 'atq-rasvo-2152', 'atq-sereta-2152', 'atq-corvanu-2152', 'atq-penra-2152', 'atq-vondarez-2152']],['Partidos',['partidos','pfna','stalgard','abaria-unaal','stemm','ewrane','fedcundtru','wushcha']],['Órganos',['lider','secord','buzena','comite','ofa']],['Inteligencia',['staka','domas','posus','aknaka','fekona']],['Defensa',['fuerzas-armadas','ejercito','armada','fuerza-aerea','fuerzas-especiales','division-verde','fuerza-colaboradora-polaca','conflictos','condecoraciones']]]},
  {id:'leyes',n:'Leyes',d:'Constitución, leyes orgánicas y reglamentos.',g:()=>[['Leyes',['constitucion','potestad','electoral','fiscal','derechos','obligaciones','edades','codigo-civil','migratoria','transito','registro-civil','servicios','asistencia','salud','normalizacion','calendario']]]},
  {id:'idioma',n:'Idioma',d:'El abaren, su escritura y sus acentos.',g:()=>[['Artículos',['abaren','grasnova','neogras','acentos','academia']]]},
