@@ -2883,11 +2883,11 @@ const D={
 Belovik:{a:130,h:410,k:'Dfb',z:'E',g:'belovikense',s:['Ekhardt Lorbec','au',2157],d:'Lissana Kolfen',f:'29.02.2044'},
 Catela:{a:65,h:270,k:'Dfb',z:'E',g:'catelense',s:['Ilmena Verhoven','ew',2157],d:'Corwin Dunlap',f:'29.02.2044'},
 Luzien:{a:240,h:640,k:'Dfb',z:'C',g:'luzienense',s:['Rainhold Ulbricht','au',2157],d:'Ludmira Orwend',f:'09.05.2056'},
-Magnolia:{a:135,h:300,k:'Dfb',z:'C',g:'magnolense',s:['Brunhild Meerburg','st',2157],d:'Lendrak Halla',f:'29.02.2044'},
+Magnolia:{a:135,h:300,k:'Dfb',z:'C',g:'magnolense',s:['Brunhild Meerburg','st',2157],d:'Lendrak Halla',f:'01.03.2055'},
 Markot:{a:60,h:150,k:'Dfb',z:'E',g:'markotense',s:['Guntar Sneewer','au',2157],d:'Hilde Kuukfyr',f:'29.02.2044'},
 Merkat:{a:105,h:60,k:'Cfa',z:'E',g:'merkatense',s:['Rosalie Salvatierra','ew',2158],d:'Dante Tolosa',f:'29.02.2044'},
-Miravia:{a:110,h:250,k:'Cfa',z:'C',g:'miravense',s:['Arnon Mussert','st',2158],d:'Greta Strohv',f:'29.02.2044'},
-Or:{a:125,h:210,k:'Dfa',z:'C',g:'orense',s:['Viktoria Aurelian','ew',2158],d:'Meinrad Ulson',f:'29.02.2044'},
+Miravia:{a:110,h:250,k:'Cfa',z:'C',g:'miravense',s:['Arnon Mussert','st',2158],d:'Greta Strohv',f:'01.03.2055'},
+Or:{a:125,h:210,k:'Dfa',z:'C',g:'orense',s:['Viktoria Aurelian','ew',2158],d:'Meinrad Ulson',f:'01.03.2055'},
 Ortak:{a:230,h:360,k:'Cfa',z:'C',g:'ortakense',s:['Casimir Kenedy','fc',2158],d:'Helga Ingstad',f:'11.03.2056'},
 Pitas:{a:80,h:40,k:'Cfa',z:'C',g:'pitense',s:['Benedict Lorenzana','fc',2158],d:'Ophelia Vespasiani',f:'29.02.2044'},
 Raqqa:{a:100,h:180,k:'Cfa',z:'E',g:'raqqense',s:['Marzelle Hochegger','fc',2159],d:'Jorek Reytner',f:'29.02.2044'},
@@ -2968,7 +2968,7 @@ ST.forEach(n=>{
  const W=n===('Or')?'Estado':'Estado';
  const hq=(old.match(/<h2>Historia<\/h2><ul class="lst">[\s\S]*?<\/ul>/)||[''])[0].replace('<h2>Historia</h2>','');
  const west=['Vostok','Luzien','Valdovia','Ortak'].includes(n);
- const orig=n==='Torfeld'?`El territorio se incorporó a Abaria en la tercera etapa de expansión (2047–2050); el Estado se constituyó el ${d.f} y adquirió su configuración actual con el ordenamiento de 2100.`:west?`El territorio fue ocupado por México durante la guerra abaro-mexicana (2052–2055) y se incorporó a Abaria en 2056; el Estado se constituyó el ${d.f}.`:`El territorio formó parte de Abaria desde la fundación del país, el 29 de febrero de 2044, y adquirió su configuración actual con el ordenamiento de 2100.`;
+ const orig=['Or','Magnolia','Miravia'].includes(n)?`El territorio se incorporó a Abaria durante las etapas de expansión posteriores a 2044; el Estado se constituyó el ${d.f} y adquirió su configuración actual con el ordenamiento de 2100.`:n==='Torfeld'?`El territorio se incorporó a Abaria en la tercera etapa de expansión (2047–2050); el Estado se constituyó el ${d.f} y adquirió su configuración actual con el ordenamiento de 2100.`:west?`El territorio fue ocupado por México durante la guerra abaro-mexicana (2052–2055) y se incorporó a Abaria en 2056; el Estado se constituyó el ${d.f}.`:`El territorio formó parte de Abaria desde la fundación del país, el 29 de febrero de 2044, y adquirió su configuración actual con el ordenamiento de 2100.`;
  const hist=`<h2>Historia</h2><p>${orig} ${t.h}</p>${hq?`<h3>Hitos</h3>${hq}`:''}<p>La Constitución del 1 de enero de 2100 y el Estatuto Estatal establecieron las competencias del Estado, y en julio de 2152 los poblados étnicos se incorporaron a su ordenamiento territorial.</p>`;
  const geo=`<h2>Geografía</h2><p>${esc(n)} ocupa ${NF(area)} km², el ${DC(d.a/2900*100,1)} % del territorio nacional, a una altitud media de ${NF(d.h)} m. ${REL(t.r)}</p><h3>Flora y fauna</h3><p>${FLO(t.fl)} ${FAU(t.fa)}</p>`;
  const kv=KOP[d.k];const sea=s.seasons;
@@ -6251,7 +6251,7 @@ M3('batalla-des-moines',{t:`Batalla de Des Moines`,d:`Batalla de 2048–2049 en 
 /* ---------- San Luis ---------- */
 M3('batalla-san-luis',{t:`Batalla de San Luis`,d:`Batalla de 2049 en la confluencia de los ríos Misuri y Misisipi.`,
  fecha:`15.06.2049 – 30.11.2049`,lugar:`San Luis y el valle del Misisipi, este de Misuri, Estados Unidos`,res:`Victoria de Abaria`,
- terr:CST(`el este y centro de Misuri`,[['Moravia','Valdovia']]),
+ terr:CST(`el este y centro de Misuri`,[['Moravia','Miravia']]),
  a:[AB(),['mx','México'],['ca','Canadá'],['fr','Francia'],`<small>Apoyo:</small>`,['br','Brasil']],
  b:[['us','Estados Unidos'],`<small>Apoyo:</small>`,['kkk','República Fascista del KKK'],['tw','Taiwán']],
  ca:`Gral. Tamsin Rellau <small>(Ejército)</small><br>Cmte. Cassie Steervind <small>(flotilla fluvial)</small><br>${FI('mx')} Gral. Mauricio Zepeda<br>${FI('ca')} Gral. Colin Ferguson<br>${FI('fr')} Gral. Yves Marchetti<br>${FI('br')} Alm. Rogério Tavares`,
@@ -6265,13 +6265,13 @@ M3('batalla-san-luis',{t:`Batalla de San Luis`,d:`Batalla de 2049 en la confluen
  [`Calor y fábricas`,`<p>El verano de 2049 fue el más caluroso de la guerra: en julio la temperatura superó los 38 grados durante once días seguidos. Muchos soldados sufrieron golpes de calor, y las unidades de infantería necesitaron un 40 % más de agua que la prevista. La ciudad tenía además la mayor fábrica de aviación de combate del país, que los Estados Unidos desmontaron en parte antes del cerco. El traslado de las máquinas al oeste interrumpió durante cuatro meses la producción de aviones y redujo en un 15 % la flota aérea estadounidense a finales de 2049.</p>`],
  [`Puentes y río`,`<p>San Luis tiene tres puentes de carretera y uno ferroviario que cruzan el Misisipi, entre ellos un puente de arcos de acero de 1874. Los ingenieros estadounidenses volaron tres de ellos el 6 de julio. El cuarto, el de arcos, se salvó porque la carga explosiva se colocó sobre los pilares equivocados, y las unidades abarenses lo reabrieron el 20 de julio. La flotilla fluvial, apoyada por una escuadrilla de lanchas aportada por Brasil, controló el río hasta octubre.</p>`],
  [`Anécdotas`,`<p>La cervecería de la ciudad, una de las mayores del continente, había sido convertida en 2047 en una destilería de combustible para vehículos. Sus tanques contenían el 8 % de las reservas de alcohol combustible estadounidense. Para evitar su captura, los defensores incendiaron las instalaciones el 18 de agosto, y las llamas se vieron a 50 km.</p><p>Durante el asedio, el monumento de acero inoxidable de 192 metros que domina la orilla fue utilizado como puesto de observación por los dos bandos. Los estadounidenses instalaron en lo alto un puesto de radio, y los abarenses lo desmantelaron con fuego de artillería de precisión, sin dañar la estructura.</p>`],
- [`Consecuencias y valoración`,`<p>Abaria obtuvo el este y el centro de Misuri, que se constituyeron más tarde, junto con el oeste de ese estado, como el ${OLDT('Moravia','Valdovia')}. Los historiadores discrepan sobre el juicio del general Pruitt: unos le atribuyen una defensa eficaz con medios escasos, y otros consideran que perdió la ciudad por haber dispersado las reservas al norte y al sur durante todo el verano.</p>`]
+ [`Consecuencias y valoración`,`<p>Abaria obtuvo el este y el centro de Misuri, que se constituyeron más tarde, junto con el oeste de ese estado, como el ${OLDT('Moravia','Miravia')}. Los historiadores discrepan sobre el juicio del general Pruitt: unos le atribuyen una defensa eficaz con medios escasos, y otros consideran que perdió la ciudad por haber dispersado las reservas al norte y al sur durante todo el verano.</p>`]
  ]});
 
 /* ---------- Kansas City ---------- */
 M3('batalla-kansas-city',{t:`Batalla de Kansas City`,d:`Batalla de 2050 en la confluencia de los ríos Kansas y Misuri.`,
  fecha:`17.01.2050 – 05.06.2050`,lugar:`Kansas City, oeste de Misuri y este de Kansas, Estados Unidos`,res:`Victoria de Abaria`,
- terr:CST(`el oeste de Misuri y el este de Kansas`,[['Moravia','Valdovia']]),
+ terr:CST(`el oeste de Misuri y el este de Kansas`,[['Moravia','Miravia']]),
  a:[AB(),['mx','México'],['ca','Canadá'],['fr','Francia'],`<small>Apoyo:</small>`,['cu','Cuba'],['sy','Siria']],
  b:[['us','Estados Unidos'],`<small>Apoyo:</small>`,['kkk','República Fascista del KKK']],
  ca:`Gral. Angelica Gormero <small>(Ejército)</small><br>Gral. Lorer Eilmar <small>(Fuerza Aérea)</small><br>${FI('mx')} Gral. Mauricio Zepeda<br>${FI('ca')} Gral. Gordon Lachance<br>${FI('fr')} Gral. Hélène Brunet<br>${FI('cu')} Gral. Orestes Valdés`,
@@ -6285,7 +6285,7 @@ M3('batalla-kansas-city',{t:`Batalla de Kansas City`,d:`Batalla de 2050 en la co
  [`La base aérea de Whiteman`,`<p>La base de Whiteman, a 100 km al sureste, albergaba la mayoría de los bombarderos estratégicos estadounidenses. Su existencia condicionó la campaña: el mando abarense destinó dos divisiones a neutralizarla antes de iniciar el asalto a la ciudad. El 3 de febrero, un ataque de fuerzas especiales destruyó o dañó seis bombarderos en el suelo, aunque el resto fue evacuado a Colorado, de modo que la amenaza aérea desapareció sin que la base cambiara de manos hasta el 10 de marzo.</p>`],
  [`Barrios, estación y río`,`<p>Kansas City es una ciudad de ríos y desniveles: la zona baja de los antiguos corrales, en la confluencia del Kansas y el Misuri, queda por debajo de los acantilados donde se levanta el centro. Los defensores ocuparon los acantilados y los puentes, y los atacantes avanzaron por los antiguos terrenos de mataderos y almacenes. El monumento conmemorativo de la Primera Guerra Mundial, en lo alto de una colina, sirvió de puesto de observación a los dos bandos, y la estación de ferrocarril, un edificio de piedra de 1914, resistió dos semanas de bombardeo.</p>`],
  [`Anécdotas`,`<p>Cerca de la ciudad, en Fort Leavenworth, funcionaba la escuela del Ejército de los Estados Unidos donde se formaban sus oficiales de estado mayor. Las tropas abarenses la ocuparon el 22 de mayo y encontraron intacta su biblioteca de estudios de campañas, con los análisis de las batallas de la guerra. El mando abarense ordenó trasladar los fondos a la capital, donde se conservan.</p><p>El 18 de abril, un destacamento cubano de 600 hombres, destinado a asegurar un puente sobre el Kansas, descubrió que la orilla opuesta estaba minada por ingenieros que seguían trabajando. Se negociaron tres horas de tregua para que los zapadores estadounidenses se retiraran, a cambio de los planos del campo de minas.</p>`],
- [`Consecuencias y valoración`,`<p>Abaria obtuvo el oeste de Misuri y el este de Kansas, que se constituyeron más tarde, junto con el resto de Misuri, como el ${OLDT('Moravia','Valdovia')}. Con esta batalla concluyó el avance de la guerra mundial, y el frente se estabilizó en la frontera occidental de la zona ocupada. Los historiadores discrepan sobre el balance: unos consideran que la caída de Kansas City selló la derrota estadounidense en el este, y otros, que el agotamiento de ambos bandos, más que el resultado militar, detuvo las operaciones hasta 2051.</p>`]
+ [`Consecuencias y valoración`,`<p>Abaria obtuvo el oeste de Misuri y el este de Kansas, que se constituyeron más tarde, junto con el resto de Misuri, como el ${OLDT('Moravia','Miravia')}. Con esta batalla concluyó el avance de la guerra mundial, y el frente se estabilizó en la frontera occidental de la zona ocupada. Los historiadores discrepan sobre el balance: unos consideran que la caída de Kansas City selló la derrota estadounidense en el este, y otros, que el agotamiento de ambos bandos, más que el resultado militar, detuvo las operaciones hasta 2051.</p>`]
  ]});
 })();
 
