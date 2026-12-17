@@ -6568,6 +6568,58 @@ INS('guerras',`<h2>La División Verde</h2><p>La División Verde, formada por vol
 <h2>El cerco de Varsovia</h2><p>El cerco se prolongó de octubre de 2159 a septiembre de 2160, y pasó por un invierno completo. La ciudad perdió la electricidad en diciembre y la calefacción poco después. El mando abarense cortó el abastecimiento por el río Vístula y por los puentes, pero permitió pasar a la población civil a través de dos corredores, y se calcula que unos 400 000 habitantes salieron de la ciudad antes del asalto final. La rendición llegó el 19 de septiembre de 2160, con la ciudad en un 60 % de edificios dañados.</p>`);
 })();
 
+/* ===== Evolución del territorio ===== */
+(()=>{
+const BL=ks=>ks.map(k=>P[k]?`<a href="#${k}">${P[k].t}</a>`:'').filter(Boolean).join(', ');
+const FIG=(n,c)=>`<figure class="mapa"><img src="img/evo${n}.jpg" alt="${c}" style="max-width:100%;height:auto"><figcaption>${c}</figcaption></figure>`;
+const AZ=['batalla-cleveland','batalla-detroit','batalla-chicago','batalla-cincinnati','batalla-louisville','batalla-cairo'];
+const RO=['batalla-minneapolis','batalla-duluth','batalla-sioux-falls','batalla-des-moines','batalla-san-luis','batalla-kansas-city'];
+const VE=['batalla-bismarck','batalla-pierre','batalla-lincoln','batalla-north-platte','batalla-wichita','batalla-dodge-city'];
+const NE=['batalla-baltimore','cerco-filadelfia','batalla-hudson','batalla-pittsburgh','batalla-portland','batalla-richmond'];
+const row=(a,b)=>`<tr><td>${a}</td><td>${b}</td></tr>`;
+P['evolucion-del-territorio']={t:'Evolución del territorio',ed:ed(),d:'Formación del territorio de Abaria entre 2044 y 2055 y su ordenamiento posterior.',html:`
+${IBW({t:'Evolución del territorio de Abaria',fecha:'2044 – 2055',lugar:'Abaria',res:'Territorio nacional completo',terr:'2,9 millones de km²',img:'img/evo4.jpg',cap:'Territorio de Abaria al término de la última etapa de expansión.'})}
+<p>La <b>evolución del territorio de Abaria</b> abarca las cuatro etapas por las que el país pasó del territorio de la costa este, existente en el momento de su proclamación el 29.02.2044, a la extensión nacional actual. El proceso se completó en 2055 y dio paso al ordenamiento en cuarenta y seis Estados y, desde el 01.01.2100, en veintidós.</p>
+<div id="toc"></div>
+<h2>Territorio original (2044)</h2>
+<p>La República de Abaria se proclamó el 29.02.2044, al término de la Guerra de Independencia (2040–2044). Su territorio comprendía el noreste del continente, sobre la costa del Atlántico. La capital provisional se estableció en esa zona, en las llamadas «Nuevas Trece Colonias». Los Estados Unidos conservaron un último territorio en el oeste.</p>
+${FIG(1,'Primera etapa: territorio original de 2044.')}
+<p>Batallas de la guerra de independencia en este territorio: ${BL(NE)}.</p>
+<h2>Segunda etapa: Grandes Lagos y Medio Oeste</h2>
+<p>La primera ampliación incorporó la región de los Grandes Lagos y el Medio Oeste, hasta 2050.</p>
+${FIG(2,'Segunda etapa: se suma la región de los Grandes Lagos y el Medio Oeste.')}
+<p>Batallas: ${BL(AZ)}.</p>
+<h2>Tercera etapa: franja norte y centro-oeste</h2>
+<p>Entre 2047 y 2050 se incorporó la franja del norte de las Grandes Llanuras y del centro-oeste.</p>
+${FIG(3,'Tercera etapa: se suma la franja norte y centro-oeste.')}
+<p>Batallas: ${BL(RO)}.</p>
+<h2>Cuarta etapa: noroeste y Grandes Llanuras</h2>
+<p>Entre 2051 y 2055, durante la <a href="#guerra-abaro-estadounidense">primera guerra abaro-estadounidense</a> y la <a href="#guerra-abaro-mexicana">guerra abaro-mexicana</a>, se incorporaron el noroeste y las Grandes Llanuras. Con ellas el territorio alcanzó su extensión actual.</p>
+${FIG(4,'Cuarta etapa: territorio completo.')}
+<p>Batallas: ${BL(VE)}.</p>
+<h2>Ordenamiento territorial</h2>
+<p>En 2055 el <a href="#tratados">Tratado de la Nación</a> dividió el territorio en cuarenta y seis Estados, descritos en <a href="#ordenamiento-anterior-2100">Ordenamiento territorial anterior a 2100</a>. El Estado de Vostok se formó desde 2055 sobre dos Estados y medio del antiguo ordenamiento. Desde el 01.01.2100 rigen los veintidós <a href="#estados">Estados de Abaria</a>, por decisión del Líder del Estado.</p>
+<h2>Capital</h2>
+<p>La capital provisional estuvo en la costa este, en las Nuevas Trece Colonias. En 2052 pasó a Xopa y en 2056 a Or, hoy Ciudad Autónoma de Or.</p>
+<h2>Territorio actual</h2>
+<p>Abaria tiene una superficie de 2,9 millones de km², limita con Canadá y México y solo posee costa en el océano Atlántico. Se compone de 22 Estados, 249 Distritos, 520 Ciudades, 1 137 Regiones y 3 532 Poblados, además de la Ciudad Autónoma de Or.</p>
+<h2>Cronología</h2>
+<div class="tw"><table class="w"><thead><tr><th>Fecha</th><th>Hecho</th></tr></thead><tbody>
+${row('2040–2044','Guerra de Independencia')}
+${row('29.02.2044','Proclamación de la República de Abaria')}
+${row('2047–2050','Segunda y tercera etapa de expansión')}
+${row('2051–2052','Primera guerra abaro-estadounidense')}
+${row('2052–2055','Guerra abaro-mexicana')}
+${row('2052','La capital provisional pasa a Xopa')}
+${row('2055','Tratado de la Nación: cuarenta y seis Estados')}
+${row('2056','La capital pasa a Or')}
+${row('01.01.2100','Entra en vigor el ordenamiento en veintidós Estados')}
+</tbody></table></div>
+<h2>Véase también</h2>
+<ul><li><a href="#ordenamiento-anterior-2100">Ordenamiento territorial anterior a 2100</a></li><li><a href="#estados">Estados de Abaria</a></li><li><a href="#historia">Historia de Abaria</a></li></ul>
+${CAT('Historia de Abaria')}`};
+})();
+
 /* ===== Lugares de nacimiento/fallecimiento: bandera al inicio y sin paréntesis ===== */
 (()=>{
 const rx=/(<th[^>]*>\s*(?:Nacimiento|Fallecimiento)\s*<\/th>\s*<td[^>]*>)([\s\S]*?)(<\/td>)/g;
@@ -6590,7 +6642,7 @@ const LIDERES=['rashov','plitzen','berthold','drina','anton'];
 const WK=()=>WARS.map(w=>w[0]);
 const geoKeys=()=>Object.keys(P).filter(k=>/^(Lago|Río) /.test(P[k].t)||k==='hobrenil'||k==='zalpudi');
 const CATS=[
- {id:'historia',n:'Historia',d:'Fundación, guerras, líderes y familia.',g:()=>[['Artículos',['historia','conflictos','noche-roja','familia','ordenamiento-anterior-2100']],['Guerras',WK()],['Batallas de la Guerra de Independencia',['batalla-baltimore','cerco-filadelfia','batalla-hudson','batalla-pittsburgh','batalla-portland','batalla-richmond']],['Batallas posteriores a la fundación',['batalla-cleveland','batalla-detroit','batalla-chicago','batalla-cincinnati','batalla-louisville','batalla-cairo']],['Batallas de 2047 a 2050',['batalla-minneapolis','batalla-duluth','batalla-sioux-falls','batalla-des-moines','batalla-san-luis','batalla-kansas-city']],['Batallas de la primera guerra abaro-estadounidense',['batalla-bismarck','batalla-pierre','batalla-lincoln','batalla-north-platte','batalla-wichita','batalla-dodge-city']],['Líderes',['lider',...LIDERES]],['Familia',['amalia','fatima','alia','familia','nuevas-trece-colonias']]]},
+ {id:'historia',n:'Historia',d:'Fundación, guerras, líderes y familia.',g:()=>[['Artículos',['historia','conflictos','noche-roja','familia','ordenamiento-anterior-2100','evolucion-del-territorio']],['Guerras',WK()],['Batallas de la Guerra de Independencia',['batalla-baltimore','cerco-filadelfia','batalla-hudson','batalla-pittsburgh','batalla-portland','batalla-richmond']],['Batallas posteriores a la fundación',['batalla-cleveland','batalla-detroit','batalla-chicago','batalla-cincinnati','batalla-louisville','batalla-cairo']],['Batallas de 2047 a 2050',['batalla-minneapolis','batalla-duluth','batalla-sioux-falls','batalla-des-moines','batalla-san-luis','batalla-kansas-city']],['Batallas de la primera guerra abaro-estadounidense',['batalla-bismarck','batalla-pierre','batalla-lincoln','batalla-north-platte','batalla-wichita','batalla-dodge-city']],['Líderes',['lider',...LIDERES]],['Familia',['amalia','fatima','alia','familia','nuevas-trece-colonias']]]},
  {id:'politica',n:'Política',d:'Gobierno, instituciones, inteligencia y fuerzas armadas.',g:()=>[['Artículos',['politica','instituciones','geopolitica','elarismo']],['Personas',['aria-gottin','lyss-roossan']],['Organizaciones',['ovat','purgaal','zakron']],['Relaciones exteriores',['orden-mundial','coalicion','tratados','embajadas','africa']],['Incidentes',['incidentes', 'atq-malblun-2112', 'atq-lissana-2140', 'atq-crossixoga-2141', 'atq-connelie-2150', 'atq-oconee-2151', 'atq-vessin-2151', 'atq-haelmun-2151', 'atq-rasvo-2152', 'atq-sereta-2152', 'atq-corvanu-2152', 'atq-penra-2152', 'atq-vondarez-2152']],['Partidos',['partidos','pfna','stalgard','abaria-unaal','stemm','ewrane','fedcundtru','wushcha']],['Órganos',['lider','secord','buzena','comite','ofa']],['Inteligencia',['staka','domas','posus','aknaka','fekona']],['Defensa',['fuerzas-armadas','ejercito','armada','fuerza-aerea','fuerzas-especiales','division-verde','fuerza-colaboradora-polaca','conflictos','condecoraciones']]]},
  {id:'leyes',n:'Leyes',d:'Constitución, leyes orgánicas y reglamentos.',g:()=>[['Leyes',['constitucion','potestad','electoral','fiscal','derechos','obligaciones','edades','codigo-civil','migratoria','transito','registro-civil','servicios','asistencia','salud','normalizacion','calendario']]]},
  {id:'idioma',n:'Idioma',d:'El abaren, su escritura y sus acentos.',g:()=>[['Artículos',['abaren','grasnova','neogras','acentos','academia']]]},
