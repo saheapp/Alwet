@@ -5155,6 +5155,8 @@ IB2('Poetry Izel','','img/poetry-izel.jpg','Poetry Izel',[
  ['Padres',A4('fatima','Fátima')+' y Germán (Hermann) Tolosa Bower'],
  ['Hermanos','Aunt y Wilma'],
  ['Familia',A4('familia','Familia Xopa')],
+ ['Idiomas','Abaren, español, inglés y francés'],
+ ['Estatura','1,78 m'],
  [null,'Deporte'],
  ['Disciplina','Patinaje artístico'],
  ['Categoría','Junior (Novice en 2159)'],
@@ -5207,6 +5209,12 @@ const REORD=(k,spec)=>{
  REORD(k,{drop:['Nombre'],bio});
 });
 P.anton.html=P.anton.html.replace(/(<p><b>Anton Izel<\/b>[\s\S]*?)<\/p>(\s*<div id="toc">)/,(m,a,b)=>a+" En México usa la forma <i>Anton Xopa Quintana</i>.</p>"+b);
+/* Anton: foto actual y matrimonio (2161) */
+P.anton.html=P.anton.html
+ .replace('<img src="img/53.jpg" alt=""><small class="cap">Anton en 2152, a los 16 años</small>','<img src="img/anton-actual.jpg" alt=""><small class="cap">Anton durante una reunión en la ONU</small>')
+ .replace('<tr><th>Padres</th>','<tr><th>Cónyuge</th><td>Manoly Donner (m. 2161)</td></tr><tr><th>Padres</th>')
+ .replace('Su hermana Alia murió el 15.03.2158. La familia no hace pública su vida privada.','Su hermana Alia murió el 15.03.2158. En 2161 contrajo matrimonio con Manoly Donner, originaria del Estado de <a href="#est-belovik">Belovik</a>. La familia no hace pública su vida privada.')
+ .replace('<h3>Sucesión y regencia</h3>',FIG('img/53.jpg','Anton en 2152, a los 16 años','l')+'<h3>Sucesión y regencia</h3>');
 REORD('fatima',{bio:[['Vida personal','Vida personal']]});
 REORD('alia',{bio:[['Vida personal','Vida personal'],['Fallecimiento','Fallecimiento']]});
 P.alia.html=P.alia.html.replace('<h3>Música</h3>','<h3>Carrera</h3><h4>Música</h4>').replace('<h3>Moda</h3>','<h4>Moda</h4>').replace('<h3>Cine</h3>','<h4>Cine</h4>');
