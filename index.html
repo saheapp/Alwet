@@ -2662,7 +2662,7 @@ IB2('Abaria en los Juegos Olímpicos','',null,'',[[null,'Verano (2054–2154)'],
 <h3>Medallero de 2152</h3>${MDT(W52)}
 <h3>Por deporte (2052–2148)</h3><p>Desglose de las 25 primeras ediciones: 100 oros, 40 platas y 10 bronces.</p>${SPT(WIND)}
 <h2>Evolución</h2><p>Hasta 2150 Abaria ganaba una media de 12,8 oros por edición de verano y 4 por edición de invierno. Abaria quedó primera en los Juegos de 2152 y 2154, tras la inversión en infraestructura deportiva iniciada en 2144, con villas olímpicas en Vostok y en el distrito capitalino de Soko y recintos nuevos para todas las disciplinas.</p>`+
-SEE([['mundiales','Abaria en los Mundiales de fútbol'],['copas','Copas del Mundo ganadas por Abaria'],['deporte','Deporte en Abaria']],'Juegos Olímpicos · Deporte en Abaria',SPN)};
+SEE([['comite-olimpico','Comité Olímpico de Abaria'],['mundiales','Abaria en los Mundiales de fútbol'],['copas','Copas del Mundo ganadas por Abaria'],['deporte','Deporte en Abaria']],'Juegos Olímpicos · Deporte en Abaria',SPN)};
 
 P.deporte.html=P.deporte.html.replace('<h2>Estadios</h2>','<h2>Competiciones internacionales</h2><div class="hat">Artículos principales: <a href="#mundiales">Abaria en los Mundiales de fútbol</a>, <a href="#copas">Copas del Mundo ganadas por Abaria</a>, <a href="#medallero">Medalleros olímpicos de Abaria</a></div><p>Abaria suma 9 Copas del Mundo masculinas y 5 femeninas, y 483 medallas de oro olímpicas entre verano e invierno. Los deportistas compiten en el exterior en torneos y campeonatos internacionales; solo los futbolistas permanecen en la liga nacional.</p><h2>Estadios</h2>')
  .replace("['Organismos','COI, FIFA']]","['Organismos','COI, FIFA'],['Copas del Mundo','9 masc., 5 fem.'],['Oros olímpicos','483']]");
@@ -3711,6 +3711,7 @@ const MED_TV=[
 ['Eldamo','Programa rural','Sensivo; cosecha de raíz y Karotfest'],
 ['Ostrand','Noticiero deportivo internacional','Ligas extranjeras'],
 ['Hoghalt','Montaña','Documentales de ascensos; archivo de Xaav Tera'],
+['Plispilen fon Abaria','Televisión, canal en internet y web deportiva','Deportes de Abaria; medio del Comité Olímpico de Abaria'],
 ['Hokett','Hockey sobre hielo','Transmisión; exclusiva de la Federación Nacional'],
 ['Falderan','Esgrima y deportes de academia','Transmisión'],
 ['Pontelo','Hípica','Circuito de salto'],
@@ -3768,6 +3769,8 @@ EMP('medios','Medios de comunicación de Abaria',"Canales, emisoras, plataformas
 `<p>Los <b>medios de comunicación de Abaria</b> comprenden canales de televisión, emisoras de radio, plataformas de audio y streaming, y publicaciones impresas y digitales. Todas las denominaciones están en <a href="#idioma">abaren</a>; la descripción de cada medio se redacta en español. Ninguno de los medios de este artículo es órgano oficial del Estado. Los medios regionales se identifican por el Estado o la ciudad a la que sirven.</p><div id="toc"></div>
 <h2>Televisión y streaming</h2>
 ${TB4(['Medio','Formato','Contenido'],MED_TV)}
+<h3>Plispilen fon Abaria</h3>
+<p><b>Plispilen fon Abaria</b> («Deportes de Abaria») es el medio del <a href="#comite-olimpico">Comité Olímpico de Abaria</a>. Consta de un canal de televisión, un canal en internet y una página web, y emite sin interrupción participaciones históricas en los deportes del país, noticieros, notas y otros contenidos sobre el deporte, los deportistas y el país. Es uno de los medios y afiliaciones privadas del Comité y convive con otros canales deportivos, como Gorsand, que posee los derechos de la Liga Premier.</p>
 <h2>Medios regionales</h2>
 ${TB4(['Medio','Tipo','Ámbito'],MED_REG)}
 <h2>Radio</h2>
@@ -3840,7 +3843,7 @@ const fnd=r=>(FOUND[r[0]]||'')+r[3];
 const stRows=a=>a.map(r=>[`<b>${r[0]}</b>`,r[1],r[2],fnd(r),r[4][0],r[4][1],NF(r[4][2]),r[4][3],r[4][4]]);
 const STH=['Club','Estado','Fundación','Fundador','Estadio','Ubicación','Aforo','Inaug.','Propiedad'];
 const LGS=`<details class="nav"><summary>Deporte de Abaria</summary><div class="r"><div><a href="#deporte">Deporte en Abaria</a> · <a href="#ligas-futbol">Ligas de fútbol</a> · <a href="#liga-premier">Liga Premier</a> · <a href="#liga-profesional">Liga Profesional</a> · <a href="#liga-nacional">Liga Nacional</a> · <a href="#hockey">Hockey</a> · <a href="#otros-deportes">Otros deportes</a> · <a href="#spardt">Estadios</a></div></div></details>`;
-const DEPSEE=[['deporte','Deporte en Abaria'],['ligas-futbol','Ligas de fútbol de Abaria'],['hockey','Hockey sobre hielo en Abaria'],['otros-deportes','Federaciones y otros deportes'],['mundiales','Abaria en los Mundiales de fútbol']];
+const DEPSEE=[['deporte','Deporte en Abaria'],['ligas-futbol','Ligas de fútbol de Abaria'],['hockey','Hockey sobre hielo en Abaria'],['otros-deportes','Federaciones y otros deportes'],['comite-olimpico','Comité Olímpico de Abaria'],['mundiales','Abaria en los Mundiales de fútbol']];
 const DEP=(k,t,d,box,html,cat)=>{P[k]={t,ed:ed(),d,html:IB2(t,'',null,'',box)+html+SEE(DEPSEE.filter(x=>x[0]!==k),cat,LGS)}};
 
 DEP('ligas-futbol','Ligas de fútbol de Abaria',"Estructura, divisiones y clubes del fútbol profesional.",
@@ -5055,6 +5058,91 @@ IB2('Angelica Stumfegger','','img/angelica-stumfegger.jpg','Angelica Stumfegger'
 <h2>Vida personal</h2>
 <p>Contrajo matrimonio en 2155 con Oihan Nalmen (n. 2128), jugador del club ${A4('hockey','Hokrot')}, de Torfeld. Su hijo Dariel nació en 2157, cuando ella tenía treinta años. El matrimonio tiene su residencia habitual en Swaarweerha y se traslada a Torfeld durante la temporada de competición.</p>`
 +SEE([['abaria-unaal','Abaria Unaal'],['lyss-roossan','Lyss Roossan Atossa'],['aria-gottin','Aria Göttin'],['academia','Academia de la Lengua Abaren'],['hockey','Hockey sobre hielo en Abaria'],['est-ortak','Estado de Ortak'],['est-catela','Estado de Catela'],['politica','Política y fuerzas armadas de Abaria']],'Personas de Abaria · Política de Abaria',NAVI)};
+
+Object.assign(PG,{'Comité Olímpico de Abaria':'comite-olimpico','Colegio Deportivo':'comite-olimpico','Chempvolk':'comite-olimpico','Plispilen fon Abaria':'medios','Plispilen':'medios'});
+P['comite-olimpico']={t:'Comité Olímpico de Abaria',ed:ed(),d:'Entidad privada que representa al deporte abarense ante el COI y agrupa a las federaciones deportivas nacionales.',html:
+IB2('Comité Olímpico de Abaria','','img/komit-olimpadol.jpg','Emblema del Comité Olímpico de Abaria',[
+ ['Nombre en abaren','<i>Komit Olimpadol fon Abaria</i>'],
+ ['Siglas','KOA'],
+ ['Tipo','Comité olímpico nacional; entidad privada'],
+ ['Constitución','11.11.2050'],
+ ['Sede','Melle, '+A4('est-luzien','Luzien')],
+ ['Reconocimiento','Comité Olímpico Internacional (COI)'],
+ [null,'Gobierno'],
+ ['Presidenta','Leonor Ruimett (desde 2158)'],
+ ['Mandato','4 años'],
+ ['Órgano supremo','Asamblea General'],
+ [null,'Estructura'],
+ ['Federaciones deportivas','12'],
+ ['Comités asociados','3'],
+ ['Participación estatal','2 %'],
+ ['Medios','Plispilen fon Abaria']])
++`${FIG('img/komit-anillos.jpg','Los aros olímpicos, símbolo del movimiento al que pertenece el Comité.')}<p>El <b>Comité Olímpico de Abaria</b> (en abaren, <i>Komit Olimpadol fon Abaria</i>; siglas KOA) es la entidad privada que representa al deporte abarense ante el Comité Olímpico Internacional, reúne a las federaciones deportivas nacionales y organiza la participación del país en los Juegos. Se constituyó oficialmente el 11 de noviembre de 2050, tras la fusión del Colegio Deportivo, institución anterior a la fundación del Estado, con el comité encargado de su inscripción ante el COI. Desde 2100 es de gestión privada, con una participación estatal del 2 %, y su sede se encuentra en Melle. Ha organizado en dos ocasiones los Juegos Olímpicos en territorio abarense, en 2152 y en 2154.</p><div id="toc"></div>
+<h2>Historia</h2>
+<h3>El Colegio Deportivo</h3>
+${FIG('img/ardulf-kolfen.jpg','Ardulf Kolfen, presidente del Colegio Deportivo y primer presidente del Comité.')}<p>Antes de que existiera el país funcionaba ya una organización que cumplía las tareas de un comité: el Colegio Deportivo, presidido por Ardulf Kolfen. La institución alojaba a deportistas y fue la que promovió las primeras competiciones que darían origen al Chempvolk, centradas sobre todo en el fútbol, el tiro, la natación y la gimnasia.</p>
+<h3>Constitución del Comité</h3>
+<p>El 11 de noviembre de 2050 el Colegio Deportivo se fusionó con el comité y la entidad resultante quedó constituida de forma oficial e inscrita ante el COI. Kolfen fue su primer presidente, designación que obedeció a su trayectoria al frente del Colegio. Con la inscripción, Abaria quedó habilitada para concurrir a los Juegos y debutó en los de Invierno de 2052 y en los de Verano de 2054.</p>
+<h3>Participación olímpica</h3>
+${FIG('img/komit-ceremonia.jpg','Ceremonia en uno de los Juegos celebrados en China, a los que Abaria acudió con delegación propia.')}<p>Desde su debut, Abaria ha concurrido a las 26 ediciones de verano y a las 26 de invierno, y se ha situado entre las grandes potencias del medallero. El balance completo figura en ${A4('medallero','Medalleros olímpicos de Abaria')}.</p>
+<h3>El Chempvolk</h3>
+<p>Una vez consolidada la institución, y con una organización estable y financiación estatal, el Comité organizó las primeras competiciones nacionales multideporte. Estas, conocidas como <b>Chempvolk</b>, se celebran cada dos años desde 2064 y tienen su origen en las pruebas que impulsó el Colegio Deportivo.</p>
+<h3>La gestión privada</h3>
+<p>En 2100, durante el gobierno de Drina, el Comité pasó a ser una organización privada. El Estado conservó el 2 % de las acciones, lo que le permite invertir en la entidad y abaratar costes sin ejercer control sobre ella.</p>
+<h3>Sedes olímpicas</h3>
+<p>El plan de infraestructura deportiva iniciado en 2144 llevó al Comité a presentar la candidatura del país. El COI adjudicó a Abaria los Juegos de Invierno de 2152 en 2145 y los de Verano de 2154 en 2147, y se construyeron villas olímpicas en Vostok y en el distrito capitalino de Soko, además de recintos nuevos para todas las disciplinas.</p>
+${FIG('img/komit-pista-corta.jpg','Patinadores chinos de pista corta en los Juegos de Invierno de 2152, en Vostok.')}<p><b>Juegos de Invierno de 2152 (Vostok).</b> Se celebraron del 4 al 20 de febrero, con 116 pruebas. Abaria encabezó el medallero con 18 oros, uno más que Noruega. El oro decisivo correspondió al hockey sobre hielo, con un gol de Dirk Frahor Fravik en la prórroga del último día. Antes, Alina Gosfermut Gostrav, de 17 años, había ganado el oro del patinaje artístico ante su público el 11 de febrero, y Giselle Kurleqson Kurova se impuso en los 1 500 m de patinaje de velocidad con récord olímpico.</p>
+<p><b>Juegos de Verano de 2154 (Soko).</b> Tuvieron lugar del 3 al 18 de agosto, con 330 pruebas. Abaria volvió a ser primera, con 45 oros, uno más que China, que quedó segunda con más platas. El oro número 45 lo logró Hasso Fislusen Fisdum en hípica el 17 de agosto, penúltimo día de los Juegos. En ambas ciudades se celebraron después los Juegos Paralímpicos.</p>
+<p>Los medalleros completos de ambas ediciones figuran en ${A4('medallero','Medalleros olímpicos de Abaria')}.</p>
+<h2>Naturaleza y financiación</h2>
+<p>El Comité es una entidad privada reconocida por el COI. La participación estatal es minoritaria y no confiere capacidad de decisión: su finalidad es financiera y de apoyo. La autonomía frente al Gobierno se garantiza además por el régimen de voto de la Asamblea General, en el que las federaciones de deportes del programa olímpico poseen la mayoría.</p>
+<h2>Organización</h2>
+${FIG('img/komit-sede.jpg','Edificio sede del Comité, en Melle.')}<p>El órgano supremo es la <b>Asamblea General</b>, integrada por los delegados de las federaciones deportivas nacionales afiliadas. La dirige un presidente, elegido por ella. El Comité agrupa a las federaciones en categorías estrictamente definidas: cada federación deportiva reúne a las sociedades de los deportes afines, y estas son las que se afilian a la Asamblea. La sede se encuentra en Melle.</p>
+<h2>Presidencia</h2>
+<h3>Elección</h3>
+<p>El presidente se elige por votación en la Asamblea General, conforme a las reglas de la Carta Olímpica. Los candidatos suelen ser presidentes de federaciones, exatletas olímpicos o dirigentes deportivos, y deben presentar su candidatura con el aval de un número mínimo de federaciones miembro. Votan los delegados de las federaciones nacionales afiliadas, y las de deportes incluidos en el programa olímpico reúnen la mayoría de los votos, de modo que ni el Gobierno ni entidades externas puedan controlar el resultado. El mandato dura cuatro años.</p>
+<h3>Presidentes</h3>
+<div class="tw"><table class="w"><tr><th>Periodo</th><th>Presidente</th><th>Hitos</th></tr>
+<tr><td>2050–2062</td><td><b>Ardulf Kolfen</b></td><td>Primer presidente; constitución del Comité y primeras participaciones olímpicas (2052 y 2054); Comités Paralímpico (2058) y Sordolímpico (2062)</td></tr>
+<tr><td>2062–2070</td><td><b>Rimelda Torndav</b></td><td>Primera edición del Chempvolk (2064); Comité de Olimpiadas Especiales (2066)</td></tr>
+<tr><td>2070–2082</td><td><b>Edmund Lundin</b></td><td>—</td></tr>
+<tr><td>2082–2090</td><td><b>Gerlinde Nesgard</b></td><td>—</td></tr>
+<tr><td>2090–2102</td><td><b>Valter Rupnow</b></td><td>Paso del Comité a la gestión privada (2100)</td></tr>
+<tr><td>2102–2110</td><td><b>Elfriede Bürkner</b></td><td>—</td></tr>
+<tr><td>2110–2118</td><td><b>Reinhard Mekthus</b></td><td>—</td></tr>
+<tr><td>2118–2130</td><td><b>Brunhild Straubal</b></td><td>—</td></tr>
+<tr><td>2130–2138</td><td><b>Corwin Lunio</b></td><td>—</td></tr>
+<tr><td>2138–2150</td><td><b>Ilsa Perlund</b></td><td>Plan de infraestructura de 2144; adjudicación de los Juegos de 2152 y 2154</td></tr>
+<tr><td>2150–2158</td><td><b>Tormod Korhonnen</b></td><td>Juegos de Invierno de Vostok (2152) y de Verano de Soko (2154)</td></tr>
+<tr><td>Desde 2158</td><td><b>Leonor Ruimett</b></td><td>Presidenta en ejercicio; mandato hasta 2162</td></tr></table></div>
+<h2>Federaciones deportivas</h2>
+<p>El Comité distribuye los deportes en doce federaciones, a partir de los reconocidos por el COI.</p>
+<div class="tw"><table class="w"><tr><th>Federación</th><th>Deportes</th></tr>
+<tr><td><b>Hielo</b></td><td>Patinaje artístico, de velocidad y de pista corta; hockey sobre hielo; curling; bobsleigh, skeleton y luge; bandy; stock sobre hielo</td></tr>
+<tr><td><b>Nieve y Montaña</b></td><td>Esquí de fondo, alpino, de montaña y acrobático; salto de esquí; combinada nórdica; biatlón; snowboard; escalada y montañismo; orientación</td></tr>
+<tr><td><b>Acuáticos</b></td><td>Natación, aguas abiertas, natación artística, clavados, waterpolo, remo, piragüismo, vela, surf, esquí acuático, motonáutica, salvamento y deportes subacuáticos</td></tr>
+<tr><td><b>Atletismo y Pruebas Combinadas</b></td><td>Atletismo, pentatlón moderno y triatlón</td></tr>
+<tr><td><b>Gimnasia y Expresión</b></td><td>Gimnasia artística, rítmica, de trampolín y aeróbica; danza deportiva; cheerleading; breaking</td></tr>
+<tr><td><b>Precisión</b></td><td>Tiro, tiro con arco, golf, billar, bolos, petanca y bochas</td></tr>
+<tr><td><b>Combate y Fuerza</b></td><td>Boxeo, lucha, judo, taekwondo, karate, kickboxing, muay thai, wushu, esgrima y halterofilia</td></tr>
+<tr><td><b>Ecuestres, Ciclismo y Motor</b></td><td>Hípica, polo, ciclismo (ruta, pista, montaña y BMX), motociclismo, automovilismo y deportes aéreos</td></tr>
+<tr><td><b>Urbanos y de Acción</b></td><td>Skateboarding, patinaje sobre ruedas y escalada deportiva</td></tr>
+<tr><td><b>Equipo</b></td><td>Fútbol, baloncesto, voleibol, balonmano, rugby, hockey sobre césped, béisbol y sóftbol, críquet, lacrosse, netball, floorball, korfball, fútbol americano y disco volador</td></tr>
+<tr><td><b>Raqueta</b></td><td>Tenis, tenis de mesa, bádminton, squash y pelota vasca</td></tr>
+<tr><td><b>Mesa y Mentales</b></td><td>Ajedrez, bridge y juegos de mesa</td></tr></table></div>
+${FIG('img/komit-patinaje-artistico.jpg','Patinaje artístico, de la federación de Hielo.')}${FIG('img/komit-esqui.jpg','Esquí acrobático, de la federación de Nieve y Montaña.')}${FIG('img/komit-atletismo.jpg','Atletismo, de la federación de Atletismo y Pruebas Combinadas.')}
+<p>Sobre la estructura de ligas y federaciones de los deportes más extendidos del país véase ${A4('otros-deportes','Federaciones y otros deportes')}, ${A4('ligas-futbol','Ligas de fútbol de Abaria')} y ${A4('hockey','Hockey sobre hielo en Abaria')}.</p>
+<h2>Comités asociados</h2>
+<p>El Comité gestiona además los comités de los Juegos para personas con discapacidad.</p>
+<div class="tw"><table class="w"><tr><th>Comité</th><th>Constitución</th><th>Ámbito</th></tr>
+<tr><td>Comité Paralímpico</td><td>14.03.2058</td><td>Deportistas con discapacidad física, visual o motriz</td></tr>
+<tr><td>Comité Sordolímpico</td><td>02.06.2062</td><td>Deportistas sordos</td></tr>
+<tr><td>Comité de Olimpiadas Especiales</td><td>21.09.2066</td><td>Deportistas con discapacidad intelectual</td></tr></table></div>
+<h2>Residencia del Comité</h2>
+${FIG('img/komit-residencia.jpg','Residencia de deportistas del Comité.')}<p>Heredera del alojamiento que ya ofrecía el Colegio Deportivo, la residencia del Comité acoge a deportistas jóvenes seleccionados y les proporciona alojamiento y apoyo para su formación deportiva.</p>
+<h2>Medios</h2>
+<p>El Comité mantiene medios de comunicación y afiliaciones privadas. Entre ellos figura <b>Plispilen fon Abaria</b> («Deportes de Abaria»), que comprende un canal de televisión, un canal en internet y una página web. Emite sin interrupción participaciones históricas en los deportes del país, noticieros, notas y otros contenidos sobre el deporte, los deportistas y el país. Su ficha figura en ${A4('medios','Medios de comunicación de Abaria')}.</p>`
++SEE([['medallero','Medalleros olímpicos de Abaria'],['deporte','Deporte en Abaria'],['otros-deportes','Federaciones y otros deportes'],['ligas-futbol','Ligas de fútbol de Abaria'],['hockey','Hockey sobre hielo en Abaria'],['medios','Medios de comunicación de Abaria']],'Deporte en Abaria · Cultura de Abaria',LGS)};
 
 /* ---- Reordenación de biografías existentes ---- */
 const demote=h=>h.replace(/<(\/?)h4/g,'<$1h5').replace(/<(\/?)h3/g,'<$1h4');
@@ -6917,7 +7005,7 @@ const CATS=[
  {id:'servicios',n:'Servicios públicos',d:'Infraestructura, emergencias, policía y salud civil.',g:()=>[['General',['servicios','infraestructura','nucleares','cosima','oii']],['Fuerzas de servicio civil',['ongs','onp','onb','ons']]]},
  {id:'educacion',n:'Educación',d:'Sistema educativo e institutos.',g:()=>[['Artículos',['educacion','escuela-militar']]]},
  {id:'sociedad',n:'Sociedad',d:'Etnias y costumbres.',g:()=>[['General',['demografia','censo-2146','religion','simbolos','etnias','saludos']],['Etnias',VA.etnias.map(e=>'etnia-'+e.id)],['Moda y medios',['mastelwirf','garmund-llubenny','mas18','club-rebelde','cellanie-delfalor','dorcan-brenlusai','merletta-miyu','5am','godon','leydine']]]},
- {id:'cultura',n:'Cultura',d:'Arte, música, letras, vida nocturna y deporte.',g:()=>[['Artículos',['cultura','klarbau','ilvaren','apolon','arte-purista','werktasp','sten','voss','creadores-lexico','fronkel','gwen-sat','antonella-voon-braan','florencia-rellau','braven','medios','ovlankrit','creencias','festividades','vellonar','musicos','personas-cultura','cendra-bolastel','lyve-miyu','familia-miyu','danica-miyu','caoimhe-miyu','noelle-miyu','guntar-orwend','escuela-ajedrez-orwend','once-grados','lariso-miyu','rose-miyu','bramm-miyu']],['Palacios',['casa-gobierno','palacio-lupen','palacio-catela','palacio-madre-patria','palacio-danzine','palacio-catalina','palacio-lepem','palacio-rojo','palacio-tirsone','palacio-provisional','palacio-bremell']],['Ligas y federaciones',['ligas-futbol','liga-premier','liga-profesional','liga-nacional','hockey','otros-deportes']],['Deporte',['deporte','mundiales','copas','medallero','spardt']],['Discotecas',['discotecas',...CLUBS.map(c=>c[0]),'fagaranhaint']]]},
+ {id:'cultura',n:'Cultura',d:'Arte, música, letras, vida nocturna y deporte.',g:()=>[['Artículos',['cultura','klarbau','ilvaren','apolon','arte-purista','werktasp','sten','voss','creadores-lexico','fronkel','gwen-sat','antonella-voon-braan','florencia-rellau','braven','medios','ovlankrit','creencias','festividades','vellonar','musicos','personas-cultura','cendra-bolastel','lyve-miyu','familia-miyu','danica-miyu','caoimhe-miyu','noelle-miyu','guntar-orwend','escuela-ajedrez-orwend','once-grados','lariso-miyu','rose-miyu','bramm-miyu']],['Palacios',['casa-gobierno','palacio-lupen','palacio-catela','palacio-madre-patria','palacio-danzine','palacio-catalina','palacio-lepem','palacio-rojo','palacio-tirsone','palacio-provisional','palacio-bremell']],['Ligas y federaciones',['comite-olimpico','ligas-futbol','liga-premier','liga-profesional','liga-nacional','hockey','otros-deportes']],['Deporte',['deporte','mundiales','copas','medallero','spardt']],['Discotecas',['discotecas',...CLUBS.map(c=>c[0]),'fagaranhaint']]]},
  {id:'tradiciones',n:'Tradiciones',d:'Fiestas, gastronomía, leyendas e indumentaria.',g:()=>[['Artículos',['fiestas','gastronomia','leyendas','indumentaria','saludos','pueblos-magicos']]]},
 ];
 const CATOF={};CATS.forEach(c=>c.g().forEach(([,ks])=>ks.forEach(k=>{if(!CATOF[k])CATOF[k]=c})));
