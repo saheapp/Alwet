@@ -2704,11 +2704,11 @@ P.ejercito.html=P.ejercito.html.replace('<h2>Despliegue exterior</h2>','<h2>Fuer
 if(P['guerra-independencia'])P['guerra-independencia'].html=P['guerra-independencia'].html.replace('llamadas Nuevas Trece Colonias','llamadas <a href="#nuevas-trece-colonias">Nuevas Trece Colonias</a>');
 
 /* ---------- Fundadores de discotecas ---------- */
-const FUND={dansblau:['Hakon Belwen Belfram','12.03.2022','Empresario del ocio; creó la marca «Disco + color» a los 28 años'],dansrot:['Hakon Belwen Belfram','12.03.2022','Empresario del ocio; creó la marca «Disco + color»'],danschvarz:['Hakon Belwen Belfram','12.03.2022','Empresario del ocio; creó la marca «Disco + color»'],krigtuck:['Katla Dornbosk Dorn','04.06.2127','Ocupó la cueva a los 22 años y después la compró al Estado'],fagaranhaint:['Isalde Hasnek Haslen','21.11.2068','Especialista en climatización'],henterpitom:['Ulk Pölbrai Pölb','17.02.2099','DJ turfæl de la colonia'],ekkok:['Dacian Orlovik Orlov','09.08.2101','Ingeniero de estructuras'],aegtkamv:['Sirona Keldrik Kelmar','26.01.2104','Técnica de sonido'],uztberd:['Meinrad Torsten Torek','03.10.2098','Ingeniero acústico'],lieftuun:['Naelys Solmund Solivan','14.04.2119','Escenógrafa'],stefkoar:['Cendra Bolastel Bolla «Eunice»','14.09.2128','Nacida en Hogultim, colonia turfæl de Torfeld']};
-Object.keys(FUND).forEach(k=>{const p=P[k];if(!p)return;const [n,b,d]=FUND[k];
+const FUND={dansblau:['Hakon Belwen Belfram','12.03.2022','Empresario del ocio; creó la marca «Disco + color» a los 28 años','19.03.2098'],dansrot:['Hakon Belwen Belfram','12.03.2022','Empresario del ocio; creó la marca «Disco + color»','19.03.2098'],danschvarz:['Hakon Belwen Belfram','12.03.2022','Empresario del ocio; creó la marca «Disco + color»','19.03.2098'],krigtuck:['Katla Dornbosk Dorn','04.06.2127','Ocupó la cueva a los 22 años y después la compró al Estado'],fagaranhaint:['Isalde Hasnek Haslen','21.11.2068','Especialista en climatización'],henterpitom:['Ulk Pölbrai Pölb','17.02.2099','DJ turfæl de la colonia'],ekkok:['Dacian Orlovik Orlov','09.08.2101','Ingeniero de estructuras'],aegtkamv:['Sirona Keldrik Kelmar','26.01.2104','Técnica de sonido'],uztberd:['Meinrad Torsten Torek','03.10.2098','Ingeniero acústico'],lieftuun:['Naelys Solmund Solivan','14.04.2119','Escenógrafa'],stefkoar:['Cendra Bolastel Bolla «Eunice»','14.09.2128','Nacida en Hogultim, colonia turfæl de Torfeld']};
+Object.keys(FUND).forEach(k=>{const p=P[k];if(!p)return;const [n,b,d,f]=FUND[k];
   p.html=p.html.replace(/(<tr><th>Fundación<\/th><td>[^<]*<\/td><\/tr>)/,`$1<tr><th>Fundador${n.includes('Eunice')?'a':''}</th><td>${n}</td></tr>`)
-   .replace('<h2>Véase también</h2>',`<h2>Fundación</h2><p>${k==='stefkoar'?'La fundó':'Su fundador fue'} <b>${n}</b> (${k==='stefkoar'?'n.':'n.'} ${b}). ${d}.</p><h2>Véase también</h2>`)});
-if(P.discotecas){P.discotecas.html=P.discotecas.html.replace('<h2>Clasificación</h2>',`<h2>Fundadores</h2><div class="tw"><table class="w"><tr><th>Discoteca</th><th>Fundador</th><th>Nacimiento</th></tr>${Object.keys(FUND).filter(k=>P[k]).map(k=>`<tr><td><a href="#${k}">${P[k].t}</a></td><td>${FUND[k][0]}</td><td>${FUND[k][1]}</td></tr>`).join('')}</table></div><h2>Clasificación</h2>`)}
+   .replace('<h2>Véase también</h2>',`<h2>Fundación</h2><p>${k==='stefkoar'?'La fundó':'Su fundador fue'} <b>${n}</b> (${f?b+' – '+f:'n. '+b}). ${d}.</p><h2>Véase también</h2>`)});
+if(P.discotecas){P.discotecas.html=P.discotecas.html.replace('<h2>Clasificación</h2>',`<h2>Fundadores</h2><div class="tw"><table class="w"><tr><th>Discoteca</th><th>Fundador</th><th>Nacimiento y fallecimiento</th></tr>${Object.keys(FUND).filter(k=>P[k]).map(k=>`<tr><td><a href="#${k}">${P[k].t}</a></td><td>${FUND[k][0]}</td><td>${FUND[k][1]}${FUND[k][3]?' – '+FUND[k][3]:''}</td></tr>`).join('')}</table></div><h2>Clasificación</h2>`)}
 
 /* ===== Intervención en el Congo ===== */
 WARS.splice(WARS.findIndex(w=>w[0]==='dund-fon-iuppiter'),0,['congo','Intervención en el Congo','2119']);
@@ -3654,10 +3654,10 @@ EMP('lyss-roossan','Lyss Roossan Atossa',"Titular de la STAKA; figura de relevo 
 'Personas de Abaria · Política de Abaria',[['staka','STAKA'],['abaria-unaal','Raíz Abaren'],['politica','Política y fuerzas armadas de Abaria']]);
 
 CUL('braven','Familia Braven',"Dinastía de futbolistas de la selección nacional.",
-[['Generaciones','3'],['Fundador','Kargoor Braven (n. 11.05.2028, Hamela, Distrito de Zolmar, Soko)'],['Posiciones','Defensa central, portero, jugador de la tercera generación'],['Selección','Tres generaciones consecutivas']],`
+[['Generaciones','3'],['Fundador','Kargoor Braven (11.05.2028 – 02.11.2099; nació en Hamela, Distrito de Zolmar, Soko)'],['Posiciones','Defensa central, portero, jugador de la tercera generación'],['Selección','Tres generaciones consecutivas']],`
 <p>La <b>familia Braven</b> es una dinastía de futbolistas que ha integrado la selección nacional a lo largo de tres generaciones.</p><div id="toc"></div>
 <h2>Miembros</h2>
-${TB3(['Miembro','Nacimiento','Posición','Trayectoria'],[['Kargoor Braven','11.05.2028','Defensa central','Capitán del once fundador, «los Pioneros del Muro»; en activo de 2050 a 2066'],['Senkan Braven','23.02.2056','Portero','Debutó en 2078 y jugó hasta 2102, 23 años en el equipo'],['Ross Braven','—','—','Debutó junto a su padre en su última temporada, como suplente']],[])}
+${TB3(['Miembro','Nacimiento y fallecimiento','Posición','Trayectoria'],[['Kargoor Braven','11.05.2028 – 02.11.2099','Defensa central','Capitán del once fundador, «los Pioneros del Muro»; en activo de 2050 a 2066'],['Senkan Braven','23.02.2056 – 14.08.2131','Portero','Debutó en 2078 y jugó hasta 2102, 23 años en el equipo'],['Ross Braven','—','—','Debutó junto a su padre en su última temporada, como suplente']],[])}
 <h2>Generaciones del equipo</h2>
 <p>La primera, conocida como «los Pioneros del Muro», jugó con un once de 1,88 m de estatura media. La segunda recibió el nombre de «la Transición», y Ross formó parte de la tercera.</p>`);
 
@@ -4447,7 +4447,7 @@ BIOP('fronkel','Fronkel Hosserti Drëzil',"Funcionario de origen mexicano que di
 'Historia de Abaria · Personas',[['berthold','Berthold'],['drina','Drina'],['fekona','FEKONA'],['staka','STAKA']]);
 
 const PCX={
-'gwen-sat':['Gwen Sat','Cocinera y empresaria de restauración.',[['Nacimiento','03.09.2080, Hamela (Distrito de Zolmar, Soko)'],['Ocupación','Cocinera'],['Estatura','1,66 m'],['Restaurante','Or'],['Televisión','Bolmera']],'102681',
+'gwen-sat':['Gwen Sat','Cocinera y empresaria de restauración.',[['Nacimiento','03.09.2080, Hamela (Distrito de Zolmar, Soko)'],['Ocupación','Cocinera'],['Estatura','1,66 m'],['Restaurante','Or'],['Televisión','Bolmera']],'104964',
 `<p><b>Gwen Sat</b> (n. 03.09.2080, Hamela (Distrito de Zolmar, Soko)) es una cocinera de Abaria, titular de un restaurante en la Ciudad Autónoma de Or y presentadora de un programa del canal de cocina Bolmera.</p><div id="toc"></div>
 <h2>Biografía</h2><h3>Origen y familia</h3><p>Procede de una familia de comerciantes de mercado de Hamela.</p>
 <h3>Trayectoria</h3><p>A los 22 años comenzó a vender platos de cuchara en un Mezclatag. Su restaurante de Or no organiza la carta por Estados, sino que combina técnicas de todo el país. Presenta un programa en el canal Bolmera.</p>
@@ -4465,6 +4465,7 @@ const PCX={
 Object.keys(PCX).forEach(k=>{const [n,d,box,img,html]=PCX[k];BIOP(k,n,d,box,html,'Cultura',[['personas-cultura','Personalidades de la cultura'],['cultura','Cultura de Abaria']]);SETIMG(k,'img/'+img+'.jpg',n);
  PG[n]=k;
  if(P['personas-cultura'])P['personas-cultura'].html=P['personas-cultura'].html.replace('<b>'+n+'</b>','<b><a href="#'+k+'">'+n+'</a></b>')});
+if(P['gwen-sat'])P['gwen-sat'].html=P['gwen-sat'].html.replace('<small class="cap">Gwen Sat</small>','<small class="cap">Gwen Sat, fotografiada en 2155 para el primer número de +18</small>');
 SETIMG('fronkel','img/102712.jpg','Fronkel Hosserti Drëzil');
 Object.assign(PG,{'Fronkel':'fronkel','Fronkel Hosserti Drëzil':'fronkel'});
 
@@ -5831,7 +5832,7 @@ PG2('bramm-miyu','Bramm Miblun Miyu','Diseñador gráfico y matemático abarense
 <p>Conoció en Oxford a Sabrina Holl, con quien se casó en 2099, a los treinta y cinco años. Su hijo Elan nació en 2104, cuando tenía cuarenta. Su patrimonio es de 8 920 millones de Markt.</p>
 <h2>Obra</h2>
 <p>Su estilo es geométrico, simétrico, sobrio y minimalista, con ausencia de colores y un enfoque purista. Esta forma de trabajo le ha valido críticas de los gremios habituados a los diseños ornamentados o heráldicos.</p>`,CAT,[['once-grados','Once Grados'],['familia-miyu','Familia Miyu'],['lyve-miyu','Lyve Miyu Kruger'],['sahe','Sahe']]);
-SETIMG('bramm-miyu','img/102724.jpg','Bramm Miblun Miyu');
+SETIMG('bramm-miyu','img/104965.jpg','Bramm Miblun Miyu');
 const sh=P['sahe'];if(sh)sh.html=sh.html.replace('</p>','</p><p>El logotipo y las interfaces de la aplicación fueron diseñados por '+'<a href="#bramm-miyu">Bramm Miblun Miyu</a>, quien además aportó ideas para su desarrollo.</p>');
 const dt=P['douttin'];if(dt)dt.html=dt.html.replace('<h2>Museo Douttin</h2>','<h2>Presidencia</h2><p>Láriso Miblun Miyu presidió la casa entre 2125 y 2130.</p><h2>Museo Douttin</h2>');
 const sl=P['lyve-miyu'];
@@ -5975,7 +5976,7 @@ P['educacion'].html=P['educacion'].html.replace('<h2>Profesorado</h2>',`<p>La ${
 
 EMP('mas18','+18',"Revista de moda y cultura de Abaria, fundada en 2156.",
 [['Categoría','Moda y cultura'],['Periodicidad','Mensual'],['Fundación','20.06.2156'],['Fundadores',A('cellanie-delfalor','Cellanie Delfalör')+' y '+A('dorcan-brenlusai','Dorcan Brenlusai')],['Editorial',A('club-rebelde','Club Rubelle')],['País','Abaria'],['Idioma','Abaren'],['Sitio web','plus18.ab']],
-`<p><b>+18</b> es una revista de moda y cultura de Abaria, fundada el 20 de junio de 2156 por ${A('cellanie-delfalor','Cellanie Delfalör')} y ${A('dorcan-brenlusai','Dorcan Brenlusai')}. Forma parte del ${A('club-rebelde','Club Rubelle')}.</p><div id="toc"></div>
+`<p><b>+18</b> es una revista de moda y cultura de Abaria, fundada el 20 de junio de 2156 por ${A('cellanie-delfalor','Cellanie Delfalör')} y ${A('dorcan-brenlusai','Dorcan Brenlusai')}. Forma parte del ${A('club-rebelde','Club Rubelle')}. Su primer número, en 2156, tuvo como invitada a la cocinera ${A('gwen-sat','Gwen Sat')}.</p><div id="toc"></div>
 <h2>Orientación</h2>
 <p>La publicación toma la moda como eje para el estudio de la cultura contemporánea. Combina el método de investigación con la producción creativa y adopta una estética propia de la cultura <i>underground</i>. Cada número se estructura en torno a un concepto central, entre ellos la contracultura, el legado y el futuro digital, que se analiza desde varias disciplinas.</p>
 <h2>Áreas de contenido</h2>
