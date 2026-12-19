@@ -245,7 +245,7 @@ P.abaria={t:"Abaria",ed:"08.12.2160, 21:14",html:`
 <tr><th>PIB nominal</th><td></td></tr>
 <tr class="sub"><th>• Total (2160)</th><td><span class="up">▲</span> 58,5 billones de Markt<sup><a href="#n3">[3]</a></sup></td></tr>
 <tr class="sub"><th>• Per cápita</th><td><span class="up">▲</span> 349 000 Markt</td></tr>
-<tr class="sub"><th>• Crecimiento</th><td><span class="up">▲</span> 3,9 % anual (2150–2160)</td></tr>
+<tr class="sub"><th>• Crecimiento</th><td><span class="up">▲</span> 1,8 % anual</td></tr>
 <tr><th>IDH (2160)</th><td><span class="up">▲</span> <span class="idh">0,929</span> — <span class="vh">muy alto</span></td></tr>
 <tr><th>Coeficiente de Gini</th><td><span class="dn">▼</span> 29 <span class="lo">bajo</span></td></tr>
 <tr><th>Inflación</th><td><span class="dn">▼</span> 2,4 % <span class="lo">estable</span></td></tr>
@@ -323,8 +323,8 @@ ${FIG("img/23.jpg",`Marismas de la gran bahía de Valkor.`)}
 <div class="hat">Artículo principal: <a href="#estados">Estados de Abaria</a></div>
 ${FIG("img/4.jpg",`Vista de ${R("Or")}, capital del país y ciudad autónoma.`)}
 <p>El país se divide en 22 Estados, que agrupan 249 Distritos, 520 Ciudades, 1 137 Regiones y 3 532 Poblados. Desde julio de 2152 existen además 1 067 Poblados Étnicos que corresponden a siete etnias reconocidas. No hay municipios en la organización administrativa. La capital, Or, es una ciudad autónoma situada dentro del Estado del mismo nombre.</p>
-<table class="w"><tr><th>Estado</th><th>Capital</th><th>Población (2160, millones)</th><th>Población (2150, millones)</th></tr>
-${ESTADOS.map(e=>`<tr><td><a href="#${EK(e[0])}">${e[0]}</a></td><td>${e[1]}</td><td class="n">${POP60[e[0]].toFixed(1).replace('.',',')}</td><td class="n">${e[2].toFixed(1).replace('.',',')}</td></tr>`).join("")}
+<table class="w"><tr><th>Estado</th><th>Capital</th><th>Población (2160, millones)</th></tr>
+${ESTADOS.map(e=>`<tr><td><a href="#${EK(e[0])}">${e[0]}</a></td><td>${e[1]}</td><td class="n">${POP60[e[0]].toFixed(1).replace('.',',')}</td></tr>`).join("")}
 </table>
 
 <h2>Gobierno y política</h2>
@@ -344,9 +344,9 @@ ${FIG("img/6.jpg",`Desfile militar en Or.`)}
 <h2>Economía</h2>
 <div class="hat">Artículo principal: <a href="#economia">Economía de Abaria</a></div>
 ${FIG("img/7.jpg",`${R("Poribel")}, el subdistrito de rascacielos de Or.`)}
-<p>La unidad monetaria es el ${R("Markt")}. En 2160 el PIB nominal es de 58,5 billones de Markt, con un valor por habitante de unos 349 000; en 2150 era de 40 billones, con unos 265 000 por habitante, lo que supone un crecimiento anual cercano al 3,9 % en la década. El crecimiento previsto es del 1,8 % anual. La producción se reparte entre un 58 % privado, un 12 % mixto y un 30 % estatal; la participación del Estado se concentra en la salud, la educación, la administración, la energía, el armamento y el sector aeroespacial.</p>
+<p>La unidad monetaria es el ${R("Markt")}. En 2160 el PIB nominal es de 58,5 billones de Markt, con un valor por habitante de unos 349 000, y el crecimiento anual es cercano al 1,8 %. La producción se reparte entre un 58 % privado, un 12 % mixto y un 30 % estatal; la participación del Estado se concentra en la salud, la educación, la administración, la energía, el armamento y el sector aeroespacial.</p>
 <p>La tasa de desempleo ronda el 2,1 % y la inflación se sitúa entre el 2,4 % y el 2,5 %. El Estado no mantiene deuda externa y su deuda interna equivale a cerca del 7 % del PIB. El presupuesto nacional es de 14,4 billones de Markt, el 36 % del PIB. Las exportaciones suman unos 11,6 billones y la balanza comercial es positiva. El salario mínimo es de 50 Markt por hora y la edad de jubilación es de 60 años. El 70 % de las familias es propietario de su vivienda.</p>
-<table class="w"><tr><th>Sector (2150)</th><th>PIB (billones de Markt)</th></tr>
+<table class="w"><tr><th>Sector (2146)</th><th>PIB (billones de Markt)</th></tr>
 <tr><td>Servicios generales</td><td class="n">9,8</td></tr><tr><td>Recursos minerales y energía</td><td class="n">5,2</td></tr><tr><td>Sector público</td><td class="n">4,8</td></tr><tr><td>Maquinaria</td><td class="n">3,2</td></tr><tr><td>Construcción e inmobiliario</td><td class="n">3,2</td></tr><tr><td>Otras industrias</td><td class="n">2,6</td></tr><tr><td>Automotriz</td><td class="n">2,4</td></tr><tr><td>Agricultura y ganadería</td><td class="n">2,0</td></tr><tr><td>Farmacéutica</td><td class="n">2,0</td></tr><tr><td>Ciberseguridad y tecnología</td><td class="n">1,8</td></tr><tr><td>Armamento</td><td class="n">1,6</td></tr><tr><td>Aeroespacial</td><td class="n">1,4</td></tr></table>
 <h3>Energía</h3>
 <p>La producción energética equivale al 130 % del consumo y el excedente se exporta, sobre todo como petróleo y gas. La matriz eléctrica se compone de energía nuclear (24 %), gas (22 %), eólica y solar (20 %), hidroeléctrica (18 %), carbón (10 %) y otras fuentes (6 %). Los precios de la electricidad y de los combustibles están regulados.</p>
@@ -401,7 +401,7 @@ ${FIG("img/14.jpg",`${R("Spardt Nirelano")}, Torfeld, el estadio de fútbol de m
 <ol class="nota">
 <li id="n1">Bronltä, cronts, turfæl, strophe, colusa, tal olwor y ștrape.</li>
 <li id="n2">Valores estimados a partir de la cartografía del territorio; no proceden de una medición oficial.</li>
-<li id="n3">Estimación para 2160 calculada a partir de los datos de 2150 y de su proyección demográfica y económica.</li>
+<li id="n3">Estimación para 2160 calculada a partir de los datos del censo de 2146 y de su proyección demográfica y económica.</li>
 <li id="n4">Población estimada de la Ciudad Autónoma de Or para 2160.</li>
 <li id="n5">Censo de 2146. El cristianismo agrupa a protestantes (13,6 %), católicos (5,8 %) y ortodoxos (5,0 %).</li></ol>
 ${NAV}${CAT("Abaria · Países de América del Norte · Autocracias · Estados fundados en 2044")}`};
@@ -915,9 +915,9 @@ ${IB("Anton I Izel d'Abaria","img/53.jpg","Anton en 2152, a los 16 años",[["Car
 ${NAV}${CAT("Líderes del Estado de Abaria · Nacidos en 2136")}`};
 
 P.economia={t:"Economía de Abaria",ed:"09.12.2160, 16:40",html:`
-${IB("Economía de Abaria",null,"",[["Moneda",R("Markt")+" (1 Markt = 1 Bancor)"],["PIB (2160)","58,5 billones de Markt"],["PIB (2150)","40 billones de Markt"],["PIB per cápita (2160)","≈ 349 000 Markt"],["PIB per cápita (2150)","≈ 265 000 Markt"],["Crecimiento 2150–2160","≈ 3,9 % anual"],["Crecimiento previsto","≈ 1,8 % anual"],["Inflación","2,4 % (objetivo 2,5 %)"],["Desempleo","2,1 %"],["Índice de Gini","0,29"],["Pobreza","1,6 % (extrema: 0,3 %)"],["IDH (2160)","0,929"],["Exportaciones (2150)","11,6 billones"],["Importaciones (2150)","6,8 billones"],["Presupuesto (2150)","14,4 billones (36 % del PIB)"],["Deuda pública","7 % del PIB, solo interna"]])}
-<p>La <b>economía de Abaria</b> es una economía de mercado con fuerte participación estatal en los sectores estratégicos. En 2160 su producto interno bruto es de 58,5 billones de ${R("Markt")}, unos 349 000 por habitante; en 2150 era de 40 billones, unos 265 000 por habitante. Las empresas, los hogares y los inversionistas toman sus decisiones en mercados con una regulación ordinaria; el Estado conserva la propiedad mayoritaria de la energía, los recursos minerales, el armamento y una parte del sector aeroespacial, y presta de forma gratuita la salud, la educación y el transporte público.</p>
-<p>Las cifras de este artículo proceden de las estimaciones de referencia del Ministerio de Finanzas y Crédito y se expresan en Markt constantes de 2150; los datos de 2160 son estimaciones propias de esta enciclopedia.</p>
+${IB("Economía de Abaria",null,"",[["Moneda",R("Markt")+" (1 Markt = 1 Bancor)"],["PIB (2160)","58,5 billones de Markt"],["PIB per cápita","≈ 349 000 Markt"],["Crecimiento","≈ 1,8 % anual (proyección)"],["Inflación","2,4 % (objetivo 2,5 %)"],["Desempleo","2,1 %"],["Índice de Gini","0,29"],["Pobreza","1,6 % (extrema: 0,3 %)"],["IDH (2160)","0,929"],["Exportaciones","11,6 billones"],["Importaciones","6,8 billones"],["Presupuesto","14,4 billones (36 % del PIB)"],["Deuda pública","7 % del PIB, solo interna"]])}
+<p>La <b>economía de Abaria</b> es una economía de mercado con fuerte participación estatal en los sectores estratégicos. En 2160 su producto interno bruto es de 58,5 billones de ${R("Markt")}, unos 349 000 por habitante. Las empresas, los hogares y los inversionistas toman sus decisiones en mercados con una regulación ordinaria; el Estado conserva la propiedad mayoritaria de la energía, los recursos minerales, el armamento y una parte del sector aeroespacial, y presta de forma gratuita la salud, la educación y el transporte público.</p>
+<p>Las cifras de este artículo proceden de las estimaciones de referencia del Ministerio de Finanzas y Crédito y se expresan en Markt constantes de 2146.</p>
 <div class="hat">Véase también: <a href="#abaria">Abaria</a> (sección Economía).</div>
 <div id="toc"></div>
 
@@ -1041,30 +1041,30 @@ ${FIG("img/57.jpg",`Mina de cobre a cielo abierto en Vostok, uno de los Estados 
 
 <h2>Economía por Estado</h2>
 <p>Cada Estado tiene un motor económico principal, asignado según su clima, relieve, costa, ríos y densidad. La Ciudad Autónoma de Or cuenta con producto propio desde 2160, independiente del Estado de Or.</p>
-<div class="tw"><table class="w"><tr><th>Estado</th><th>PIB 2160 (billones)</th><th>Per cápita 2160 (miles)</th><th>PIB 2150 (billones)</th><th>Per cápita 2150 (miles)</th><th>Motor principal</th></tr>
-<tr><td>Or</td><td class="n">6,00</td><td class="n">417</td><td class="n">4,55</td><td class="n">394</td><td>Finanzas y administración</td></tr>
-<tr><td>Vostok</td><td class="n">5,70</td><td class="n">285</td><td class="n">6,36</td><td class="n">359</td><td>Minería y energía</td></tr>
-<tr><td>Torfeld</td><td class="n">4,60</td><td class="n">554</td><td class="n">1,29</td><td class="n">209</td><td>Forestal e hidroeléctrica</td></tr>
-<tr><td>Luzien</td><td class="n">4,00</td><td class="n">315</td><td class="n">2,12</td><td class="n">197</td><td>Agricultura y ganadería</td></tr>
-<tr><td>Ciudad Autónoma de Or</td><td class="n">3,40</td><td class="n">557</td><td class="n">—</td><td class="n">—</td><td>Administración y servicios financieros</td></tr>
-<tr><td>Merkat</td><td class="n">3,10</td><td class="n">341</td><td class="n">2,65</td><td class="n">312</td><td>Comercio y turismo costero</td></tr>
-<tr><td>Belovik</td><td class="n">3,00</td><td class="n">375</td><td class="n">1,56</td><td class="n">289</td><td>Ingeniería de precisión</td></tr>
-<tr><td>Soko</td><td class="n">3,00</td><td class="n">366</td><td class="n">2,68</td><td class="n">347</td><td>Metalurgia y armamento</td></tr>
-<tr><td>Sensivo</td><td class="n">2,80</td><td class="n">437</td><td class="n">1,69</td><td class="n">243</td><td>Automotriz</td></tr>
-<tr><td>Ortak</td><td class="n">2,80</td><td class="n">350</td><td class="n">2,00</td><td class="n">185</td><td>Agricultura y ganadería</td></tr>
-<tr><td>Magnolia</td><td class="n">2,50</td><td class="n">357</td><td class="n">1,96</td><td class="n">255</td><td>Vino y lácteos</td></tr>
-<tr><td>Valkor</td><td class="n">2,00</td><td class="n">500</td><td class="n">1,10</td><td class="n">325</td><td>Puertos privados</td></tr>
-<tr><td>Valdovia</td><td class="n">2,00</td><td class="n">400</td><td class="n">1,12</td><td class="n">219</td><td>Energía eólica y solar</td></tr>
-<tr><td>Markot</td><td class="n">2,00</td><td class="n">400</td><td class="n">0,76</td><td class="n">197</td><td>Pesca y acuicultura</td></tr>
-<tr><td>Catela</td><td class="n">2,00</td><td class="n">392</td><td class="n">1,40</td><td class="n">302</td><td>Farmacéutica</td></tr>
-<tr><td>Valleska</td><td class="n">2,00</td><td class="n">286</td><td class="n">1,85</td><td class="n">266</td><td>Astilleros</td></tr>
-<tr><td>Vorenia</td><td class="n">2,00</td><td class="n">286</td><td class="n">1,71</td><td class="n">278</td><td>Maquinaria pesada</td></tr>
-<tr><td>Xopa</td><td class="n">1,50</td><td class="n">250</td><td class="n">1,44</td><td class="n">267</td><td>Aeroespacial</td></tr>
-<tr><td>Stalgor</td><td class="n">1,00</td><td class="n">222</td><td class="n">0,94</td><td class="n">255</td><td>Ciberseguridad y tecnología</td></tr>
-<tr><td>Miravia</td><td class="n">1,00</td><td class="n">213</td><td class="n">0,80</td><td class="n">208</td><td>Logística fluvial</td></tr>
-<tr><td>Tratis</td><td class="n">0,90</td><td class="n">200</td><td class="n">1,00</td><td class="n">232</td><td>Investigación y educación superior</td></tr>
-<tr><td>Raqqa</td><td class="n">0,80</td><td class="n">211</td><td class="n">0,68</td><td class="n">220</td><td>Materiales de construcción</td></tr>
-<tr><td>Pitas</td><td class="n">0,40</td><td class="n">133</td><td class="n">0,35</td><td class="n">127</td><td>Agroindustria subtropical</td></tr></table></div>
+<table class="w"><tr><th>Estado</th><th>PIB (billones)</th><th>Per cápita (miles)</th><th>Motor principal</th></tr>
+<tr><td>Or</td><td class="n">6,00</td><td class="n">417</td><td>Finanzas y administración</td></tr>
+<tr><td>Vostok</td><td class="n">5,70</td><td class="n">285</td><td>Minería y energía</td></tr>
+<tr><td>Torfeld</td><td class="n">4,60</td><td class="n">554</td><td>Forestal e hidroeléctrica</td></tr>
+<tr><td>Luzien</td><td class="n">4,00</td><td class="n">315</td><td>Agricultura y ganadería</td></tr>
+<tr><td>Ciudad Autónoma de Or</td><td class="n">3,40</td><td class="n">557</td><td>Administración y servicios financieros</td></tr>
+<tr><td>Merkat</td><td class="n">3,10</td><td class="n">341</td><td>Comercio y turismo costero</td></tr>
+<tr><td>Belovik</td><td class="n">3,00</td><td class="n">375</td><td>Ingeniería de precisión</td></tr>
+<tr><td>Soko</td><td class="n">3,00</td><td class="n">366</td><td>Metalurgia y armamento</td></tr>
+<tr><td>Sensivo</td><td class="n">2,80</td><td class="n">437</td><td>Automotriz</td></tr>
+<tr><td>Ortak</td><td class="n">2,80</td><td class="n">350</td><td>Agricultura y ganadería</td></tr>
+<tr><td>Magnolia</td><td class="n">2,50</td><td class="n">357</td><td>Vino y lácteos</td></tr>
+<tr><td>Valkor</td><td class="n">2,00</td><td class="n">500</td><td>Puertos privados</td></tr>
+<tr><td>Valdovia</td><td class="n">2,00</td><td class="n">400</td><td>Energía eólica y solar</td></tr>
+<tr><td>Markot</td><td class="n">2,00</td><td class="n">400</td><td>Pesca y acuicultura</td></tr>
+<tr><td>Catela</td><td class="n">2,00</td><td class="n">392</td><td>Farmacéutica</td></tr>
+<tr><td>Valleska</td><td class="n">2,00</td><td class="n">286</td><td>Astilleros</td></tr>
+<tr><td>Vorenia</td><td class="n">2,00</td><td class="n">286</td><td>Maquinaria pesada</td></tr>
+<tr><td>Xopa</td><td class="n">1,50</td><td class="n">250</td><td>Aeroespacial</td></tr>
+<tr><td>Stalgor</td><td class="n">1,00</td><td class="n">222</td><td>Ciberseguridad y tecnología</td></tr>
+<tr><td>Miravia</td><td class="n">1,00</td><td class="n">213</td><td>Logística fluvial</td></tr>
+<tr><td>Tratis</td><td class="n">0,90</td><td class="n">200</td><td>Investigación y educación superior</td></tr>
+<tr><td>Raqqa</td><td class="n">0,80</td><td class="n">211</td><td>Materiales de construcción</td></tr>
+<tr><td>Pitas</td><td class="n">0,40</td><td class="n">133</td><td>Agroindustria subtropical</td></tr></table>
 
 <h2>Historia económica</h2>
 <p>La economía creció con rapidez mientras se formaba el aparato productivo y se estabilizó al madurar. Solo se registran dos años de caída: 2081 (−0,8 %), tras un exceso de inversión en industria pesada, y 2118 (−0,6 %), por la transición a la automatización y la reconversión de los mineros. Los ciclos duran entre seis y nueve años.</p>
@@ -1075,10 +1075,9 @@ ${FIG("img/57.jpg",`Mina de cobre a cielo abierto en Vostok, uno de los Estados 
 <tr><td>2100</td><td>Expansión industrial y educación universal</td><td class="n">21,2</td><td class="n">178</td></tr>
 <tr><td>2124</td><td>Automatización e inversión por recursos en el exterior</td><td class="n">31,1</td><td class="n">236</td></tr>
 <tr><td>2144</td><td>Madurez y envejecimiento gradual</td><td class="n">37,4</td><td class="n">264</td></tr>
-<tr><td>2150</td><td>Inversión en industria y comercio, más migración</td><td class="n">40,0</td><td class="n">265</td></tr>
-<tr><td>2160</td><td>Consolidación y crecimiento de la población</td><td class="n">58,5</td><td class="n">349</td></tr></table>
+<tr><td>2146</td><td>Inversión en industria y comercio, más migración</td><td class="n">40,0</td><td class="n">265</td></tr></table>
 <h3>Perspectivas</h3>
-<p>Con un crecimiento medio del 1,8 %, el PIB alcanzaría 71,2 billones en 2171 y 111,2 en 2196. El envejecimiento es el principal riesgo: si la edad de retiro se mantiene en 60 años, la relación entre ocupados y pensionados bajaría de 1,7 a 1,3 y el costo de las pensiones subiría al 19 % del PIB.</p>
+<p>Con un crecimiento medio del 1,8 %, el PIB alcanzaría 62,5 billones en 2171 y 97,6 en 2196. El envejecimiento es el principal riesgo: si la edad de retiro se mantiene en 60 años, la relación entre ocupados y pensionados bajaría de 1,7 a 1,3 y el costo de las pensiones subiría al 19 % del PIB.</p>
 <h2>Véase también</h2><ul><li><a href="#abaria">Abaria</a></li><li><a href="#educacion">Educación en Abaria</a></li><li><a href="#politica">Política y fuerzas armadas de Abaria</a></li></ul>
 ${NAV}${CAT("Economía de Abaria")}`};
 
@@ -1541,7 +1540,7 @@ P.discotecas={t:"Discotecas de Abaria",ed:ed(),d:"Las diez discotecas más exclu
 <h2>Véase también</h2><ul><li><a href="#cultura">Cultura de Abaria</a></li><li><a href="#fagaranhaint">Fagaranhaint Vostok</a></li></ul>${CAT('Discotecas de Abaria · Cultura de Abaria')}`};
 
 P['ciudad-or']={t:"Ciudad Autónoma de Or",ed:ed(),d:"Capital de Abaria y ciudad más poblada.",html:`
-${IB2('Ciudad Autónoma de Or','Capital de Abaria','img/ciudad-or-bandera.jpg','Bandera',[['País',FI("ab")+' Abaria'],['Estado','<a href="#est-or">Estado de Or</a>'],['Tipo','Ciudad autónoma'],['Constitución como Ciudad Autónoma','03.12.2100'],['Población (2160)','≈ 6,1 millones'],['PIB (2160, est.)','3,40 billones de Markt'],['PIB per cápita (2160)','557 000 Markt'],['IDH (2160)','<span class="idh">0,980</span> — <span class="vh">muy alto</span>'],['Coordenadas','41°52′N 87°38′O'],['Río','Nolvareth'],['Lago','Ismaren']])}
+${IB2('Ciudad Autónoma de Or','Capital de Abaria','img/ciudad-or-bandera.jpg','Bandera',[['País',FI("ab")+' Abaria'],['Estado','<a href="#est-or">Estado de Or</a>'],['Tipo','Ciudad autónoma'],['Constitución como Ciudad Autónoma','03.12.2100'],['Población (2160)','≈ 6,1 millones'],['PIB (2160, est.)','3,40 billones de Markt'],['PIB per cápita','557 000 Markt'],['IDH (2160)','<span class="idh">0,980</span> — <span class="vh">muy alto</span>'],['Coordenadas','41°52′N 87°38′O'],['Río','Nolvareth'],['Lago','Ismaren']])}
 <p>La <b>Ciudad Autónoma de Or</b> es la capital de Abaria y su ciudad más poblada, con unos 6,1 millones de habitantes. Es una ciudad autónoma situada dentro del <a href="#est-or">Estado de Or</a>, cuya capital estatal es Orma, junto al extremo sur del <a href="#ismaren">lago Ismaren</a>.</p><div id="toc"></div>
 <h2>Historia</h2>
 <p>La Ciudad Autónoma de Or se constituyó el 03.12.2100. El plano urbano de la capital lo trazó Valdric Orsolt en 2056, en la Casa del Plano del pueblo de Voranel, el año en que la capital volvió al centro del país. Durante el gobierno de <a href="#berthold">Berthold Dolf Froler Sori Xopa</a> la ciudad quedó como sede definitiva del gobierno.</p>
@@ -2504,7 +2503,7 @@ ${tab}
 
 <h2>Economía</h2>
 <div class="hat">Artículo principal: <a href="#economia">Economía de Abaria</a></div>
-<p>La unidad monetaria es el ${R("Markt")}. En 2160 el PIB nominal es de 58,5 billones de Markt; en 2150 era de 40 billones, con un crecimiento anual cercano al 3,9 % en la década. La producción se reparte entre un 58 % privado, un 12 % mixto y un 30 % estatal. El transporte público es gratuito; véase <a href="#transporte">Transporte en Abaria</a>.</p>
+<p>La unidad monetaria es el ${R("Markt")}. En 2160 el PIB nominal es de 58,5 billones de Markt, con un crecimiento anual cercano al 1,8 %. La producción se reparte entre un 58 % privado, un 12 % mixto y un 30 % estatal. El transporte público es gratuito; véase <a href="#transporte">Transporte en Abaria</a>.</p>
 
 <h2>Sociedad</h2>
 <div class="hat">Artículos principales: <a href="#demografia">Demografía de Abaria</a>, <a href="#religion">Religión en Abaria</a> y <a href="#educacion">Educación en Abaria</a></div>
@@ -2963,8 +2962,8 @@ ST.forEach(n=>{
   ['Delegado Estatal',`${esc(d.d)} <small>(${dd} – ${de})</small>`],['Legislativo','Congreso Estatal'],
   [null,'Historia'],['Constitución del Estado',d.f],
   [null,'Geografía'],['Superficie total',`${NF(area)} km²`],['Altitud media',`${NF(d.h)} m`],['Clima',KOP[d.k]],
-  [null,'Población'],['Población (2160)',`≈ ${DC(pop60,1)} millones (n.º ${rank[n]})`],['Población (2150)',`≈ ${DC(pop50,1)} millones`],['Densidad',`${NF(Math.round(dens))} hab./km²`],['Gentilicio',d.g],
-  [null,'Economía'],['PIB (2160, est.)',`${DC(pib60)} billones de Markt`],['PIB (2150, est.)',`${DC(pib)} billones de Markt`],['PIB per cápita (2160)',`${NF(pc60*1000)} Markt`],['PIB per cápita (2150)',`${NF(pc*1000)} Markt`],['IDH (2160)',`<span class="idh">${DC(idh60,3)}</span> — <span class="vh">muy alto</span>`],['IDH (2150)',`<span class="idh">${DC(idh,3)}</span> — <span class="vh">muy alto</span>`],
+  [null,'Población'],['Población (2160)',`≈ ${DC(pop60,1)} millones (n.º ${rank[n]})`],['Densidad',`${NF(Math.round(dens))} hab./km²`],['Gentilicio',d.g],
+  [null,'Economía'],['PIB (2160, est.)',`${DC(pib60)} billones de Markt`],['PIB per cápita',`${NF(pc60*1000)} Markt`],['IDH (2160)',`<span class="idh">${DC(idh60,3)}</span> — <span class="vh">muy alto</span>`],
   [null,'Datos administrativos'],['Distritos',T0.counts[0]],['Ciudades',T0.counts[1]],['Regiones',T0.counts[2]],['Poblados',T0.counts[3]],
   ['Huso horario',ZN[d.z]],['Código postal',`${pcode}000 – ${pcode}999`],['Prefijo telefónico',`0${pcode}`],['Matrícula',`${SIG}-${pcode}`],
   ['Acento',`<a href="#acentos">${esc(s.accent)}</a>`],['Sitio web oficial',`${n.toLowerCase()}.gob.ab`]]);
@@ -2984,7 +2983,7 @@ ST.forEach(n=>{
  const clim=`<h2>Clima</h2><p>El Estado tiene un clima ${kv}. Las temperaturas medias oscilan entre ${String(sea[3][0]).replace('-','−')} °C de mínima en invierno y ${sea[1][1]} °C de máxima en verano.</p>${(parts['Geografía y clima']||'').replace(/<p><b>Región natural:[\s\S]*?<\/p>/,'').replace(/<p>Temperaturas medias por estación:<\/p>/,'')}`;
  const div=`<h2>División administrativa</h2><p>${esc(n)} se divide en ${T0.counts[0]} distritos, que agrupan ${T0.counts[1]} ciudades, ${T0.counts[2]} regiones y ${T0.counts[3]} poblados. El Estado es gobernado por el Secretario Estatal, elegido por voto popular para un mandato de cinco años, con un Congreso Estatal que aprueba el Estatuto Estatal y las políticas que ejecutan los Presidentes Distritales. El distrito capital es ${esc(T0.districts[0].name)}.</p>${(parts['Organización territorial']||'').replace(/^<p>[\s\S]*?<\/p>/,'')}`;
  const dem=`<h2>Demografía</h2><p>Con ≈ ${DC(pop,1)} millones de habitantes, ${esc(n)} es el Estado n.º ${rank[n]} del país por población, con una densidad de ${NF(Math.round(dens))} hab./km². ${(()=>{const e=VA.etnias.filter(x=>x.estados.includes(n));return e.length?`Viven en el Estado comunidades de ${e.length===1?'la etnia':'las etnias'} ${e.map(EL).join(', ').replace(/, ([^,]*)$/,' y $1')}. `:''})()}El abaren es la lengua oficial y se habla con el acento ${esc(s.accent)}. Los datos nacionales de lengua y religión figuran en <a href="#demografia">Demografía de Abaria</a>.</p>`;
- const eco=`<h2>Economía</h2><p>El producto estatal estimado para 2160 es de ${DC(pib60)} billones de Markt, con un valor por habitante de ${NF(pc60*1000)} Markt (en 2150, ${DC(pib)} billones y ${NF(pc*1000)} Markt). Ocupa el puesto n.º ${prank[n]} del país por producto; su motor económico principal es ${MOT[n].toLowerCase()}. ${t.e}</p>`;
+ const eco=`<h2>Economía</h2><p>El producto estatal estimado para 2160 es de ${DC(pib60)} billones de Markt, con un valor por habitante de ${NF(pc60*1000)} Markt. Ocupa el puesto n.º ${prank[n]} del país por producto; su motor económico principal es ${MOT[n].toLowerCase()}. ${t.e}</p>`;
  const edu=`<h2>Educación</h2><p>Conforme a la Ley Orgánica del Sistema Educativo Nacional, el Estado sostiene un Instituto Gubernamental Superior y un Instituto Gubernamental Universal, este con sede en ${esc(s.capital)} y un campus en cada uno de los demás distritos. ${t.u}</p>`;
  const trans=`<h2>Transporte</h2><p>${t.t} El transporte público es gratuito en todas sus modalidades. Las placas de los vehículos registrados en el Estado llevan la sigla ${SIG} y el número ${no}, seguidos del número de distrito.</p>`;
  const sal=`<h2>Salud</h2><p>La atención médica es gratuita en todos los niveles y la rama estatal de emergencias tiene su sede en ${esc(s.capital)}, con sedes de atención en las zonas metropolitanas del Estado. ${t.s}</p>`;
