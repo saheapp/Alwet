@@ -191,3 +191,5 @@ svg.ev .r{stroke:var(--lnk);stroke-width:1.3;fill:none}
 .evg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;margin:8px 0 12px}
 .evg1{display:grid;gap:14px;margin:8px 0 14px}
 details.mini{margin:6px 0 14px}details.mini>summary{cursor:pointer;color:var(--lnk);font-size:14.5px}
+
+@font-face{font-family:"Neogras";src:url("fonts/Neogras_Regular.woff") format("woff"),url("fonts/Neogras_Regular.ttf") format("truetype");font-display:swap}.ng{font-family:"Neogras",serif;font-style:normal;font-weight:normal;font-size:1.55em;line-height:1}
