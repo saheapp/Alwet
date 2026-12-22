@@ -7454,6 +7454,20 @@ q.addEventListener('keydown',e=>{if(e.key==='Enter'){const a=sres.querySelector(
 /* Bandera de México de 2005 solo en el nacimiento de Quintana */
 (()=>{const p=P['carlo-quintana'];if(p)p.html=p.html.replace('<th>Nacimiento</th><td>01.10.2005<br><img class="fi" src="img/p/mx.png"','<th>Nacimiento</th><td>01.10.2005<br><img class="fi" src="img/p/mx-2005.png"')})();
 
+/* Nombres en Neogras (introducción) y AFI (caja principal) en las páginas de personas */
+(()=>{const OK=/^[abcdefghijklmnoprstuvwxz' \-]+$/;
+[['alia','Alia Izel'],['amalia','Amalia Boker'],['angelica-stumfegger','Angelica Stumpfegger'],['anton','Anton Izel'],['antonella-voon-braan','Antonella Voon Braan'],['aria-gottin','Aria Göttin'],['berthold','Berthold Dolf Froler Sori Xopa'],['bramm-miyu','Bramm Miblun Miyu'],['caoimhe-miyu','Caoimhe Miyu'],['cellanie-delfalor','Cellanie Delfalör'],['cendra-bolastel','Cendra Bolastel Bolla'],['danica-miyu','Danica Miyu'],['dorcan-brenlusai','Dorcan Brenlusai'],['fatima','Fatima Izel'],['florencia-rellau','Florencia Rellau'],['fronkel','Fronkel Hosserti Drëzil'],['galahad-queneva','Galahad Queneva'],['garmund-llubenny','Garmund Llubenny'],['gaspar-dulgen','Gaspar Dulgen'],['guntar-orwend','Guntar Orwend'],['gwen-sat','Gwen Sat'],['hadrelia-belfram','Hadrelia Belfram'],['lariso-miyu','Láriso Miblun Miyu'],['lyss-roossan','Lyss Roossan Atossa'],['lyve-miyu','Lyve Miyu Kruger'],['merletta-miyu','Merletta Miyu'],['noelle-miyu','Noelle Miyu'],['oihun-laersimund','Oihun Lærsimund'],['plitzen','Plitzen Tasha Turkame'],['poetry-izel','Poetry Izel'],['rashov','Rashov Serhemm Tasha'],['rose-miyu','Rose Miblun Miyu'],['voss','Karel Voss'],['sten','Sten','Arvid Sten']].forEach(([k,box,nm])=>{const p=P[k];if(!p)return;nm=nm||box;const low=nm.toLowerCase();
+ const tt='<div class="t">'+box+'</div>';
+ if(p.html.includes(tt))p.html=p.html.replace(tt,'<div class="t">'+box+'<small>'+AFI(nm)+'</small></div>');
+ else{const t2='<div class="t">'+box+'<small>';if(p.html.includes(t2)&&!p.html.includes(t2+'<span class="afi">'))p.html=p.html.replace(t2,'<div class="t">'+box+'<small>'+AFI(nm)+'</small><small>');}
+ if(OK.test(low)&&!p.html.includes('class="ng"')){
+  const tag='<a href="#abaren">en abaren</a>: <span class="ng">'+low+'</span>';
+  const b='<b>'+nm+'</b>',i=p.html.indexOf(b);if(i<0)return;let j=i+b.length;
+  const m=p.html.slice(j).match(/^( <span class="afi">[^<]*<\/span>)? \(/);
+  if(m){j+=m[0].length;p.html=p.html.slice(0,j)+tag+'; '+p.html.slice(j)}
+  else p.html=p.html.slice(0,j)+' ('+tag+')'+p.html.slice(j);
+ }});})();
+
 show(bootKey());
 
 </script>
